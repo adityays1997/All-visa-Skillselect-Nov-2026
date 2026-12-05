@@ -1,0 +1,3080 @@
+as_at_month,visa_type,eoi_status,nominated_state,eoi_count
+11/2026,190SAS Skilled Australian Sponsored,LODGED,VIC,2851
+11/2026,190SAS Skilled Australian Sponsored,LODGED,NSW,2654
+11/2026,190SAS Skilled Australian Sponsored,LODGED,SA,1699
+11/2026,190SAS Skilled Australian Sponsored,LODGED,ANY,993
+11/2026,190SAS Skilled Australian Sponsored,LODGED,WA,2335
+11/2026,190SAS Skilled Australian Sponsored,LODGED,ACT,738
+11/2026,190SAS Skilled Australian Sponsored,LODGED,QLD,1544
+11/2026,190SAS Skilled Australian Sponsored,LODGED,TAS,1090
+11/2026,190SAS Skilled Australian Sponsored,LODGED,NT,885
+11/2026,190SAS Skilled Australian Sponsored,CLOSED,VIC,103932
+11/2026,190SAS Skilled Australian Sponsored,CLOSED,NSW,121921
+11/2026,190SAS Skilled Australian Sponsored,CLOSED,SA,59386
+11/2026,190SAS Skilled Australian Sponsored,CLOSED,ANY,25424
+11/2026,190SAS Skilled Australian Sponsored,CLOSED,WA,90749
+11/2026,190SAS Skilled Australian Sponsored,CLOSED,ACT,35971
+11/2026,190SAS Skilled Australian Sponsored,CLOSED,QLD,53735
+11/2026,190SAS Skilled Australian Sponsored,CLOSED,TAS,23824
+11/2026,190SAS Skilled Australian Sponsored,CLOSED,NT,19057
+11/2026,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,87727
+11/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,94880
+11/2026,190SAS Skilled Australian Sponsored,SUBMITTED,SA,59731
+11/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,27863
+11/2026,190SAS Skilled Australian Sponsored,SUBMITTED,WA,86518
+11/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,34699
+11/2026,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,40594
+11/2026,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,23737
+11/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NT,20852
+11/2026,190SAS Skilled Australian Sponsored,INVITED,VIC,1661
+11/2026,190SAS Skilled Australian Sponsored,INVITED,NSW,1528
+11/2026,190SAS Skilled Australian Sponsored,INVITED,SA,691
+11/2026,190SAS Skilled Australian Sponsored,INVITED,ANY,875
+11/2026,190SAS Skilled Australian Sponsored,INVITED,WA,1629
+11/2026,190SAS Skilled Australian Sponsored,INVITED,ACT,376
+11/2026,190SAS Skilled Australian Sponsored,INVITED,QLD,979
+11/2026,190SAS Skilled Australian Sponsored,INVITED,TAS,311
+11/2026,190SAS Skilled Australian Sponsored,INVITED,NT,196
+11/2026,190SAS Skilled Australian Sponsored,HOLD,VIC,928
+11/2026,190SAS Skilled Australian Sponsored,HOLD,NSW,1626
+11/2026,190SAS Skilled Australian Sponsored,HOLD,SA,575
+11/2026,190SAS Skilled Australian Sponsored,HOLD,ANY,149
+11/2026,190SAS Skilled Australian Sponsored,HOLD,WA,1306
+11/2026,190SAS Skilled Australian Sponsored,HOLD,ACT,312
+11/2026,190SAS Skilled Australian Sponsored,HOLD,QLD,336
+11/2026,190SAS Skilled Australian Sponsored,HOLD,TAS,103
+11/2026,190SAS Skilled Australian Sponsored,HOLD,NT,108
+11/2026,188BI Business Innovation,LODGED,VIC,<20
+11/2026,188BI Business Innovation,LODGED,SA,<20
+11/2026,188BI Business Innovation,LODGED,QLD,<20
+11/2026,188BI Business Innovation,CLOSED,VIC,<20
+11/2026,188BI Business Innovation,CLOSED,NSW,<20
+11/2026,188BI Business Innovation,CLOSED,SA,<20
+11/2026,188BI Business Innovation,CLOSED,ANY,<20
+11/2026,188BI Business Innovation,CLOSED,WA,<20
+11/2026,188BI Business Innovation,CLOSED,ACT,<20
+11/2026,188BI Business Innovation,CLOSED,QLD,<20
+11/2026,188BI Business Innovation,CLOSED,TAS,<20
+11/2026,188BI Business Innovation,CLOSED,NT,<20
+11/2026,188SIG Significant Investor,LODGED,VIC,<20
+11/2026,188SIG Significant Investor,CLOSED,VIC,<20
+11/2026,188SIG Significant Investor,CLOSED,NSW,<20
+11/2026,188SIG Significant Investor,CLOSED,WA,<20
+11/2026,188SIG Significant Investor,CLOSED,QLD,<20
+11/2026,188SIG Significant Investor,CLOSED,NT,<20
+11/2026,188SIG Significant Investor,CLOSED,AUSTRADE,<20
+11/2026,189PTS Points-Tested Stream,LODGED,N/A,11654
+11/2026,189PTS Points-Tested Stream,CLOSED,N/A,214159
+11/2026,189PTS Points-Tested Stream,SUBMITTED,N/A,165454
+11/2026,189PTS Points-Tested Stream,INVITED,N/A,11304
+11/2026,189PTS Points-Tested Stream,HOLD,N/A,5272
+11/2026,491SNR State or Territory Nominated - Regional,LODGED,VIC,1232
+11/2026,491SNR State or Territory Nominated - Regional,LODGED,NSW,2064
+11/2026,491SNR State or Territory Nominated - Regional,LODGED,SA,1422
+11/2026,491SNR State or Territory Nominated - Regional,LODGED,ANY,779
+11/2026,491SNR State or Territory Nominated - Regional,LODGED,WA,2158
+11/2026,491SNR State or Territory Nominated - Regional,LODGED,ACT,1010
+11/2026,491SNR State or Territory Nominated - Regional,LODGED,QLD,1204
+11/2026,491SNR State or Territory Nominated - Regional,LODGED,TAS,1182
+11/2026,491SNR State or Territory Nominated - Regional,LODGED,NT,1563
+11/2026,491SNR State or Territory Nominated - Regional,CLOSED,VIC,73191
+11/2026,491SNR State or Territory Nominated - Regional,CLOSED,NSW,88138
+11/2026,491SNR State or Territory Nominated - Regional,CLOSED,SA,63381
+11/2026,491SNR State or Territory Nominated - Regional,CLOSED,ANY,22008
+11/2026,491SNR State or Territory Nominated - Regional,CLOSED,WA,108091
+11/2026,491SNR State or Territory Nominated - Regional,CLOSED,ACT,38787
+11/2026,491SNR State or Territory Nominated - Regional,CLOSED,QLD,46297
+11/2026,491SNR State or Territory Nominated - Regional,CLOSED,TAS,27450
+11/2026,491SNR State or Territory Nominated - Regional,CLOSED,NT,25506
+11/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,71424
+11/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,83724
+11/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,68156
+11/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,27028
+11/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,115400
+11/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,41617
+11/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,40626
+11/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,30957
+11/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,31349
+11/2026,491SNR State or Territory Nominated - Regional,INVITED,VIC,633
+11/2026,491SNR State or Territory Nominated - Regional,INVITED,NSW,516
+11/2026,491SNR State or Territory Nominated - Regional,INVITED,SA,457
+11/2026,491SNR State or Territory Nominated - Regional,INVITED,ANY,576
+11/2026,491SNR State or Territory Nominated - Regional,INVITED,WA,829
+11/2026,491SNR State or Territory Nominated - Regional,INVITED,ACT,195
+11/2026,491SNR State or Territory Nominated - Regional,INVITED,QLD,398
+11/2026,491SNR State or Territory Nominated - Regional,INVITED,TAS,224
+11/2026,491SNR State or Territory Nominated - Regional,INVITED,NT,198
+11/2026,491SNR State or Territory Nominated - Regional,HOLD,VIC,665
+11/2026,491SNR State or Territory Nominated - Regional,HOLD,NSW,1206
+11/2026,491SNR State or Territory Nominated - Regional,HOLD,SA,717
+11/2026,491SNR State or Territory Nominated - Regional,HOLD,ANY,117
+11/2026,491SNR State or Territory Nominated - Regional,HOLD,WA,1623
+11/2026,491SNR State or Territory Nominated - Regional,HOLD,ACT,390
+11/2026,491SNR State or Territory Nominated - Regional,HOLD,QLD,280
+11/2026,491SNR State or Territory Nominated - Regional,HOLD,TAS,139
+11/2026,491SNR State or Territory Nominated - Regional,HOLD,NT,156
+11/2026,491FSR Family Sponsored - Regional,LODGED,N/A,231
+11/2026,491FSR Family Sponsored - Regional,CLOSED,N/A,7874
+11/2026,491FSR Family Sponsored - Regional,SUBMITTED,N/A,9137
+11/2026,491FSR Family Sponsored - Regional,INVITED,N/A,99
+11/2026,491FSR Family Sponsored - Regional,HOLD,N/A,52
+11/2026,132SBH Significant Business History,CLOSED,QLD,<20
+11/2026,188INV Investor,CLOSED,NSW,<20
+11/2026,188INV Investor,CLOSED,SA,<20
+11/2026,188INV Investor,CLOSED,ANY,<20
+11/2026,188INV Investor,CLOSED,WA,<20
+11/2026,188INV Investor,CLOSED,QLD,<20
+11/2026,188INV Investor,CLOSED,TAS,<20
+11/2026,188INV Investor,CLOSED,NT,<20
+11/2026,188EV Entrepreneur,CLOSED,VIC,<20
+11/2026,188EV Entrepreneur,CLOSED,NSW,<20
+11/2026,188EV Entrepreneur,CLOSED,SA,<20
+11/2026,188EV Entrepreneur,CLOSED,ANY,<20
+11/2026,188EV Entrepreneur,CLOSED,WA,<20
+11/2026,188EV Entrepreneur,CLOSED,ACT,<20
+11/2026,188EV Entrepreneur,CLOSED,QLD,<20
+11/2026,188EV Entrepreneur,CLOSED,TAS,<20
+11/2026,188EV Entrepreneur,CLOSED,NT,<20
+10/2026,190SAS Skilled Australian Sponsored,LODGED,VIC,2656
+10/2026,190SAS Skilled Australian Sponsored,LODGED,NSW,2244
+10/2026,190SAS Skilled Australian Sponsored,LODGED,SA,1778
+10/2026,190SAS Skilled Australian Sponsored,LODGED,ANY,892
+10/2026,190SAS Skilled Australian Sponsored,LODGED,WA,2256
+10/2026,190SAS Skilled Australian Sponsored,LODGED,ACT,714
+10/2026,190SAS Skilled Australian Sponsored,LODGED,QLD,1461
+10/2026,190SAS Skilled Australian Sponsored,LODGED,TAS,1122
+10/2026,190SAS Skilled Australian Sponsored,LODGED,NT,964
+10/2026,190SAS Skilled Australian Sponsored,CLOSED,VIC,99877
+10/2026,190SAS Skilled Australian Sponsored,CLOSED,NSW,117811
+10/2026,190SAS Skilled Australian Sponsored,CLOSED,SA,56758
+10/2026,190SAS Skilled Australian Sponsored,CLOSED,ANY,24298
+10/2026,190SAS Skilled Australian Sponsored,CLOSED,WA,86960
+10/2026,190SAS Skilled Australian Sponsored,CLOSED,ACT,34437
+10/2026,190SAS Skilled Australian Sponsored,CLOSED,QLD,51868
+10/2026,190SAS Skilled Australian Sponsored,CLOSED,TAS,22768
+10/2026,190SAS Skilled Australian Sponsored,CLOSED,NT,18141
+10/2026,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,85919
+10/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,94706
+10/2026,190SAS Skilled Australian Sponsored,SUBMITTED,SA,59036
+10/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,27562
+10/2026,190SAS Skilled Australian Sponsored,SUBMITTED,WA,84777
+10/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,34364
+10/2026,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,39190
+10/2026,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,23569
+10/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NT,20675
+10/2026,190SAS Skilled Australian Sponsored,INVITED,VIC,2229
+10/2026,190SAS Skilled Australian Sponsored,INVITED,NSW,1957
+10/2026,190SAS Skilled Australian Sponsored,INVITED,SA,849
+10/2026,190SAS Skilled Australian Sponsored,INVITED,ANY,1094
+10/2026,190SAS Skilled Australian Sponsored,INVITED,WA,1928
+10/2026,190SAS Skilled Australian Sponsored,INVITED,ACT,384
+10/2026,190SAS Skilled Australian Sponsored,INVITED,QLD,1360
+10/2026,190SAS Skilled Australian Sponsored,INVITED,TAS,404
+10/2026,190SAS Skilled Australian Sponsored,INVITED,NT,257
+10/2026,190SAS Skilled Australian Sponsored,HOLD,VIC,956
+10/2026,190SAS Skilled Australian Sponsored,HOLD,NSW,1602
+10/2026,190SAS Skilled Australian Sponsored,HOLD,SA,575
+10/2026,190SAS Skilled Australian Sponsored,HOLD,ANY,143
+10/2026,190SAS Skilled Australian Sponsored,HOLD,WA,1281
+10/2026,190SAS Skilled Australian Sponsored,HOLD,ACT,316
+10/2026,190SAS Skilled Australian Sponsored,HOLD,QLD,346
+10/2026,190SAS Skilled Australian Sponsored,HOLD,TAS,108
+10/2026,190SAS Skilled Australian Sponsored,HOLD,NT,111
+10/2026,188BI Business Innovation,LODGED,VIC,<20
+10/2026,188BI Business Innovation,LODGED,SA,<20
+10/2026,188BI Business Innovation,LODGED,QLD,<20
+10/2026,188BI Business Innovation,CLOSED,VIC,<20
+10/2026,188BI Business Innovation,CLOSED,NSW,<20
+10/2026,188BI Business Innovation,CLOSED,SA,<20
+10/2026,188BI Business Innovation,CLOSED,ANY,<20
+10/2026,188BI Business Innovation,CLOSED,WA,<20
+10/2026,188BI Business Innovation,CLOSED,ACT,<20
+10/2026,188BI Business Innovation,CLOSED,QLD,<20
+10/2026,188BI Business Innovation,CLOSED,TAS,<20
+10/2026,188BI Business Innovation,CLOSED,NT,<20
+10/2026,188SIG Significant Investor,LODGED,VIC,<20
+10/2026,188SIG Significant Investor,CLOSED,VIC,<20
+10/2026,188SIG Significant Investor,CLOSED,NSW,<20
+10/2026,188SIG Significant Investor,CLOSED,WA,<20
+10/2026,188SIG Significant Investor,CLOSED,QLD,<20
+10/2026,188SIG Significant Investor,CLOSED,AUSTRADE,<20
+10/2026,189PTS Points-Tested Stream,LODGED,N/A,8966
+10/2026,189PTS Points-Tested Stream,CLOSED,N/A,205366
+10/2026,189PTS Points-Tested Stream,SUBMITTED,N/A,163711
+10/2026,189PTS Points-Tested Stream,INVITED,N/A,15368
+10/2026,189PTS Points-Tested Stream,HOLD,N/A,5245
+10/2026,491SNR State or Territory Nominated - Regional,LODGED,VIC,1204
+10/2026,491SNR State or Territory Nominated - Regional,LODGED,NSW,2175
+10/2026,491SNR State or Territory Nominated - Regional,LODGED,SA,1507
+10/2026,491SNR State or Territory Nominated - Regional,LODGED,ANY,725
+10/2026,491SNR State or Territory Nominated - Regional,LODGED,WA,2158
+10/2026,491SNR State or Territory Nominated - Regional,LODGED,ACT,1071
+10/2026,491SNR State or Territory Nominated - Regional,LODGED,QLD,1229
+10/2026,491SNR State or Territory Nominated - Regional,LODGED,TAS,1198
+10/2026,491SNR State or Territory Nominated - Regional,LODGED,NT,1484
+10/2026,491SNR State or Territory Nominated - Regional,CLOSED,VIC,70153
+10/2026,491SNR State or Territory Nominated - Regional,CLOSED,NSW,84764
+10/2026,491SNR State or Territory Nominated - Regional,CLOSED,SA,60687
+10/2026,491SNR State or Territory Nominated - Regional,CLOSED,ANY,20971
+10/2026,491SNR State or Territory Nominated - Regional,CLOSED,WA,103395
+10/2026,491SNR State or Territory Nominated - Regional,CLOSED,ACT,37107
+10/2026,491SNR State or Territory Nominated - Regional,CLOSED,QLD,44795
+10/2026,491SNR State or Territory Nominated - Regional,CLOSED,TAS,26205
+10/2026,491SNR State or Territory Nominated - Regional,CLOSED,NT,24355
+10/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,71138
+10/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,83328
+10/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,67231
+10/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,26663
+10/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,113164
+10/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,41179
+10/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,39461
+10/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,30734
+10/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,31106
+10/2026,491SNR State or Territory Nominated - Regional,INVITED,VIC,793
+10/2026,491SNR State or Territory Nominated - Regional,INVITED,NSW,650
+10/2026,491SNR State or Territory Nominated - Regional,INVITED,SA,534
+10/2026,491SNR State or Territory Nominated - Regional,INVITED,ANY,716
+10/2026,491SNR State or Territory Nominated - Regional,INVITED,WA,945
+10/2026,491SNR State or Territory Nominated - Regional,INVITED,ACT,224
+10/2026,491SNR State or Territory Nominated - Regional,INVITED,QLD,508
+10/2026,491SNR State or Territory Nominated - Regional,INVITED,TAS,263
+10/2026,491SNR State or Territory Nominated - Regional,INVITED,NT,316
+10/2026,491SNR State or Territory Nominated - Regional,HOLD,VIC,665
+10/2026,491SNR State or Territory Nominated - Regional,HOLD,NSW,1163
+10/2026,491SNR State or Territory Nominated - Regional,HOLD,SA,728
+10/2026,491SNR State or Territory Nominated - Regional,HOLD,ANY,114
+10/2026,491SNR State or Territory Nominated - Regional,HOLD,WA,1606
+10/2026,491SNR State or Territory Nominated - Regional,HOLD,ACT,389
+10/2026,491SNR State or Territory Nominated - Regional,HOLD,QLD,279
+10/2026,491SNR State or Territory Nominated - Regional,HOLD,TAS,138
+10/2026,491SNR State or Territory Nominated - Regional,HOLD,NT,157
+10/2026,491FSR Family Sponsored - Regional,LODGED,N/A,210
+10/2026,491FSR Family Sponsored - Regional,CLOSED,N/A,7523
+10/2026,491FSR Family Sponsored - Regional,SUBMITTED,N/A,8980
+10/2026,491FSR Family Sponsored - Regional,INVITED,N/A,127
+10/2026,491FSR Family Sponsored - Regional,HOLD,N/A,56
+10/2026,132SBH Significant Business History,CLOSED,QLD,<20
+10/2026,188INV Investor,CLOSED,NSW,<20
+10/2026,188INV Investor,CLOSED,SA,<20
+10/2026,188INV Investor,CLOSED,ANY,<20
+10/2026,188INV Investor,CLOSED,WA,<20
+10/2026,188INV Investor,CLOSED,QLD,<20
+10/2026,188INV Investor,CLOSED,TAS,<20
+10/2026,188INV Investor,CLOSED,NT,<20
+10/2026,188EV Entrepreneur,CLOSED,VIC,<20
+10/2026,188EV Entrepreneur,CLOSED,NSW,<20
+10/2026,188EV Entrepreneur,CLOSED,SA,<20
+10/2026,188EV Entrepreneur,CLOSED,ANY,<20
+10/2026,188EV Entrepreneur,CLOSED,WA,<20
+10/2026,188EV Entrepreneur,CLOSED,ACT,<20
+10/2026,188EV Entrepreneur,CLOSED,QLD,<20
+10/2026,188EV Entrepreneur,CLOSED,TAS,<20
+10/2026,188EV Entrepreneur,CLOSED,NT,<20
+09/2026,190SAS Skilled Australian Sponsored,LODGED,VIC,2490
+09/2026,190SAS Skilled Australian Sponsored,LODGED,NSW,2227
+09/2026,190SAS Skilled Australian Sponsored,LODGED,SA,1901
+09/2026,190SAS Skilled Australian Sponsored,LODGED,ANY,815
+09/2026,190SAS Skilled Australian Sponsored,LODGED,WA,2331
+09/2026,190SAS Skilled Australian Sponsored,LODGED,ACT,827
+09/2026,190SAS Skilled Australian Sponsored,LODGED,QLD,1473
+09/2026,190SAS Skilled Australian Sponsored,LODGED,TAS,1220
+09/2026,190SAS Skilled Australian Sponsored,LODGED,NT,1026
+09/2026,190SAS Skilled Australian Sponsored,CLOSED,VIC,94842
+09/2026,190SAS Skilled Australian Sponsored,CLOSED,NSW,111605
+09/2026,190SAS Skilled Australian Sponsored,CLOSED,SA,53319
+09/2026,190SAS Skilled Australian Sponsored,CLOSED,ANY,23061
+09/2026,190SAS Skilled Australian Sponsored,CLOSED,WA,82171
+09/2026,190SAS Skilled Australian Sponsored,CLOSED,ACT,32530
+09/2026,190SAS Skilled Australian Sponsored,CLOSED,QLD,49289
+09/2026,190SAS Skilled Australian Sponsored,CLOSED,TAS,21491
+09/2026,190SAS Skilled Australian Sponsored,CLOSED,NT,16970
+09/2026,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,84976
+09/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,93887
+09/2026,190SAS Skilled Australian Sponsored,SUBMITTED,SA,58562
+09/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,27806
+09/2026,190SAS Skilled Australian Sponsored,SUBMITTED,WA,85019
+09/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,34100
+09/2026,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,40176
+09/2026,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,23631
+09/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NT,20704
+09/2026,190SAS Skilled Australian Sponsored,INVITED,VIC,<20
+09/2026,190SAS Skilled Australian Sponsored,INVITED,NSW,<20
+09/2026,190SAS Skilled Australian Sponsored,INVITED,SA,<20
+09/2026,190SAS Skilled Australian Sponsored,INVITED,ANY,<20
+09/2026,190SAS Skilled Australian Sponsored,INVITED,WA,24
+09/2026,190SAS Skilled Australian Sponsored,INVITED,ACT,<20
+09/2026,190SAS Skilled Australian Sponsored,INVITED,QLD,<20
+09/2026,190SAS Skilled Australian Sponsored,INVITED,TAS,44
+09/2026,190SAS Skilled Australian Sponsored,INVITED,NT,83
+09/2026,190SAS Skilled Australian Sponsored,HOLD,VIC,909
+09/2026,190SAS Skilled Australian Sponsored,HOLD,NSW,1484
+09/2026,190SAS Skilled Australian Sponsored,HOLD,SA,553
+09/2026,190SAS Skilled Australian Sponsored,HOLD,ANY,130
+09/2026,190SAS Skilled Australian Sponsored,HOLD,WA,1211
+09/2026,190SAS Skilled Australian Sponsored,HOLD,ACT,300
+09/2026,190SAS Skilled Australian Sponsored,HOLD,QLD,342
+09/2026,190SAS Skilled Australian Sponsored,HOLD,TAS,105
+09/2026,190SAS Skilled Australian Sponsored,HOLD,NT,112
+09/2026,188BI Business Innovation,LODGED,VIC,<20
+09/2026,188BI Business Innovation,LODGED,SA,<20
+09/2026,188BI Business Innovation,LODGED,QLD,<20
+09/2026,188BI Business Innovation,CLOSED,VIC,<20
+09/2026,188BI Business Innovation,CLOSED,NSW,<20
+09/2026,188BI Business Innovation,CLOSED,SA,<20
+09/2026,188BI Business Innovation,CLOSED,ANY,<20
+09/2026,188BI Business Innovation,CLOSED,WA,<20
+09/2026,188BI Business Innovation,CLOSED,ACT,<20
+09/2026,188BI Business Innovation,CLOSED,QLD,<20
+09/2026,188BI Business Innovation,CLOSED,TAS,<20
+09/2026,188BI Business Innovation,CLOSED,NT,<20
+09/2026,188SIG Significant Investor,LODGED,VIC,<20
+09/2026,188SIG Significant Investor,CLOSED,VIC,<20
+09/2026,188SIG Significant Investor,CLOSED,NSW,<20
+09/2026,188SIG Significant Investor,CLOSED,WA,<20
+09/2026,188SIG Significant Investor,CLOSED,QLD,<20
+09/2026,188SIG Significant Investor,CLOSED,AUSTRADE,<20
+09/2026,189PTS Points-Tested Stream,LODGED,N/A,6600
+09/2026,189PTS Points-Tested Stream,CLOSED,N/A,195859
+09/2026,189PTS Points-Tested Stream,SUBMITTED,N/A,177880
+09/2026,189PTS Points-Tested Stream,INVITED,N/A,36
+09/2026,189PTS Points-Tested Stream,HOLD,N/A,5076
+09/2026,491SNR State or Territory Nominated - Regional,LODGED,VIC,1199
+09/2026,491SNR State or Territory Nominated - Regional,LODGED,NSW,2233
+09/2026,491SNR State or Territory Nominated - Regional,LODGED,SA,1598
+09/2026,491SNR State or Territory Nominated - Regional,LODGED,ANY,690
+09/2026,491SNR State or Territory Nominated - Regional,LODGED,WA,2191
+09/2026,491SNR State or Territory Nominated - Regional,LODGED,ACT,1096
+09/2026,491SNR State or Territory Nominated - Regional,LODGED,QLD,1241
+09/2026,491SNR State or Territory Nominated - Regional,LODGED,TAS,1202
+09/2026,491SNR State or Territory Nominated - Regional,LODGED,NT,1404
+09/2026,491SNR State or Territory Nominated - Regional,CLOSED,VIC,65949
+09/2026,491SNR State or Territory Nominated - Regional,CLOSED,NSW,79629
+09/2026,491SNR State or Territory Nominated - Regional,CLOSED,SA,57090
+09/2026,491SNR State or Territory Nominated - Regional,CLOSED,ANY,19808
+09/2026,491SNR State or Territory Nominated - Regional,CLOSED,WA,97330
+09/2026,491SNR State or Territory Nominated - Regional,CLOSED,ACT,35021
+09/2026,491SNR State or Territory Nominated - Regional,CLOSED,QLD,42704
+09/2026,491SNR State or Territory Nominated - Regional,CLOSED,TAS,24748
+09/2026,491SNR State or Territory Nominated - Regional,CLOSED,NT,22894
+09/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,71217
+09/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,82797
+09/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,66210
+09/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,26637
+09/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,111771
+09/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,40845
+09/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,39409
+09/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,30570
+09/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,31045
+09/2026,491SNR State or Territory Nominated - Regional,INVITED,VIC,<20
+09/2026,491SNR State or Territory Nominated - Regional,INVITED,NSW,<20
+09/2026,491SNR State or Territory Nominated - Regional,INVITED,SA,<20
+09/2026,491SNR State or Territory Nominated - Regional,INVITED,ANY,<20
+09/2026,491SNR State or Territory Nominated - Regional,INVITED,WA,38
+09/2026,491SNR State or Territory Nominated - Regional,INVITED,ACT,<20
+09/2026,491SNR State or Territory Nominated - Regional,INVITED,QLD,<20
+09/2026,491SNR State or Territory Nominated - Regional,INVITED,TAS,29
+09/2026,491SNR State or Territory Nominated - Regional,INVITED,NT,173
+09/2026,491SNR State or Territory Nominated - Regional,HOLD,VIC,638
+09/2026,491SNR State or Territory Nominated - Regional,HOLD,NSW,1117
+09/2026,491SNR State or Territory Nominated - Regional,HOLD,SA,714
+09/2026,491SNR State or Territory Nominated - Regional,HOLD,ANY,105
+09/2026,491SNR State or Territory Nominated - Regional,HOLD,WA,1542
+09/2026,491SNR State or Territory Nominated - Regional,HOLD,ACT,380
+09/2026,491SNR State or Territory Nominated - Regional,HOLD,QLD,266
+09/2026,491SNR State or Territory Nominated - Regional,HOLD,TAS,129
+09/2026,491SNR State or Territory Nominated - Regional,HOLD,NT,145
+09/2026,491FSR Family Sponsored - Regional,LODGED,N/A,205
+09/2026,491FSR Family Sponsored - Regional,CLOSED,N/A,7119
+09/2026,491FSR Family Sponsored - Regional,SUBMITTED,N/A,8789
+09/2026,491FSR Family Sponsored - Regional,INVITED,N/A,<20
+09/2026,491FSR Family Sponsored - Regional,HOLD,N/A,49
+09/2026,132SBH Significant Business History,CLOSED,QLD,<20
+09/2026,188INV Investor,CLOSED,NSW,<20
+09/2026,188INV Investor,CLOSED,SA,<20
+09/2026,188INV Investor,CLOSED,ANY,<20
+09/2026,188INV Investor,CLOSED,WA,<20
+09/2026,188INV Investor,CLOSED,QLD,<20
+09/2026,188INV Investor,CLOSED,TAS,<20
+09/2026,188INV Investor,CLOSED,NT,<20
+09/2026,188EV Entrepreneur,CLOSED,VIC,<20
+09/2026,188EV Entrepreneur,CLOSED,NSW,<20
+09/2026,188EV Entrepreneur,CLOSED,SA,<20
+09/2026,188EV Entrepreneur,CLOSED,ANY,<20
+09/2026,188EV Entrepreneur,CLOSED,WA,<20
+09/2026,188EV Entrepreneur,CLOSED,ACT,<20
+09/2026,188EV Entrepreneur,CLOSED,QLD,<20
+09/2026,188EV Entrepreneur,CLOSED,TAS,<20
+09/2026,188EV Entrepreneur,CLOSED,NT,<20
+08/2026,190SAS Skilled Australian Sponsored,LODGED,VIC,3085
+08/2026,190SAS Skilled Australian Sponsored,LODGED,NSW,2865
+08/2026,190SAS Skilled Australian Sponsored,LODGED,SA,2302
+08/2026,190SAS Skilled Australian Sponsored,LODGED,ANY,938
+08/2026,190SAS Skilled Australian Sponsored,LODGED,WA,2975
+08/2026,190SAS Skilled Australian Sponsored,LODGED,ACT,1063
+08/2026,190SAS Skilled Australian Sponsored,LODGED,QLD,1888
+08/2026,190SAS Skilled Australian Sponsored,LODGED,TAS,1497
+08/2026,190SAS Skilled Australian Sponsored,LODGED,NT,1079
+08/2026,190SAS Skilled Australian Sponsored,CLOSED,VIC,89291
+08/2026,190SAS Skilled Australian Sponsored,CLOSED,NSW,106446
+08/2026,190SAS Skilled Australian Sponsored,CLOSED,SA,49519
+08/2026,190SAS Skilled Australian Sponsored,CLOSED,ANY,21764
+08/2026,190SAS Skilled Australian Sponsored,CLOSED,WA,76863
+08/2026,190SAS Skilled Australian Sponsored,CLOSED,ACT,30598
+08/2026,190SAS Skilled Australian Sponsored,CLOSED,QLD,44052
+08/2026,190SAS Skilled Australian Sponsored,CLOSED,TAS,20062
+08/2026,190SAS Skilled Australian Sponsored,CLOSED,NT,15831
+08/2026,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,83138
+08/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,91712
+08/2026,190SAS Skilled Australian Sponsored,SUBMITTED,SA,57452
+08/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,26808
+08/2026,190SAS Skilled Australian Sponsored,SUBMITTED,WA,82394
+08/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,33438
+08/2026,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,39827
+08/2026,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,23066
+08/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NT,20276
+08/2026,190SAS Skilled Australian Sponsored,INVITED,VIC,<20
+08/2026,190SAS Skilled Australian Sponsored,INVITED,NSW,<20
+08/2026,190SAS Skilled Australian Sponsored,INVITED,SA,<20
+08/2026,190SAS Skilled Australian Sponsored,INVITED,ANY,<20
+08/2026,190SAS Skilled Australian Sponsored,INVITED,WA,42
+08/2026,190SAS Skilled Australian Sponsored,INVITED,ACT,<20
+08/2026,190SAS Skilled Australian Sponsored,INVITED,QLD,<20
+08/2026,190SAS Skilled Australian Sponsored,INVITED,TAS,59
+08/2026,190SAS Skilled Australian Sponsored,INVITED,NT,88
+08/2026,190SAS Skilled Australian Sponsored,HOLD,VIC,900
+08/2026,190SAS Skilled Australian Sponsored,HOLD,NSW,1487
+08/2026,190SAS Skilled Australian Sponsored,HOLD,SA,560
+08/2026,190SAS Skilled Australian Sponsored,HOLD,ANY,135
+08/2026,190SAS Skilled Australian Sponsored,HOLD,WA,1221
+08/2026,190SAS Skilled Australian Sponsored,HOLD,ACT,294
+08/2026,190SAS Skilled Australian Sponsored,HOLD,QLD,390
+08/2026,190SAS Skilled Australian Sponsored,HOLD,TAS,103
+08/2026,190SAS Skilled Australian Sponsored,HOLD,NT,106
+08/2026,188BI Business Innovation,LODGED,VIC,<20
+08/2026,188BI Business Innovation,LODGED,SA,<20
+08/2026,188BI Business Innovation,LODGED,QLD,<20
+08/2026,188BI Business Innovation,CLOSED,VIC,<20
+08/2026,188BI Business Innovation,CLOSED,NSW,<20
+08/2026,188BI Business Innovation,CLOSED,SA,<20
+08/2026,188BI Business Innovation,CLOSED,ANY,<20
+08/2026,188BI Business Innovation,CLOSED,WA,<20
+08/2026,188BI Business Innovation,CLOSED,ACT,<20
+08/2026,188BI Business Innovation,CLOSED,QLD,<20
+08/2026,188BI Business Innovation,CLOSED,TAS,<20
+08/2026,188BI Business Innovation,CLOSED,NT,<20
+08/2026,188SIG Significant Investor,LODGED,VIC,<20
+08/2026,188SIG Significant Investor,CLOSED,VIC,<20
+08/2026,188SIG Significant Investor,CLOSED,NSW,<20
+08/2026,188SIG Significant Investor,CLOSED,QLD,<20
+08/2026,188SIG Significant Investor,CLOSED,AUSTRADE,<20
+08/2026,189PTS Points-Tested Stream,LODGED,N/A,8847
+08/2026,189PTS Points-Tested Stream,CLOSED,N/A,184585
+08/2026,189PTS Points-Tested Stream,SUBMITTED,N/A,170209
+08/2026,189PTS Points-Tested Stream,INVITED,N/A,54
+08/2026,189PTS Points-Tested Stream,HOLD,N/A,5008
+08/2026,491SNR State or Territory Nominated - Regional,LODGED,VIC,1325
+08/2026,491SNR State or Territory Nominated - Regional,LODGED,NSW,2331
+08/2026,491SNR State or Territory Nominated - Regional,LODGED,SA,1772
+08/2026,491SNR State or Territory Nominated - Regional,LODGED,ANY,751
+08/2026,491SNR State or Territory Nominated - Regional,LODGED,WA,2343
+08/2026,491SNR State or Territory Nominated - Regional,LODGED,ACT,1133
+08/2026,491SNR State or Territory Nominated - Regional,LODGED,QLD,1330
+08/2026,491SNR State or Territory Nominated - Regional,LODGED,TAS,1235
+08/2026,491SNR State or Territory Nominated - Regional,LODGED,NT,1386
+08/2026,491SNR State or Territory Nominated - Regional,CLOSED,VIC,60748
+08/2026,491SNR State or Territory Nominated - Regional,CLOSED,NSW,75440
+08/2026,491SNR State or Territory Nominated - Regional,CLOSED,SA,53073
+08/2026,491SNR State or Territory Nominated - Regional,CLOSED,ANY,18567
+08/2026,491SNR State or Territory Nominated - Regional,CLOSED,WA,90580
+08/2026,491SNR State or Territory Nominated - Regional,CLOSED,ACT,32931
+08/2026,491SNR State or Territory Nominated - Regional,CLOSED,QLD,38285
+08/2026,491SNR State or Territory Nominated - Regional,CLOSED,TAS,23225
+08/2026,491SNR State or Territory Nominated - Regional,CLOSED,NT,21486
+08/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,70031
+08/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,80949
+08/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,64946
+08/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,25733
+08/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,108884
+08/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,40098
+08/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,39028
+08/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,29873
+08/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,30549
+08/2026,491SNR State or Territory Nominated - Regional,INVITED,VIC,<20
+08/2026,491SNR State or Territory Nominated - Regional,INVITED,NSW,<20
+08/2026,491SNR State or Territory Nominated - Regional,INVITED,SA,<20
+08/2026,491SNR State or Territory Nominated - Regional,INVITED,ANY,<20
+08/2026,491SNR State or Territory Nominated - Regional,INVITED,WA,81
+08/2026,491SNR State or Territory Nominated - Regional,INVITED,ACT,<20
+08/2026,491SNR State or Territory Nominated - Regional,INVITED,QLD,<20
+08/2026,491SNR State or Territory Nominated - Regional,INVITED,TAS,36
+08/2026,491SNR State or Territory Nominated - Regional,INVITED,NT,31
+08/2026,491SNR State or Territory Nominated - Regional,HOLD,VIC,631
+08/2026,491SNR State or Territory Nominated - Regional,HOLD,NSW,1146
+08/2026,491SNR State or Territory Nominated - Regional,HOLD,SA,734
+08/2026,491SNR State or Territory Nominated - Regional,HOLD,ANY,108
+08/2026,491SNR State or Territory Nominated - Regional,HOLD,WA,1573
+08/2026,491SNR State or Territory Nominated - Regional,HOLD,ACT,379
+08/2026,491SNR State or Territory Nominated - Regional,HOLD,QLD,302
+08/2026,491SNR State or Territory Nominated - Regional,HOLD,TAS,130
+08/2026,491SNR State or Territory Nominated - Regional,HOLD,NT,149
+08/2026,491FSR Family Sponsored - Regional,LODGED,N/A,217
+08/2026,491FSR Family Sponsored - Regional,CLOSED,N/A,6651
+08/2026,491FSR Family Sponsored - Regional,SUBMITTED,N/A,8412
+08/2026,491FSR Family Sponsored - Regional,INVITED,N/A,<20
+08/2026,491FSR Family Sponsored - Regional,HOLD,N/A,47
+08/2026,132SBH Significant Business History,CLOSED,QLD,<20
+08/2026,188INV Investor,CLOSED,NSW,<20
+08/2026,188INV Investor,CLOSED,SA,<20
+08/2026,188INV Investor,CLOSED,ANY,<20
+08/2026,188INV Investor,CLOSED,WA,<20
+08/2026,188INV Investor,CLOSED,QLD,<20
+08/2026,188INV Investor,CLOSED,TAS,<20
+08/2026,188INV Investor,CLOSED,NT,<20
+08/2026,188EV Entrepreneur,CLOSED,VIC,<20
+08/2026,188EV Entrepreneur,CLOSED,NSW,<20
+08/2026,188EV Entrepreneur,CLOSED,SA,<20
+08/2026,188EV Entrepreneur,CLOSED,ANY,<20
+08/2026,188EV Entrepreneur,CLOSED,WA,<20
+08/2026,188EV Entrepreneur,CLOSED,ACT,<20
+08/2026,188EV Entrepreneur,CLOSED,QLD,<20
+08/2026,188EV Entrepreneur,CLOSED,TAS,<20
+08/2026,188EV Entrepreneur,CLOSED,NT,<20
+07/2026,190SAS Skilled Australian Sponsored,LODGED,VIC,3579
+07/2026,190SAS Skilled Australian Sponsored,LODGED,NSW,3418
+07/2026,190SAS Skilled Australian Sponsored,LODGED,SA,2601
+07/2026,190SAS Skilled Australian Sponsored,LODGED,ANY,1029
+07/2026,190SAS Skilled Australian Sponsored,LODGED,WA,3567
+07/2026,190SAS Skilled Australian Sponsored,LODGED,ACT,1219
+07/2026,190SAS Skilled Australian Sponsored,LODGED,QLD,2307
+07/2026,190SAS Skilled Australian Sponsored,LODGED,TAS,1637
+07/2026,190SAS Skilled Australian Sponsored,LODGED,NT,1126
+07/2026,190SAS Skilled Australian Sponsored,CLOSED,VIC,80338
+07/2026,190SAS Skilled Australian Sponsored,CLOSED,NSW,100789
+07/2026,190SAS Skilled Australian Sponsored,CLOSED,SA,42460
+07/2026,190SAS Skilled Australian Sponsored,CLOSED,ANY,20381
+07/2026,190SAS Skilled Australian Sponsored,CLOSED,WA,68928
+07/2026,190SAS Skilled Australian Sponsored,CLOSED,ACT,28217
+07/2026,190SAS Skilled Australian Sponsored,CLOSED,QLD,41457
+07/2026,190SAS Skilled Australian Sponsored,CLOSED,TAS,18196
+07/2026,190SAS Skilled Australian Sponsored,CLOSED,NT,14462
+07/2026,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,82716
+07/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,90220
+07/2026,190SAS Skilled Australian Sponsored,SUBMITTED,SA,57586
+07/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,25966
+07/2026,190SAS Skilled Australian Sponsored,SUBMITTED,WA,81148
+07/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,33005
+07/2026,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,38759
+07/2026,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,22300
+07/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NT,19772
+07/2026,190SAS Skilled Australian Sponsored,INVITED,VIC,588
+07/2026,190SAS Skilled Australian Sponsored,INVITED,NSW,519
+07/2026,190SAS Skilled Australian Sponsored,INVITED,SA,243
+07/2026,190SAS Skilled Australian Sponsored,INVITED,ANY,251
+07/2026,190SAS Skilled Australian Sponsored,INVITED,WA,709
+07/2026,190SAS Skilled Australian Sponsored,INVITED,ACT,110
+07/2026,190SAS Skilled Australian Sponsored,INVITED,QLD,392
+07/2026,190SAS Skilled Australian Sponsored,INVITED,TAS,219
+07/2026,190SAS Skilled Australian Sponsored,INVITED,NT,65
+07/2026,190SAS Skilled Australian Sponsored,HOLD,VIC,946
+07/2026,190SAS Skilled Australian Sponsored,HOLD,NSW,1521
+07/2026,190SAS Skilled Australian Sponsored,HOLD,SA,629
+07/2026,190SAS Skilled Australian Sponsored,HOLD,ANY,137
+07/2026,190SAS Skilled Australian Sponsored,HOLD,WA,1257
+07/2026,190SAS Skilled Australian Sponsored,HOLD,ACT,295
+07/2026,190SAS Skilled Australian Sponsored,HOLD,QLD,406
+07/2026,190SAS Skilled Australian Sponsored,HOLD,TAS,111
+07/2026,190SAS Skilled Australian Sponsored,HOLD,NT,109
+07/2026,188BI Business Innovation,LODGED,VIC,<20
+07/2026,188BI Business Innovation,LODGED,SA,<20
+07/2026,188BI Business Innovation,LODGED,QLD,<20
+07/2026,188BI Business Innovation,CLOSED,VIC,<20
+07/2026,188BI Business Innovation,CLOSED,NSW,<20
+07/2026,188BI Business Innovation,CLOSED,SA,<20
+07/2026,188BI Business Innovation,CLOSED,ANY,<20
+07/2026,188BI Business Innovation,CLOSED,WA,<20
+07/2026,188BI Business Innovation,CLOSED,ACT,<20
+07/2026,188BI Business Innovation,CLOSED,QLD,<20
+07/2026,188BI Business Innovation,CLOSED,TAS,<20
+07/2026,188BI Business Innovation,CLOSED,NT,<20
+07/2026,188SIG Significant Investor,CLOSED,VIC,<20
+07/2026,188SIG Significant Investor,CLOSED,NSW,<20
+07/2026,188SIG Significant Investor,CLOSED,QLD,<20
+07/2026,188SIG Significant Investor,CLOSED,AUSTRADE,<20
+07/2026,189PTS Points-Tested Stream,LODGED,N/A,10912
+07/2026,189PTS Points-Tested Stream,CLOSED,N/A,171655
+07/2026,189PTS Points-Tested Stream,SUBMITTED,N/A,163754
+07/2026,189PTS Points-Tested Stream,INVITED,N/A,4595
+07/2026,189PTS Points-Tested Stream,HOLD,N/A,4980
+07/2026,491SNR State or Territory Nominated - Regional,LODGED,VIC,1427
+07/2026,491SNR State or Territory Nominated - Regional,LODGED,NSW,2439
+07/2026,491SNR State or Territory Nominated - Regional,LODGED,SA,1898
+07/2026,491SNR State or Territory Nominated - Regional,LODGED,ANY,788
+07/2026,491SNR State or Territory Nominated - Regional,LODGED,WA,2515
+07/2026,491SNR State or Territory Nominated - Regional,LODGED,ACT,1172
+07/2026,491SNR State or Territory Nominated - Regional,LODGED,QLD,1426
+07/2026,491SNR State or Territory Nominated - Regional,LODGED,TAS,1228
+07/2026,491SNR State or Territory Nominated - Regional,LODGED,NT,1364
+07/2026,491SNR State or Territory Nominated - Regional,CLOSED,VIC,53444
+07/2026,491SNR State or Territory Nominated - Regional,CLOSED,NSW,70550
+07/2026,491SNR State or Territory Nominated - Regional,CLOSED,SA,45582
+07/2026,491SNR State or Territory Nominated - Regional,CLOSED,ANY,17296
+07/2026,491SNR State or Territory Nominated - Regional,CLOSED,WA,79367
+07/2026,491SNR State or Territory Nominated - Regional,CLOSED,ACT,30132
+07/2026,491SNR State or Territory Nominated - Regional,CLOSED,QLD,36061
+07/2026,491SNR State or Territory Nominated - Regional,CLOSED,TAS,20918
+07/2026,491SNR State or Territory Nominated - Regional,CLOSED,NT,19051
+07/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,69956
+07/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,79829
+07/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,65131
+07/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,24954
+07/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,108280
+07/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,39625
+07/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,38131
+07/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,29201
+07/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,29994
+07/2026,491SNR State or Territory Nominated - Regional,INVITED,VIC,181
+07/2026,491SNR State or Territory Nominated - Regional,INVITED,NSW,170
+07/2026,491SNR State or Territory Nominated - Regional,INVITED,SA,121
+07/2026,491SNR State or Territory Nominated - Regional,INVITED,ANY,159
+07/2026,491SNR State or Territory Nominated - Regional,INVITED,WA,288
+07/2026,491SNR State or Territory Nominated - Regional,INVITED,ACT,67
+07/2026,491SNR State or Territory Nominated - Regional,INVITED,QLD,155
+07/2026,491SNR State or Territory Nominated - Regional,INVITED,TAS,110
+07/2026,491SNR State or Territory Nominated - Regional,INVITED,NT,98
+07/2026,491SNR State or Territory Nominated - Regional,HOLD,VIC,653
+07/2026,491SNR State or Territory Nominated - Regional,HOLD,NSW,1147
+07/2026,491SNR State or Territory Nominated - Regional,HOLD,SA,801
+07/2026,491SNR State or Territory Nominated - Regional,HOLD,ANY,109
+07/2026,491SNR State or Territory Nominated - Regional,HOLD,WA,1639
+07/2026,491SNR State or Territory Nominated - Regional,HOLD,ACT,369
+07/2026,491SNR State or Territory Nominated - Regional,HOLD,QLD,314
+07/2026,491SNR State or Territory Nominated - Regional,HOLD,TAS,137
+07/2026,491SNR State or Territory Nominated - Regional,HOLD,NT,147
+07/2026,491FSR Family Sponsored - Regional,LODGED,N/A,230
+07/2026,491FSR Family Sponsored - Regional,CLOSED,N/A,6113
+07/2026,491FSR Family Sponsored - Regional,SUBMITTED,N/A,8208
+07/2026,491FSR Family Sponsored - Regional,INVITED,N/A,26
+07/2026,491FSR Family Sponsored - Regional,HOLD,N/A,47
+07/2026,132SBH Significant Business History,CLOSED,QLD,<20
+07/2026,188INV Investor,CLOSED,NSW,<20
+07/2026,188INV Investor,CLOSED,SA,<20
+07/2026,188INV Investor,CLOSED,ANY,<20
+07/2026,188INV Investor,CLOSED,WA,<20
+07/2026,188INV Investor,CLOSED,QLD,<20
+07/2026,188INV Investor,CLOSED,TAS,<20
+07/2026,188INV Investor,CLOSED,NT,<20
+07/2026,188EV Entrepreneur,CLOSED,VIC,<20
+07/2026,188EV Entrepreneur,CLOSED,NSW,<20
+07/2026,188EV Entrepreneur,CLOSED,SA,<20
+07/2026,188EV Entrepreneur,CLOSED,ANY,<20
+07/2026,188EV Entrepreneur,CLOSED,WA,<20
+07/2026,188EV Entrepreneur,CLOSED,ACT,<20
+07/2026,188EV Entrepreneur,CLOSED,QLD,<20
+07/2026,188EV Entrepreneur,CLOSED,TAS,<20
+07/2026,188EV Entrepreneur,CLOSED,NT,<20
+06/2026,190SAS Skilled Australian Sponsored,LODGED,VIC,3993
+06/2026,190SAS Skilled Australian Sponsored,LODGED,NSW,3765
+06/2026,190SAS Skilled Australian Sponsored,LODGED,SA,2714
+06/2026,190SAS Skilled Australian Sponsored,LODGED,ANY,1039
+06/2026,190SAS Skilled Australian Sponsored,LODGED,WA,3934
+06/2026,190SAS Skilled Australian Sponsored,LODGED,ACT,1328
+06/2026,190SAS Skilled Australian Sponsored,LODGED,QLD,2418
+06/2026,190SAS Skilled Australian Sponsored,LODGED,TAS,1928
+06/2026,190SAS Skilled Australian Sponsored,LODGED,NT,1132
+06/2026,190SAS Skilled Australian Sponsored,CLOSED,VIC,75777
+06/2026,190SAS Skilled Australian Sponsored,CLOSED,NSW,95485
+06/2026,190SAS Skilled Australian Sponsored,CLOSED,SA,39693
+06/2026,190SAS Skilled Australian Sponsored,CLOSED,ANY,19158
+06/2026,190SAS Skilled Australian Sponsored,CLOSED,WA,60759
+06/2026,190SAS Skilled Australian Sponsored,CLOSED,ACT,26126
+06/2026,190SAS Skilled Australian Sponsored,CLOSED,QLD,39159
+06/2026,190SAS Skilled Australian Sponsored,CLOSED,TAS,16627
+06/2026,190SAS Skilled Australian Sponsored,CLOSED,NT,12953
+06/2026,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,81033
+06/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,88630
+06/2026,190SAS Skilled Australian Sponsored,SUBMITTED,SA,56291
+06/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,25376
+06/2026,190SAS Skilled Australian Sponsored,SUBMITTED,WA,80226
+06/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,32379
+06/2026,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,37675
+06/2026,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,21857
+06/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NT,19263
+06/2026,190SAS Skilled Australian Sponsored,INVITED,VIC,977
+06/2026,190SAS Skilled Australian Sponsored,INVITED,NSW,816
+06/2026,190SAS Skilled Australian Sponsored,INVITED,SA,463
+06/2026,190SAS Skilled Australian Sponsored,INVITED,ANY,374
+06/2026,190SAS Skilled Australian Sponsored,INVITED,WA,1095
+06/2026,190SAS Skilled Australian Sponsored,INVITED,ACT,200
+06/2026,190SAS Skilled Australian Sponsored,INVITED,QLD,721
+06/2026,190SAS Skilled Australian Sponsored,INVITED,TAS,157
+06/2026,190SAS Skilled Australian Sponsored,INVITED,NT,159
+06/2026,190SAS Skilled Australian Sponsored,HOLD,VIC,930
+06/2026,190SAS Skilled Australian Sponsored,HOLD,NSW,1514
+06/2026,190SAS Skilled Australian Sponsored,HOLD,SA,617
+06/2026,190SAS Skilled Australian Sponsored,HOLD,ANY,135
+06/2026,190SAS Skilled Australian Sponsored,HOLD,WA,1291
+06/2026,190SAS Skilled Australian Sponsored,HOLD,ACT,282
+06/2026,190SAS Skilled Australian Sponsored,HOLD,QLD,389
+06/2026,190SAS Skilled Australian Sponsored,HOLD,TAS,109
+06/2026,190SAS Skilled Australian Sponsored,HOLD,NT,107
+06/2026,188BI Business Innovation,LODGED,VIC,<20
+06/2026,188BI Business Innovation,LODGED,SA,<20
+06/2026,188BI Business Innovation,LODGED,QLD,<20
+06/2026,188BI Business Innovation,CLOSED,VIC,<20
+06/2026,188BI Business Innovation,CLOSED,NSW,<20
+06/2026,188BI Business Innovation,CLOSED,SA,<20
+06/2026,188BI Business Innovation,CLOSED,ANY,<20
+06/2026,188BI Business Innovation,CLOSED,WA,<20
+06/2026,188BI Business Innovation,CLOSED,ACT,<20
+06/2026,188BI Business Innovation,CLOSED,QLD,<20
+06/2026,188BI Business Innovation,CLOSED,TAS,<20
+06/2026,188BI Business Innovation,CLOSED,NT,<20
+06/2026,188SIG Significant Investor,CLOSED,VIC,<20
+06/2026,188SIG Significant Investor,CLOSED,NSW,<20
+06/2026,188SIG Significant Investor,CLOSED,QLD,<20
+06/2026,188SIG Significant Investor,CLOSED,AUSTRADE,<20
+06/2026,189PTS Points-Tested Stream,LODGED,N/A,11769
+06/2026,189PTS Points-Tested Stream,CLOSED,N/A,161386
+06/2026,189PTS Points-Tested Stream,SUBMITTED,N/A,159900
+06/2026,189PTS Points-Tested Stream,INVITED,N/A,6388
+06/2026,189PTS Points-Tested Stream,HOLD,N/A,4874
+06/2026,491SNR State or Territory Nominated - Regional,LODGED,VIC,1505
+06/2026,491SNR State or Territory Nominated - Regional,LODGED,NSW,2456
+06/2026,491SNR State or Territory Nominated - Regional,LODGED,SA,1907
+06/2026,491SNR State or Territory Nominated - Regional,LODGED,ANY,774
+06/2026,491SNR State or Territory Nominated - Regional,LODGED,WA,2613
+06/2026,491SNR State or Territory Nominated - Regional,LODGED,ACT,1202
+06/2026,491SNR State or Territory Nominated - Regional,LODGED,QLD,1451
+06/2026,491SNR State or Territory Nominated - Regional,LODGED,TAS,1270
+06/2026,491SNR State or Territory Nominated - Regional,LODGED,NT,1262
+06/2026,491SNR State or Territory Nominated - Regional,CLOSED,VIC,49932
+06/2026,491SNR State or Territory Nominated - Regional,CLOSED,NSW,66104
+06/2026,491SNR State or Territory Nominated - Regional,CLOSED,SA,42558
+06/2026,491SNR State or Territory Nominated - Regional,CLOSED,ANY,16119
+06/2026,491SNR State or Territory Nominated - Regional,CLOSED,WA,67128
+06/2026,491SNR State or Territory Nominated - Regional,CLOSED,ACT,27805
+06/2026,491SNR State or Territory Nominated - Regional,CLOSED,QLD,33974
+06/2026,491SNR State or Territory Nominated - Regional,CLOSED,TAS,19164
+06/2026,491SNR State or Territory Nominated - Regional,CLOSED,NT,16483
+06/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,68665
+06/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,78336
+06/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,63847
+06/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,24344
+06/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,107717
+06/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,38889
+06/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,37141
+06/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,28568
+06/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,29485
+06/2026,491SNR State or Territory Nominated - Regional,INVITED,VIC,283
+06/2026,491SNR State or Territory Nominated - Regional,INVITED,NSW,384
+06/2026,491SNR State or Territory Nominated - Regional,INVITED,SA,266
+06/2026,491SNR State or Territory Nominated - Regional,INVITED,ANY,251
+06/2026,491SNR State or Territory Nominated - Regional,INVITED,WA,506
+06/2026,491SNR State or Territory Nominated - Regional,INVITED,ACT,122
+06/2026,491SNR State or Territory Nominated - Regional,INVITED,QLD,264
+06/2026,491SNR State or Territory Nominated - Regional,INVITED,TAS,118
+06/2026,491SNR State or Territory Nominated - Regional,INVITED,NT,247
+06/2026,491SNR State or Territory Nominated - Regional,HOLD,VIC,642
+06/2026,491SNR State or Territory Nominated - Regional,HOLD,NSW,1116
+06/2026,491SNR State or Territory Nominated - Regional,HOLD,SA,785
+06/2026,491SNR State or Territory Nominated - Regional,HOLD,ANY,111
+06/2026,491SNR State or Territory Nominated - Regional,HOLD,WA,1749
+06/2026,491SNR State or Territory Nominated - Regional,HOLD,ACT,356
+06/2026,491SNR State or Territory Nominated - Regional,HOLD,QLD,297
+06/2026,491SNR State or Territory Nominated - Regional,HOLD,TAS,136
+06/2026,491SNR State or Territory Nominated - Regional,HOLD,NT,152
+06/2026,491FSR Family Sponsored - Regional,LODGED,N/A,229
+06/2026,491FSR Family Sponsored - Regional,CLOSED,N/A,5681
+06/2026,491FSR Family Sponsored - Regional,SUBMITTED,N/A,8026
+06/2026,491FSR Family Sponsored - Regional,INVITED,N/A,40
+06/2026,491FSR Family Sponsored - Regional,HOLD,N/A,50
+06/2026,132SBH Significant Business History,CLOSED,QLD,<20
+06/2026,188INV Investor,CLOSED,NSW,<20
+06/2026,188INV Investor,CLOSED,SA,<20
+06/2026,188INV Investor,CLOSED,ANY,<20
+06/2026,188INV Investor,CLOSED,WA,<20
+06/2026,188INV Investor,CLOSED,QLD,<20
+06/2026,188INV Investor,CLOSED,TAS,<20
+06/2026,188INV Investor,CLOSED,NT,<20
+06/2026,188EV Entrepreneur,CLOSED,VIC,<20
+06/2026,188EV Entrepreneur,CLOSED,NSW,<20
+06/2026,188EV Entrepreneur,CLOSED,SA,<20
+06/2026,188EV Entrepreneur,CLOSED,ANY,<20
+06/2026,188EV Entrepreneur,CLOSED,WA,<20
+06/2026,188EV Entrepreneur,CLOSED,ACT,<20
+06/2026,188EV Entrepreneur,CLOSED,QLD,<20
+06/2026,188EV Entrepreneur,CLOSED,TAS,<20
+06/2026,188EV Entrepreneur,CLOSED,NT,<20
+05/2026,190SAS Skilled Australian Sponsored,LODGED,VIC,3222
+05/2026,190SAS Skilled Australian Sponsored,LODGED,NSW,3191
+05/2026,190SAS Skilled Australian Sponsored,LODGED,SA,2211
+05/2026,190SAS Skilled Australian Sponsored,LODGED,ANY,788
+05/2026,190SAS Skilled Australian Sponsored,LODGED,WA,3429
+05/2026,190SAS Skilled Australian Sponsored,LODGED,ACT,1203
+05/2026,190SAS Skilled Australian Sponsored,LODGED,QLD,1794
+05/2026,190SAS Skilled Australian Sponsored,LODGED,TAS,1787
+05/2026,190SAS Skilled Australian Sponsored,LODGED,NT,1070
+05/2026,190SAS Skilled Australian Sponsored,CLOSED,VIC,73123
+05/2026,190SAS Skilled Australian Sponsored,CLOSED,NSW,91298
+05/2026,190SAS Skilled Australian Sponsored,CLOSED,SA,37761
+05/2026,190SAS Skilled Australian Sponsored,CLOSED,ANY,18221
+05/2026,190SAS Skilled Australian Sponsored,CLOSED,WA,58091
+05/2026,190SAS Skilled Australian Sponsored,CLOSED,ACT,24589
+05/2026,190SAS Skilled Australian Sponsored,CLOSED,QLD,37551
+05/2026,190SAS Skilled Australian Sponsored,CLOSED,TAS,15709
+05/2026,190SAS Skilled Australian Sponsored,CLOSED,NT,12192
+05/2026,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,80773
+05/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,87995
+05/2026,190SAS Skilled Australian Sponsored,SUBMITTED,SA,55450
+05/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,25037
+05/2026,190SAS Skilled Australian Sponsored,SUBMITTED,WA,79298
+05/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,31764
+05/2026,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,37393
+05/2026,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,21429
+05/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NT,18820
+05/2026,190SAS Skilled Australian Sponsored,INVITED,VIC,402
+05/2026,190SAS Skilled Australian Sponsored,INVITED,NSW,320
+05/2026,190SAS Skilled Australian Sponsored,INVITED,SA,344
+05/2026,190SAS Skilled Australian Sponsored,INVITED,ANY,129
+05/2026,190SAS Skilled Australian Sponsored,INVITED,WA,447
+05/2026,190SAS Skilled Australian Sponsored,INVITED,ACT,106
+05/2026,190SAS Skilled Australian Sponsored,INVITED,QLD,363
+05/2026,190SAS Skilled Australian Sponsored,INVITED,TAS,124
+05/2026,190SAS Skilled Australian Sponsored,INVITED,NT,47
+05/2026,190SAS Skilled Australian Sponsored,HOLD,VIC,897
+05/2026,190SAS Skilled Australian Sponsored,HOLD,NSW,1505
+05/2026,190SAS Skilled Australian Sponsored,HOLD,SA,605
+05/2026,190SAS Skilled Australian Sponsored,HOLD,ANY,131
+05/2026,190SAS Skilled Australian Sponsored,HOLD,WA,1230
+05/2026,190SAS Skilled Australian Sponsored,HOLD,ACT,269
+05/2026,190SAS Skilled Australian Sponsored,HOLD,QLD,375
+05/2026,190SAS Skilled Australian Sponsored,HOLD,TAS,101
+05/2026,190SAS Skilled Australian Sponsored,HOLD,NT,106
+05/2026,188BI Business Innovation,LODGED,VIC,<20
+05/2026,188BI Business Innovation,LODGED,QLD,<20
+05/2026,188BI Business Innovation,CLOSED,VIC,<20
+05/2026,188BI Business Innovation,CLOSED,NSW,<20
+05/2026,188BI Business Innovation,CLOSED,SA,<20
+05/2026,188BI Business Innovation,CLOSED,ANY,<20
+05/2026,188BI Business Innovation,CLOSED,WA,<20
+05/2026,188BI Business Innovation,CLOSED,ACT,<20
+05/2026,188BI Business Innovation,CLOSED,QLD,<20
+05/2026,188BI Business Innovation,CLOSED,TAS,<20
+05/2026,188BI Business Innovation,CLOSED,NT,<20
+05/2026,188SIG Significant Investor,LODGED,NSW,<20
+05/2026,188SIG Significant Investor,CLOSED,VIC,<20
+05/2026,188SIG Significant Investor,CLOSED,QLD,<20
+05/2026,188SIG Significant Investor,CLOSED,AUSTRADE,<20
+05/2026,189PTS Points-Tested Stream,LODGED,N/A,7556
+05/2026,189PTS Points-Tested Stream,CLOSED,N/A,155556
+05/2026,189PTS Points-Tested Stream,SUBMITTED,N/A,163487
+05/2026,189PTS Points-Tested Stream,INVITED,N/A,737
+05/2026,189PTS Points-Tested Stream,HOLD,N/A,4692
+05/2026,491SNR State or Territory Nominated - Regional,LODGED,VIC,1336
+05/2026,491SNR State or Territory Nominated - Regional,LODGED,NSW,2203
+05/2026,491SNR State or Territory Nominated - Regional,LODGED,SA,1570
+05/2026,491SNR State or Territory Nominated - Regional,LODGED,ANY,621
+05/2026,491SNR State or Territory Nominated - Regional,LODGED,WA,2380
+05/2026,491SNR State or Territory Nominated - Regional,LODGED,ACT,1126
+05/2026,491SNR State or Territory Nominated - Regional,LODGED,QLD,1250
+05/2026,491SNR State or Territory Nominated - Regional,LODGED,TAS,1063
+05/2026,491SNR State or Territory Nominated - Regional,LODGED,NT,1109
+05/2026,491SNR State or Territory Nominated - Regional,CLOSED,VIC,47800
+05/2026,491SNR State or Territory Nominated - Regional,CLOSED,NSW,62526
+05/2026,491SNR State or Territory Nominated - Regional,CLOSED,SA,40367
+05/2026,491SNR State or Territory Nominated - Regional,CLOSED,ANY,15254
+05/2026,491SNR State or Territory Nominated - Regional,CLOSED,WA,63917
+05/2026,491SNR State or Territory Nominated - Regional,CLOSED,ACT,26030
+05/2026,491SNR State or Territory Nominated - Regional,CLOSED,QLD,32485
+05/2026,491SNR State or Territory Nominated - Regional,CLOSED,TAS,18036
+05/2026,491SNR State or Territory Nominated - Regional,CLOSED,NT,15511
+05/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,67564
+05/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,77034
+05/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,62520
+05/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,23803
+05/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,105298
+05/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,38091
+05/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,36359
+05/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,28009
+05/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,28983
+05/2026,491SNR State or Territory Nominated - Regional,INVITED,VIC,150
+05/2026,491SNR State or Territory Nominated - Regional,INVITED,NSW,342
+05/2026,491SNR State or Territory Nominated - Regional,INVITED,SA,269
+05/2026,491SNR State or Territory Nominated - Regional,INVITED,ANY,107
+05/2026,491SNR State or Territory Nominated - Regional,INVITED,WA,372
+05/2026,491SNR State or Territory Nominated - Regional,INVITED,ACT,93
+05/2026,491SNR State or Territory Nominated - Regional,INVITED,QLD,166
+05/2026,491SNR State or Territory Nominated - Regional,INVITED,TAS,117
+05/2026,491SNR State or Territory Nominated - Regional,INVITED,NT,85
+05/2026,491SNR State or Territory Nominated - Regional,HOLD,VIC,634
+05/2026,491SNR State or Territory Nominated - Regional,HOLD,NSW,1128
+05/2026,491SNR State or Territory Nominated - Regional,HOLD,SA,788
+05/2026,491SNR State or Territory Nominated - Regional,HOLD,ANY,116
+05/2026,491SNR State or Territory Nominated - Regional,HOLD,WA,1686
+05/2026,491SNR State or Territory Nominated - Regional,HOLD,ACT,335
+05/2026,491SNR State or Territory Nominated - Regional,HOLD,QLD,287
+05/2026,491SNR State or Territory Nominated - Regional,HOLD,TAS,127
+05/2026,491SNR State or Territory Nominated - Regional,HOLD,NT,149
+05/2026,491FSR Family Sponsored - Regional,LODGED,N/A,210
+05/2026,491FSR Family Sponsored - Regional,CLOSED,N/A,5382
+05/2026,491FSR Family Sponsored - Regional,SUBMITTED,N/A,7680
+05/2026,491FSR Family Sponsored - Regional,INVITED,N/A,<20
+05/2026,491FSR Family Sponsored - Regional,HOLD,N/A,56
+05/2026,132SBH Significant Business History,CLOSED,QLD,<20
+05/2026,188INV Investor,CLOSED,NSW,<20
+05/2026,188INV Investor,CLOSED,SA,<20
+05/2026,188INV Investor,CLOSED,ANY,<20
+05/2026,188INV Investor,CLOSED,WA,<20
+05/2026,188INV Investor,CLOSED,QLD,<20
+05/2026,188INV Investor,CLOSED,TAS,<20
+05/2026,188INV Investor,CLOSED,NT,<20
+05/2026,188EV Entrepreneur,CLOSED,VIC,<20
+05/2026,188EV Entrepreneur,CLOSED,NSW,<20
+05/2026,188EV Entrepreneur,CLOSED,SA,<20
+05/2026,188EV Entrepreneur,CLOSED,ANY,<20
+05/2026,188EV Entrepreneur,CLOSED,WA,<20
+05/2026,188EV Entrepreneur,CLOSED,ACT,<20
+05/2026,188EV Entrepreneur,CLOSED,QLD,<20
+05/2026,188EV Entrepreneur,CLOSED,TAS,<20
+05/2026,188EV Entrepreneur,CLOSED,NT,<20
+04/2026,190SAS Skilled Australian Sponsored,LODGED,VIC,3472
+04/2026,190SAS Skilled Australian Sponsored,LODGED,NSW,3189
+04/2026,190SAS Skilled Australian Sponsored,LODGED,SA,2294
+04/2026,190SAS Skilled Australian Sponsored,LODGED,ANY,849
+04/2026,190SAS Skilled Australian Sponsored,LODGED,WA,3501
+04/2026,190SAS Skilled Australian Sponsored,LODGED,ACT,1249
+04/2026,190SAS Skilled Australian Sponsored,LODGED,QLD,1750
+04/2026,190SAS Skilled Australian Sponsored,LODGED,TAS,1849
+04/2026,190SAS Skilled Australian Sponsored,LODGED,NT,1144
+04/2026,190SAS Skilled Australian Sponsored,CLOSED,VIC,70036
+04/2026,190SAS Skilled Australian Sponsored,CLOSED,NSW,86378
+04/2026,190SAS Skilled Australian Sponsored,CLOSED,SA,35296
+04/2026,190SAS Skilled Australian Sponsored,CLOSED,ANY,17169
+04/2026,190SAS Skilled Australian Sponsored,CLOSED,WA,55004
+04/2026,190SAS Skilled Australian Sponsored,CLOSED,ACT,22953
+04/2026,190SAS Skilled Australian Sponsored,CLOSED,QLD,35587
+04/2026,190SAS Skilled Australian Sponsored,CLOSED,TAS,14590
+04/2026,190SAS Skilled Australian Sponsored,CLOSED,NT,11298
+04/2026,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,79627
+04/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,86630
+04/2026,190SAS Skilled Australian Sponsored,SUBMITTED,SA,54135
+04/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,24366
+04/2026,190SAS Skilled Australian Sponsored,SUBMITTED,WA,76983
+04/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,31159
+04/2026,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,36428
+04/2026,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,20770
+04/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NT,18277
+04/2026,190SAS Skilled Australian Sponsored,INVITED,VIC,486
+04/2026,190SAS Skilled Australian Sponsored,INVITED,NSW,499
+04/2026,190SAS Skilled Australian Sponsored,INVITED,SA,254
+04/2026,190SAS Skilled Australian Sponsored,INVITED,ANY,98
+04/2026,190SAS Skilled Australian Sponsored,INVITED,WA,592
+04/2026,190SAS Skilled Australian Sponsored,INVITED,ACT,97
+04/2026,190SAS Skilled Australian Sponsored,INVITED,QLD,339
+04/2026,190SAS Skilled Australian Sponsored,INVITED,TAS,144
+04/2026,190SAS Skilled Australian Sponsored,INVITED,NT,87
+04/2026,190SAS Skilled Australian Sponsored,HOLD,VIC,801
+04/2026,190SAS Skilled Australian Sponsored,HOLD,NSW,1446
+04/2026,190SAS Skilled Australian Sponsored,HOLD,SA,583
+04/2026,190SAS Skilled Australian Sponsored,HOLD,ANY,131
+04/2026,190SAS Skilled Australian Sponsored,HOLD,WA,1166
+04/2026,190SAS Skilled Australian Sponsored,HOLD,ACT,260
+04/2026,190SAS Skilled Australian Sponsored,HOLD,QLD,353
+04/2026,190SAS Skilled Australian Sponsored,HOLD,TAS,93
+04/2026,190SAS Skilled Australian Sponsored,HOLD,NT,100
+04/2026,188BI Business Innovation,LODGED,VIC,<20
+04/2026,188BI Business Innovation,LODGED,QLD,<20
+04/2026,188BI Business Innovation,CLOSED,VIC,<20
+04/2026,188BI Business Innovation,CLOSED,NSW,<20
+04/2026,188BI Business Innovation,CLOSED,SA,<20
+04/2026,188BI Business Innovation,CLOSED,ANY,<20
+04/2026,188BI Business Innovation,CLOSED,WA,<20
+04/2026,188BI Business Innovation,CLOSED,ACT,<20
+04/2026,188BI Business Innovation,CLOSED,QLD,<20
+04/2026,188BI Business Innovation,CLOSED,TAS,<20
+04/2026,188BI Business Innovation,CLOSED,NT,<20
+04/2026,188SIG Significant Investor,LODGED,NSW,<20
+04/2026,188SIG Significant Investor,CLOSED,VIC,<20
+04/2026,188SIG Significant Investor,CLOSED,QLD,<20
+04/2026,188SIG Significant Investor,CLOSED,AUSTRADE,<20
+04/2026,189PTS Points-Tested Stream,LODGED,N/A,8918
+04/2026,189PTS Points-Tested Stream,CLOSED,N/A,147579
+04/2026,189PTS Points-Tested Stream,SUBMITTED,N/A,158583
+04/2026,189PTS Points-Tested Stream,INVITED,N/A,790
+04/2026,189PTS Points-Tested Stream,HOLD,N/A,4434
+04/2026,491SNR State or Territory Nominated - Regional,LODGED,VIC,1533
+04/2026,491SNR State or Territory Nominated - Regional,LODGED,NSW,2319
+04/2026,491SNR State or Territory Nominated - Regional,LODGED,SA,1583
+04/2026,491SNR State or Territory Nominated - Regional,LODGED,ANY,621
+04/2026,491SNR State or Territory Nominated - Regional,LODGED,WA,2467
+04/2026,491SNR State or Territory Nominated - Regional,LODGED,ACT,1135
+04/2026,491SNR State or Territory Nominated - Regional,LODGED,QLD,1274
+04/2026,491SNR State or Territory Nominated - Regional,LODGED,TAS,1076
+04/2026,491SNR State or Territory Nominated - Regional,LODGED,NT,1137
+04/2026,491SNR State or Territory Nominated - Regional,CLOSED,VIC,45622
+04/2026,491SNR State or Territory Nominated - Regional,CLOSED,NSW,58430
+04/2026,491SNR State or Territory Nominated - Regional,CLOSED,SA,37739
+04/2026,491SNR State or Territory Nominated - Regional,CLOSED,ANY,14301
+04/2026,491SNR State or Territory Nominated - Regional,CLOSED,WA,60559
+04/2026,491SNR State or Territory Nominated - Regional,CLOSED,ACT,24169
+04/2026,491SNR State or Territory Nominated - Regional,CLOSED,QLD,30701
+04/2026,491SNR State or Territory Nominated - Regional,CLOSED,TAS,16747
+04/2026,491SNR State or Territory Nominated - Regional,CLOSED,NT,14478
+04/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,66210
+04/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,75307
+04/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,60842
+04/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,23043
+04/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,101927
+04/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,37112
+04/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,35276
+04/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,27051
+04/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,28296
+04/2026,491SNR State or Territory Nominated - Regional,INVITED,VIC,162
+04/2026,491SNR State or Territory Nominated - Regional,INVITED,NSW,133
+04/2026,491SNR State or Territory Nominated - Regional,INVITED,SA,188
+04/2026,491SNR State or Territory Nominated - Regional,INVITED,ANY,74
+04/2026,491SNR State or Territory Nominated - Regional,INVITED,WA,290
+04/2026,491SNR State or Territory Nominated - Regional,INVITED,ACT,114
+04/2026,491SNR State or Territory Nominated - Regional,INVITED,QLD,151
+04/2026,491SNR State or Territory Nominated - Regional,INVITED,TAS,100
+04/2026,491SNR State or Territory Nominated - Regional,INVITED,NT,55
+04/2026,491SNR State or Territory Nominated - Regional,HOLD,VIC,546
+04/2026,491SNR State or Territory Nominated - Regional,HOLD,NSW,1083
+04/2026,491SNR State or Territory Nominated - Regional,HOLD,SA,781
+04/2026,491SNR State or Territory Nominated - Regional,HOLD,ANY,113
+04/2026,491SNR State or Territory Nominated - Regional,HOLD,WA,1618
+04/2026,491SNR State or Territory Nominated - Regional,HOLD,ACT,335
+04/2026,491SNR State or Territory Nominated - Regional,HOLD,QLD,280
+04/2026,491SNR State or Territory Nominated - Regional,HOLD,TAS,122
+04/2026,491SNR State or Territory Nominated - Regional,HOLD,NT,149
+04/2026,491FSR Family Sponsored - Regional,LODGED,N/A,226
+04/2026,491FSR Family Sponsored - Regional,CLOSED,N/A,5039
+04/2026,491FSR Family Sponsored - Regional,SUBMITTED,N/A,7346
+04/2026,491FSR Family Sponsored - Regional,INVITED,N/A,<20
+04/2026,491FSR Family Sponsored - Regional,HOLD,N/A,52
+04/2026,132SBH Significant Business History,CLOSED,QLD,<20
+04/2026,188INV Investor,CLOSED,NSW,<20
+04/2026,188INV Investor,CLOSED,SA,<20
+04/2026,188INV Investor,CLOSED,ANY,<20
+04/2026,188INV Investor,CLOSED,WA,<20
+04/2026,188INV Investor,CLOSED,QLD,<20
+04/2026,188INV Investor,CLOSED,TAS,<20
+04/2026,188INV Investor,CLOSED,NT,<20
+04/2026,188EV Entrepreneur,CLOSED,VIC,<20
+04/2026,188EV Entrepreneur,CLOSED,NSW,<20
+04/2026,188EV Entrepreneur,CLOSED,SA,<20
+04/2026,188EV Entrepreneur,CLOSED,ANY,<20
+04/2026,188EV Entrepreneur,CLOSED,WA,<20
+04/2026,188EV Entrepreneur,CLOSED,ACT,<20
+04/2026,188EV Entrepreneur,CLOSED,QLD,<20
+04/2026,188EV Entrepreneur,CLOSED,TAS,<20
+04/2026,188EV Entrepreneur,CLOSED,NT,<20
+03/2026,190SAS Skilled Australian Sponsored,LODGED,VIC,3693
+03/2026,190SAS Skilled Australian Sponsored,LODGED,NSW,3220
+03/2026,190SAS Skilled Australian Sponsored,LODGED,SA,2346
+03/2026,190SAS Skilled Australian Sponsored,LODGED,ANY,867
+03/2026,190SAS Skilled Australian Sponsored,LODGED,WA,3530
+03/2026,190SAS Skilled Australian Sponsored,LODGED,ACT,1244
+03/2026,190SAS Skilled Australian Sponsored,LODGED,QLD,1662
+03/2026,190SAS Skilled Australian Sponsored,LODGED,TAS,1783
+03/2026,190SAS Skilled Australian Sponsored,LODGED,NT,1132
+03/2026,190SAS Skilled Australian Sponsored,CLOSED,VIC,65563
+03/2026,190SAS Skilled Australian Sponsored,CLOSED,NSW,81692
+03/2026,190SAS Skilled Australian Sponsored,CLOSED,SA,33016
+03/2026,190SAS Skilled Australian Sponsored,CLOSED,ANY,16196
+03/2026,190SAS Skilled Australian Sponsored,CLOSED,WA,52264
+03/2026,190SAS Skilled Australian Sponsored,CLOSED,ACT,21461
+03/2026,190SAS Skilled Australian Sponsored,CLOSED,QLD,33383
+03/2026,190SAS Skilled Australian Sponsored,CLOSED,TAS,13676
+03/2026,190SAS Skilled Australian Sponsored,CLOSED,NT,10518
+03/2026,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,76900
+03/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,83890
+03/2026,190SAS Skilled Australian Sponsored,SUBMITTED,SA,52405
+03/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,23493
+03/2026,190SAS Skilled Australian Sponsored,SUBMITTED,WA,74233
+03/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,30279
+03/2026,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,35114
+03/2026,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,20145
+03/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NT,17737
+03/2026,190SAS Skilled Australian Sponsored,INVITED,VIC,486
+03/2026,190SAS Skilled Australian Sponsored,INVITED,NSW,227
+03/2026,190SAS Skilled Australian Sponsored,INVITED,SA,225
+03/2026,190SAS Skilled Australian Sponsored,INVITED,ANY,137
+03/2026,190SAS Skilled Australian Sponsored,INVITED,WA,521
+03/2026,190SAS Skilled Australian Sponsored,INVITED,ACT,119
+03/2026,190SAS Skilled Australian Sponsored,INVITED,QLD,411
+03/2026,190SAS Skilled Australian Sponsored,INVITED,TAS,126
+03/2026,190SAS Skilled Australian Sponsored,INVITED,NT,77
+03/2026,190SAS Skilled Australian Sponsored,HOLD,VIC,791
+03/2026,190SAS Skilled Australian Sponsored,HOLD,NSW,1367
+03/2026,190SAS Skilled Australian Sponsored,HOLD,SA,581
+03/2026,190SAS Skilled Australian Sponsored,HOLD,ANY,126
+03/2026,190SAS Skilled Australian Sponsored,HOLD,WA,1067
+03/2026,190SAS Skilled Australian Sponsored,HOLD,ACT,256
+03/2026,190SAS Skilled Australian Sponsored,HOLD,QLD,365
+03/2026,190SAS Skilled Australian Sponsored,HOLD,TAS,97
+03/2026,190SAS Skilled Australian Sponsored,HOLD,NT,104
+03/2026,188BI Business Innovation,LODGED,VIC,<20
+03/2026,188BI Business Innovation,LODGED,SA,<20
+03/2026,188BI Business Innovation,LODGED,QLD,<20
+03/2026,188BI Business Innovation,CLOSED,VIC,<20
+03/2026,188BI Business Innovation,CLOSED,NSW,<20
+03/2026,188BI Business Innovation,CLOSED,SA,<20
+03/2026,188BI Business Innovation,CLOSED,ANY,<20
+03/2026,188BI Business Innovation,CLOSED,WA,<20
+03/2026,188BI Business Innovation,CLOSED,ACT,<20
+03/2026,188BI Business Innovation,CLOSED,QLD,<20
+03/2026,188BI Business Innovation,CLOSED,TAS,<20
+03/2026,188BI Business Innovation,CLOSED,NT,<20
+03/2026,188SIG Significant Investor,LODGED,NSW,<20
+03/2026,188SIG Significant Investor,CLOSED,VIC,<20
+03/2026,188SIG Significant Investor,CLOSED,QLD,<20
+03/2026,188SIG Significant Investor,CLOSED,AUSTRADE,<20
+03/2026,189PTS Points-Tested Stream,LODGED,N/A,9912
+03/2026,189PTS Points-Tested Stream,CLOSED,N/A,139972
+03/2026,189PTS Points-Tested Stream,SUBMITTED,N/A,153286
+03/2026,189PTS Points-Tested Stream,INVITED,N/A,749
+03/2026,189PTS Points-Tested Stream,HOLD,N/A,4259
+03/2026,491SNR State or Territory Nominated - Regional,LODGED,VIC,1677
+03/2026,491SNR State or Territory Nominated - Regional,LODGED,NSW,2254
+03/2026,491SNR State or Territory Nominated - Regional,LODGED,SA,1569
+03/2026,491SNR State or Territory Nominated - Regional,LODGED,ANY,617
+03/2026,491SNR State or Territory Nominated - Regional,LODGED,WA,2324
+03/2026,491SNR State or Territory Nominated - Regional,LODGED,ACT,1103
+03/2026,491SNR State or Territory Nominated - Regional,LODGED,QLD,1197
+03/2026,491SNR State or Territory Nominated - Regional,LODGED,TAS,1065
+03/2026,491SNR State or Territory Nominated - Regional,LODGED,NT,1138
+03/2026,491SNR State or Territory Nominated - Regional,CLOSED,VIC,42506
+03/2026,491SNR State or Territory Nominated - Regional,CLOSED,NSW,54530
+03/2026,491SNR State or Territory Nominated - Regional,CLOSED,SA,35280
+03/2026,491SNR State or Territory Nominated - Regional,CLOSED,ANY,13449
+03/2026,491SNR State or Territory Nominated - Regional,CLOSED,WA,57561
+03/2026,491SNR State or Territory Nominated - Regional,CLOSED,ACT,22467
+03/2026,491SNR State or Territory Nominated - Regional,CLOSED,QLD,28681
+03/2026,491SNR State or Territory Nominated - Regional,CLOSED,TAS,15623
+03/2026,491SNR State or Territory Nominated - Regional,CLOSED,NT,13533
+03/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,63508
+03/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,71200
+03/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,58601
+03/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,22000
+03/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,97738
+03/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,35894
+03/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,33963
+03/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,26064
+03/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,27341
+03/2026,491SNR State or Territory Nominated - Regional,INVITED,VIC,171
+03/2026,491SNR State or Territory Nominated - Regional,INVITED,NSW,291
+03/2026,491SNR State or Territory Nominated - Regional,INVITED,SA,160
+03/2026,491SNR State or Territory Nominated - Regional,INVITED,ANY,120
+03/2026,491SNR State or Territory Nominated - Regional,INVITED,WA,501
+03/2026,491SNR State or Territory Nominated - Regional,INVITED,ACT,126
+03/2026,491SNR State or Territory Nominated - Regional,INVITED,QLD,261
+03/2026,491SNR State or Territory Nominated - Regional,INVITED,TAS,73
+03/2026,491SNR State or Territory Nominated - Regional,INVITED,NT,69
+03/2026,491SNR State or Territory Nominated - Regional,HOLD,VIC,518
+03/2026,491SNR State or Territory Nominated - Regional,HOLD,NSW,1022
+03/2026,491SNR State or Territory Nominated - Regional,HOLD,SA,782
+03/2026,491SNR State or Territory Nominated - Regional,HOLD,ANY,111
+03/2026,491SNR State or Territory Nominated - Regional,HOLD,WA,1468
+03/2026,491SNR State or Territory Nominated - Regional,HOLD,ACT,324
+03/2026,491SNR State or Territory Nominated - Regional,HOLD,QLD,270
+03/2026,491SNR State or Territory Nominated - Regional,HOLD,TAS,121
+03/2026,491SNR State or Territory Nominated - Regional,HOLD,NT,145
+03/2026,491FSR Family Sponsored - Regional,LODGED,N/A,251
+03/2026,491FSR Family Sponsored - Regional,CLOSED,N/A,4723
+03/2026,491FSR Family Sponsored - Regional,SUBMITTED,N/A,6978
+03/2026,491FSR Family Sponsored - Regional,INVITED,N/A,<20
+03/2026,491FSR Family Sponsored - Regional,HOLD,N/A,49
+03/2026,132SBH Significant Business History,CLOSED,QLD,<20
+03/2026,188INV Investor,CLOSED,NSW,<20
+03/2026,188INV Investor,CLOSED,SA,<20
+03/2026,188INV Investor,CLOSED,ANY,<20
+03/2026,188INV Investor,CLOSED,WA,<20
+03/2026,188INV Investor,CLOSED,QLD,<20
+03/2026,188INV Investor,CLOSED,TAS,<20
+03/2026,188INV Investor,CLOSED,NT,<20
+03/2026,188EV Entrepreneur,CLOSED,VIC,<20
+03/2026,188EV Entrepreneur,CLOSED,NSW,<20
+03/2026,188EV Entrepreneur,CLOSED,SA,<20
+03/2026,188EV Entrepreneur,CLOSED,ANY,<20
+03/2026,188EV Entrepreneur,CLOSED,WA,<20
+03/2026,188EV Entrepreneur,CLOSED,ACT,<20
+03/2026,188EV Entrepreneur,CLOSED,QLD,<20
+03/2026,188EV Entrepreneur,CLOSED,TAS,<20
+03/2026,188EV Entrepreneur,CLOSED,NT,<20
+02/2026,190SAS Skilled Australian Sponsored,LODGED,VIC,3992
+02/2026,190SAS Skilled Australian Sponsored,LODGED,NSW,3367
+02/2026,190SAS Skilled Australian Sponsored,LODGED,SA,2456
+02/2026,190SAS Skilled Australian Sponsored,LODGED,ANY,925
+02/2026,190SAS Skilled Australian Sponsored,LODGED,WA,3608
+02/2026,190SAS Skilled Australian Sponsored,LODGED,ACT,1236
+02/2026,190SAS Skilled Australian Sponsored,LODGED,QLD,1516
+02/2026,190SAS Skilled Australian Sponsored,LODGED,TAS,1843
+02/2026,190SAS Skilled Australian Sponsored,LODGED,NT,1103
+02/2026,190SAS Skilled Australian Sponsored,CLOSED,VIC,60595
+02/2026,190SAS Skilled Australian Sponsored,CLOSED,NSW,76390
+02/2026,190SAS Skilled Australian Sponsored,CLOSED,SA,30243
+02/2026,190SAS Skilled Australian Sponsored,CLOSED,ANY,14985
+02/2026,190SAS Skilled Australian Sponsored,CLOSED,WA,49172
+02/2026,190SAS Skilled Australian Sponsored,CLOSED,ACT,19718
+02/2026,190SAS Skilled Australian Sponsored,CLOSED,QLD,30903
+02/2026,190SAS Skilled Australian Sponsored,CLOSED,TAS,12457
+02/2026,190SAS Skilled Australian Sponsored,CLOSED,NT,9570
+02/2026,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,74702
+02/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,81481
+02/2026,190SAS Skilled Australian Sponsored,SUBMITTED,SA,50792
+02/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,22715
+02/2026,190SAS Skilled Australian Sponsored,SUBMITTED,WA,70849
+02/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,29466
+02/2026,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,34130
+02/2026,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,19432
+02/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NT,17129
+02/2026,190SAS Skilled Australian Sponsored,INVITED,VIC,406
+02/2026,190SAS Skilled Australian Sponsored,INVITED,NSW,295
+02/2026,190SAS Skilled Australian Sponsored,INVITED,SA,261
+02/2026,190SAS Skilled Australian Sponsored,INVITED,ANY,141
+02/2026,190SAS Skilled Australian Sponsored,INVITED,WA,466
+02/2026,190SAS Skilled Australian Sponsored,INVITED,ACT,122
+02/2026,190SAS Skilled Australian Sponsored,INVITED,QLD,415
+02/2026,190SAS Skilled Australian Sponsored,INVITED,TAS,89
+02/2026,190SAS Skilled Australian Sponsored,INVITED,NT,133
+02/2026,190SAS Skilled Australian Sponsored,HOLD,VIC,754
+02/2026,190SAS Skilled Australian Sponsored,HOLD,NSW,1298
+02/2026,190SAS Skilled Australian Sponsored,HOLD,SA,559
+02/2026,190SAS Skilled Australian Sponsored,HOLD,ANY,123
+02/2026,190SAS Skilled Australian Sponsored,HOLD,WA,993
+02/2026,190SAS Skilled Australian Sponsored,HOLD,ACT,251
+02/2026,190SAS Skilled Australian Sponsored,HOLD,QLD,362
+02/2026,190SAS Skilled Australian Sponsored,HOLD,TAS,100
+02/2026,190SAS Skilled Australian Sponsored,HOLD,NT,107
+02/2026,188BI Business Innovation,LODGED,VIC,<20
+02/2026,188BI Business Innovation,LODGED,SA,<20
+02/2026,188BI Business Innovation,LODGED,QLD,<20
+02/2026,188BI Business Innovation,CLOSED,VIC,<20
+02/2026,188BI Business Innovation,CLOSED,NSW,<20
+02/2026,188BI Business Innovation,CLOSED,SA,<20
+02/2026,188BI Business Innovation,CLOSED,ANY,<20
+02/2026,188BI Business Innovation,CLOSED,WA,<20
+02/2026,188BI Business Innovation,CLOSED,ACT,<20
+02/2026,188BI Business Innovation,CLOSED,QLD,<20
+02/2026,188BI Business Innovation,CLOSED,TAS,<20
+02/2026,188BI Business Innovation,CLOSED,NT,<20
+02/2026,188SIG Significant Investor,LODGED,NSW,<20
+02/2026,188SIG Significant Investor,CLOSED,VIC,<20
+02/2026,188SIG Significant Investor,CLOSED,QLD,<20
+02/2026,188SIG Significant Investor,CLOSED,AUSTRADE,<20
+02/2026,189PTS Points-Tested Stream,LODGED,N/A,11153
+02/2026,189PTS Points-Tested Stream,CLOSED,N/A,131306
+02/2026,189PTS Points-Tested Stream,SUBMITTED,N/A,148332
+02/2026,189PTS Points-Tested Stream,INVITED,N/A,702
+02/2026,189PTS Points-Tested Stream,HOLD,N/A,4063
+02/2026,491SNR State or Territory Nominated - Regional,LODGED,VIC,1789
+02/2026,491SNR State or Territory Nominated - Regional,LODGED,NSW,2109
+02/2026,491SNR State or Territory Nominated - Regional,LODGED,SA,1579
+02/2026,491SNR State or Territory Nominated - Regional,LODGED,ANY,626
+02/2026,491SNR State or Territory Nominated - Regional,LODGED,WA,2342
+02/2026,491SNR State or Territory Nominated - Regional,LODGED,ACT,1074
+02/2026,491SNR State or Territory Nominated - Regional,LODGED,QLD,1020
+02/2026,491SNR State or Territory Nominated - Regional,LODGED,TAS,1094
+02/2026,491SNR State or Territory Nominated - Regional,LODGED,NT,1086
+02/2026,491SNR State or Territory Nominated - Regional,CLOSED,VIC,38818
+02/2026,491SNR State or Territory Nominated - Regional,CLOSED,NSW,50018
+02/2026,491SNR State or Territory Nominated - Regional,CLOSED,SA,32324
+02/2026,491SNR State or Territory Nominated - Regional,CLOSED,ANY,12327
+02/2026,491SNR State or Territory Nominated - Regional,CLOSED,WA,53942
+02/2026,491SNR State or Territory Nominated - Regional,CLOSED,ACT,20435
+02/2026,491SNR State or Territory Nominated - Regional,CLOSED,QLD,26342
+02/2026,491SNR State or Territory Nominated - Regional,CLOSED,TAS,14149
+02/2026,491SNR State or Territory Nominated - Regional,CLOSED,NT,12422
+02/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,61374
+02/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,69141
+02/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,56564
+02/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,21223
+02/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,93324
+02/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,34764
+02/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,32823
+02/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,24889
+02/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,26488
+02/2026,491SNR State or Territory Nominated - Regional,INVITED,VIC,249
+02/2026,491SNR State or Territory Nominated - Regional,INVITED,NSW,307
+02/2026,491SNR State or Territory Nominated - Regional,INVITED,SA,187
+02/2026,491SNR State or Territory Nominated - Regional,INVITED,ANY,131
+02/2026,491SNR State or Territory Nominated - Regional,INVITED,WA,440
+02/2026,491SNR State or Territory Nominated - Regional,INVITED,ACT,117
+02/2026,491SNR State or Territory Nominated - Regional,INVITED,QLD,336
+02/2026,491SNR State or Territory Nominated - Regional,INVITED,TAS,87
+02/2026,491SNR State or Territory Nominated - Regional,INVITED,NT,157
+02/2026,491SNR State or Territory Nominated - Regional,HOLD,VIC,508
+02/2026,491SNR State or Territory Nominated - Regional,HOLD,NSW,993
+02/2026,491SNR State or Territory Nominated - Regional,HOLD,SA,780
+02/2026,491SNR State or Territory Nominated - Regional,HOLD,ANY,107
+02/2026,491SNR State or Territory Nominated - Regional,HOLD,WA,1374
+02/2026,491SNR State or Territory Nominated - Regional,HOLD,ACT,329
+02/2026,491SNR State or Territory Nominated - Regional,HOLD,QLD,272
+02/2026,491SNR State or Territory Nominated - Regional,HOLD,TAS,128
+02/2026,491SNR State or Territory Nominated - Regional,HOLD,NT,151
+02/2026,491FSR Family Sponsored - Regional,LODGED,N/A,293
+02/2026,491FSR Family Sponsored - Regional,CLOSED,N/A,4351
+02/2026,491FSR Family Sponsored - Regional,SUBMITTED,N/A,6619
+02/2026,491FSR Family Sponsored - Regional,INVITED,N/A,<20
+02/2026,491FSR Family Sponsored - Regional,HOLD,N/A,49
+02/2026,132SBH Significant Business History,CLOSED,QLD,<20
+02/2026,188INV Investor,CLOSED,NSW,<20
+02/2026,188INV Investor,CLOSED,SA,<20
+02/2026,188INV Investor,CLOSED,ANY,<20
+02/2026,188INV Investor,CLOSED,WA,<20
+02/2026,188INV Investor,CLOSED,QLD,<20
+02/2026,188INV Investor,CLOSED,TAS,<20
+02/2026,188INV Investor,CLOSED,NT,<20
+02/2026,188EV Entrepreneur,CLOSED,VIC,<20
+02/2026,188EV Entrepreneur,CLOSED,NSW,<20
+02/2026,188EV Entrepreneur,CLOSED,SA,<20
+02/2026,188EV Entrepreneur,CLOSED,ANY,<20
+02/2026,188EV Entrepreneur,CLOSED,WA,<20
+02/2026,188EV Entrepreneur,CLOSED,ACT,<20
+02/2026,188EV Entrepreneur,CLOSED,QLD,<20
+02/2026,188EV Entrepreneur,CLOSED,TAS,<20
+02/2026,188EV Entrepreneur,CLOSED,NT,<20
+01/2026,190SAS Skilled Australian Sponsored,LODGED,VIC,3996
+01/2026,190SAS Skilled Australian Sponsored,LODGED,NSW,3458
+01/2026,190SAS Skilled Australian Sponsored,LODGED,SA,2432
+01/2026,190SAS Skilled Australian Sponsored,LODGED,ANY,939
+01/2026,190SAS Skilled Australian Sponsored,LODGED,WA,3653
+01/2026,190SAS Skilled Australian Sponsored,LODGED,ACT,1235
+01/2026,190SAS Skilled Australian Sponsored,LODGED,QLD,1489
+01/2026,190SAS Skilled Australian Sponsored,LODGED,TAS,1849
+01/2026,190SAS Skilled Australian Sponsored,LODGED,NT,990
+01/2026,190SAS Skilled Australian Sponsored,CLOSED,VIC,56664
+01/2026,190SAS Skilled Australian Sponsored,CLOSED,NSW,71496
+01/2026,190SAS Skilled Australian Sponsored,CLOSED,SA,27976
+01/2026,190SAS Skilled Australian Sponsored,CLOSED,ANY,14033
+01/2026,190SAS Skilled Australian Sponsored,CLOSED,WA,46525
+01/2026,190SAS Skilled Australian Sponsored,CLOSED,ACT,18167
+01/2026,190SAS Skilled Australian Sponsored,CLOSED,QLD,28705
+01/2026,190SAS Skilled Australian Sponsored,CLOSED,TAS,11494
+01/2026,190SAS Skilled Australian Sponsored,CLOSED,NT,8791
+01/2026,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,71970
+01/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,78033
+01/2026,190SAS Skilled Australian Sponsored,SUBMITTED,SA,48995
+01/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,21909
+01/2026,190SAS Skilled Australian Sponsored,SUBMITTED,WA,67835
+01/2026,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,28457
+01/2026,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,33117
+01/2026,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,18532
+01/2026,190SAS Skilled Australian Sponsored,SUBMITTED,NT,16646
+01/2026,190SAS Skilled Australian Sponsored,INVITED,VIC,400
+01/2026,190SAS Skilled Australian Sponsored,INVITED,NSW,212
+01/2026,190SAS Skilled Australian Sponsored,INVITED,SA,239
+01/2026,190SAS Skilled Australian Sponsored,INVITED,ANY,79
+01/2026,190SAS Skilled Australian Sponsored,INVITED,WA,288
+01/2026,190SAS Skilled Australian Sponsored,INVITED,ACT,87
+01/2026,190SAS Skilled Australian Sponsored,INVITED,QLD,203
+01/2026,190SAS Skilled Australian Sponsored,INVITED,TAS,84
+01/2026,190SAS Skilled Australian Sponsored,INVITED,NT,112
+01/2026,190SAS Skilled Australian Sponsored,HOLD,VIC,712
+01/2026,190SAS Skilled Australian Sponsored,HOLD,NSW,1211
+01/2026,190SAS Skilled Australian Sponsored,HOLD,SA,520
+01/2026,190SAS Skilled Australian Sponsored,HOLD,ANY,125
+01/2026,190SAS Skilled Australian Sponsored,HOLD,WA,946
+01/2026,190SAS Skilled Australian Sponsored,HOLD,ACT,236
+01/2026,190SAS Skilled Australian Sponsored,HOLD,QLD,343
+01/2026,190SAS Skilled Australian Sponsored,HOLD,TAS,97
+01/2026,190SAS Skilled Australian Sponsored,HOLD,NT,97
+01/2026,188BI Business Innovation,LODGED,VIC,<20
+01/2026,188BI Business Innovation,LODGED,SA,<20
+01/2026,188BI Business Innovation,LODGED,QLD,<20
+01/2026,188BI Business Innovation,CLOSED,VIC,<20
+01/2026,188BI Business Innovation,CLOSED,NSW,<20
+01/2026,188BI Business Innovation,CLOSED,SA,<20
+01/2026,188BI Business Innovation,CLOSED,ANY,<20
+01/2026,188BI Business Innovation,CLOSED,WA,<20
+01/2026,188BI Business Innovation,CLOSED,ACT,<20
+01/2026,188BI Business Innovation,CLOSED,QLD,<20
+01/2026,188BI Business Innovation,CLOSED,TAS,<20
+01/2026,188BI Business Innovation,CLOSED,NT,<20
+01/2026,188SIG Significant Investor,LODGED,NSW,<20
+01/2026,188SIG Significant Investor,CLOSED,VIC,<20
+01/2026,188SIG Significant Investor,CLOSED,QLD,<20
+01/2026,188SIG Significant Investor,CLOSED,AUSTRADE,<20
+01/2026,189PTS Points-Tested Stream,LODGED,N/A,11780
+01/2026,189PTS Points-Tested Stream,CLOSED,N/A,124084
+01/2026,189PTS Points-Tested Stream,SUBMITTED,N/A,142393
+01/2026,189PTS Points-Tested Stream,INVITED,N/A,520
+01/2026,189PTS Points-Tested Stream,HOLD,N/A,3888
+01/2026,491SNR State or Territory Nominated - Regional,LODGED,VIC,1828
+01/2026,491SNR State or Territory Nominated - Regional,LODGED,NSW,2145
+01/2026,491SNR State or Territory Nominated - Regional,LODGED,SA,1548
+01/2026,491SNR State or Territory Nominated - Regional,LODGED,ANY,636
+01/2026,491SNR State or Territory Nominated - Regional,LODGED,WA,2377
+01/2026,491SNR State or Territory Nominated - Regional,LODGED,ACT,1038
+01/2026,491SNR State or Territory Nominated - Regional,LODGED,QLD,944
+01/2026,491SNR State or Territory Nominated - Regional,LODGED,TAS,1093
+01/2026,491SNR State or Territory Nominated - Regional,LODGED,NT,1019
+01/2026,491SNR State or Territory Nominated - Regional,CLOSED,VIC,35835
+01/2026,491SNR State or Territory Nominated - Regional,CLOSED,NSW,45923
+01/2026,491SNR State or Territory Nominated - Regional,CLOSED,SA,29787
+01/2026,491SNR State or Territory Nominated - Regional,CLOSED,ANY,11458
+01/2026,491SNR State or Territory Nominated - Regional,CLOSED,WA,50752
+01/2026,491SNR State or Territory Nominated - Regional,CLOSED,ACT,18618
+01/2026,491SNR State or Territory Nominated - Regional,CLOSED,QLD,24070
+01/2026,491SNR State or Territory Nominated - Regional,CLOSED,TAS,12931
+01/2026,491SNR State or Territory Nominated - Regional,CLOSED,NT,11440
+01/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,59088
+01/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,66646
+01/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,54360
+01/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,20495
+01/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,89283
+01/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,33451
+01/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,31791
+01/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,23859
+01/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,25765
+01/2026,491SNR State or Territory Nominated - Regional,INVITED,VIC,179
+01/2026,491SNR State or Territory Nominated - Regional,INVITED,NSW,97
+01/2026,491SNR State or Territory Nominated - Regional,INVITED,SA,164
+01/2026,491SNR State or Territory Nominated - Regional,INVITED,ANY,54
+01/2026,491SNR State or Territory Nominated - Regional,INVITED,WA,161
+01/2026,491SNR State or Territory Nominated - Regional,INVITED,ACT,78
+01/2026,491SNR State or Territory Nominated - Regional,INVITED,QLD,162
+01/2026,491SNR State or Territory Nominated - Regional,INVITED,TAS,51
+01/2026,491SNR State or Territory Nominated - Regional,INVITED,NT,101
+01/2026,491SNR State or Territory Nominated - Regional,HOLD,VIC,469
+01/2026,491SNR State or Territory Nominated - Regional,HOLD,NSW,943
+01/2026,491SNR State or Territory Nominated - Regional,HOLD,SA,738
+01/2026,491SNR State or Territory Nominated - Regional,HOLD,ANY,106
+01/2026,491SNR State or Territory Nominated - Regional,HOLD,WA,1293
+01/2026,491SNR State or Territory Nominated - Regional,HOLD,ACT,305
+01/2026,491SNR State or Territory Nominated - Regional,HOLD,QLD,267
+01/2026,491SNR State or Territory Nominated - Regional,HOLD,TAS,122
+01/2026,491SNR State or Territory Nominated - Regional,HOLD,NT,136
+01/2026,491FSR Family Sponsored - Regional,LODGED,N/A,306
+01/2026,491FSR Family Sponsored - Regional,CLOSED,N/A,4031
+01/2026,491FSR Family Sponsored - Regional,SUBMITTED,N/A,6287
+01/2026,491FSR Family Sponsored - Regional,INVITED,N/A,<20
+01/2026,491FSR Family Sponsored - Regional,HOLD,N/A,49
+01/2026,132SBH Significant Business History,CLOSED,QLD,<20
+01/2026,188INV Investor,CLOSED,NSW,<20
+01/2026,188INV Investor,CLOSED,SA,<20
+01/2026,188INV Investor,CLOSED,ANY,<20
+01/2026,188INV Investor,CLOSED,WA,<20
+01/2026,188INV Investor,CLOSED,QLD,<20
+01/2026,188INV Investor,CLOSED,TAS,<20
+01/2026,188INV Investor,CLOSED,NT,<20
+01/2026,188EV Entrepreneur,CLOSED,VIC,<20
+01/2026,188EV Entrepreneur,CLOSED,NSW,<20
+01/2026,188EV Entrepreneur,CLOSED,SA,<20
+01/2026,188EV Entrepreneur,CLOSED,ANY,<20
+01/2026,188EV Entrepreneur,CLOSED,WA,<20
+01/2026,188EV Entrepreneur,CLOSED,ACT,<20
+01/2026,188EV Entrepreneur,CLOSED,QLD,<20
+01/2026,188EV Entrepreneur,CLOSED,TAS,<20
+01/2026,188EV Entrepreneur,CLOSED,NT,<20
+12/2025,190SAS Skilled Australian Sponsored,LODGED,VIC,3771
+12/2025,190SAS Skilled Australian Sponsored,LODGED,NSW,3408
+12/2025,190SAS Skilled Australian Sponsored,LODGED,SA,2369
+12/2025,190SAS Skilled Australian Sponsored,LODGED,ANY,929
+12/2025,190SAS Skilled Australian Sponsored,LODGED,WA,3713
+12/2025,190SAS Skilled Australian Sponsored,LODGED,ACT,1209
+12/2025,190SAS Skilled Australian Sponsored,LODGED,QLD,1393
+12/2025,190SAS Skilled Australian Sponsored,LODGED,TAS,1799
+12/2025,190SAS Skilled Australian Sponsored,LODGED,NT,915
+12/2025,190SAS Skilled Australian Sponsored,CLOSED,VIC,52270
+12/2025,190SAS Skilled Australian Sponsored,CLOSED,NSW,66524
+12/2025,190SAS Skilled Australian Sponsored,CLOSED,SA,25396
+12/2025,190SAS Skilled Australian Sponsored,CLOSED,ANY,12814
+12/2025,190SAS Skilled Australian Sponsored,CLOSED,WA,42772
+12/2025,190SAS Skilled Australian Sponsored,CLOSED,ACT,16528
+12/2025,190SAS Skilled Australian Sponsored,CLOSED,QLD,26286
+12/2025,190SAS Skilled Australian Sponsored,CLOSED,TAS,10462
+12/2025,190SAS Skilled Australian Sponsored,CLOSED,NT,7930
+12/2025,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,69017
+12/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,74900
+12/2025,190SAS Skilled Australian Sponsored,SUBMITTED,SA,47052
+12/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,21018
+12/2025,190SAS Skilled Australian Sponsored,SUBMITTED,WA,64859
+12/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,27355
+12/2025,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,31869
+12/2025,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,17618
+12/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NT,16071
+12/2025,190SAS Skilled Australian Sponsored,INVITED,VIC,1205
+12/2025,190SAS Skilled Australian Sponsored,INVITED,NSW,810
+12/2025,190SAS Skilled Australian Sponsored,INVITED,SA,413
+12/2025,190SAS Skilled Australian Sponsored,INVITED,ANY,445
+12/2025,190SAS Skilled Australian Sponsored,INVITED,WA,719
+12/2025,190SAS Skilled Australian Sponsored,INVITED,ACT,210
+12/2025,190SAS Skilled Australian Sponsored,INVITED,QLD,506
+12/2025,190SAS Skilled Australian Sponsored,INVITED,TAS,178
+12/2025,190SAS Skilled Australian Sponsored,INVITED,NT,107
+12/2025,190SAS Skilled Australian Sponsored,HOLD,VIC,674
+12/2025,190SAS Skilled Australian Sponsored,HOLD,NSW,1147
+12/2025,190SAS Skilled Australian Sponsored,HOLD,SA,502
+12/2025,190SAS Skilled Australian Sponsored,HOLD,ANY,117
+12/2025,190SAS Skilled Australian Sponsored,HOLD,WA,881
+12/2025,190SAS Skilled Australian Sponsored,HOLD,ACT,231
+12/2025,190SAS Skilled Australian Sponsored,HOLD,QLD,336
+12/2025,190SAS Skilled Australian Sponsored,HOLD,TAS,93
+12/2025,190SAS Skilled Australian Sponsored,HOLD,NT,88
+12/2025,188BI Business Innovation,LODGED,VIC,<20
+12/2025,188BI Business Innovation,LODGED,SA,<20
+12/2025,188BI Business Innovation,LODGED,QLD,<20
+12/2025,188BI Business Innovation,CLOSED,VIC,<20
+12/2025,188BI Business Innovation,CLOSED,NSW,<20
+12/2025,188BI Business Innovation,CLOSED,SA,<20
+12/2025,188BI Business Innovation,CLOSED,ANY,<20
+12/2025,188BI Business Innovation,CLOSED,WA,<20
+12/2025,188BI Business Innovation,CLOSED,ACT,<20
+12/2025,188BI Business Innovation,CLOSED,QLD,<20
+12/2025,188BI Business Innovation,CLOSED,TAS,<20
+12/2025,188BI Business Innovation,CLOSED,NT,<20
+12/2025,188SIG Significant Investor,LODGED,NSW,<20
+12/2025,188SIG Significant Investor,CLOSED,VIC,<20
+12/2025,188SIG Significant Investor,CLOSED,QLD,<20
+12/2025,188SIG Significant Investor,CLOSED,AUSTRADE,<20
+12/2025,189PTS Points-Tested Stream,LODGED,N/A,11676
+12/2025,189PTS Points-Tested Stream,CLOSED,N/A,114610
+12/2025,189PTS Points-Tested Stream,SUBMITTED,N/A,134199
+12/2025,189PTS Points-Tested Stream,INVITED,N/A,5672
+12/2025,189PTS Points-Tested Stream,HOLD,N/A,3729
+12/2025,491SNR State or Territory Nominated - Regional,LODGED,VIC,1757
+12/2025,491SNR State or Territory Nominated - Regional,LODGED,NSW,2164
+12/2025,491SNR State or Territory Nominated - Regional,LODGED,SA,1464
+12/2025,491SNR State or Territory Nominated - Regional,LODGED,ANY,627
+12/2025,491SNR State or Territory Nominated - Regional,LODGED,WA,2410
+12/2025,491SNR State or Territory Nominated - Regional,LODGED,ACT,1000
+12/2025,491SNR State or Territory Nominated - Regional,LODGED,QLD,893
+12/2025,491SNR State or Territory Nominated - Regional,LODGED,TAS,1026
+12/2025,491SNR State or Territory Nominated - Regional,LODGED,NT,964
+12/2025,491SNR State or Territory Nominated - Regional,CLOSED,VIC,32695
+12/2025,491SNR State or Territory Nominated - Regional,CLOSED,NSW,41308
+12/2025,491SNR State or Territory Nominated - Regional,CLOSED,SA,26977
+12/2025,491SNR State or Territory Nominated - Regional,CLOSED,ANY,10456
+12/2025,491SNR State or Territory Nominated - Regional,CLOSED,WA,46212
+12/2025,491SNR State or Territory Nominated - Regional,CLOSED,ACT,16784
+12/2025,491SNR State or Territory Nominated - Regional,CLOSED,QLD,21818
+12/2025,491SNR State or Territory Nominated - Regional,CLOSED,TAS,11647
+12/2025,491SNR State or Territory Nominated - Regional,CLOSED,NT,10395
+12/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,56577
+12/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,63581
+12/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,51882
+12/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,19618
+12/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,85270
+12/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,32109
+12/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,30505
+12/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,22763
+12/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,24833
+12/2025,491SNR State or Territory Nominated - Regional,INVITED,VIC,424
+12/2025,491SNR State or Territory Nominated - Regional,INVITED,NSW,262
+12/2025,491SNR State or Territory Nominated - Regional,INVITED,SA,259
+12/2025,491SNR State or Territory Nominated - Regional,INVITED,ANY,213
+12/2025,491SNR State or Territory Nominated - Regional,INVITED,WA,381
+12/2025,491SNR State or Territory Nominated - Regional,INVITED,ACT,108
+12/2025,491SNR State or Territory Nominated - Regional,INVITED,QLD,206
+12/2025,491SNR State or Territory Nominated - Regional,INVITED,TAS,90
+12/2025,491SNR State or Territory Nominated - Regional,INVITED,NT,90
+12/2025,491SNR State or Territory Nominated - Regional,HOLD,VIC,449
+12/2025,491SNR State or Territory Nominated - Regional,HOLD,NSW,891
+12/2025,491SNR State or Territory Nominated - Regional,HOLD,SA,719
+12/2025,491SNR State or Territory Nominated - Regional,HOLD,ANY,101
+12/2025,491SNR State or Territory Nominated - Regional,HOLD,WA,1228
+12/2025,491SNR State or Territory Nominated - Regional,HOLD,ACT,297
+12/2025,491SNR State or Territory Nominated - Regional,HOLD,QLD,254
+12/2025,491SNR State or Territory Nominated - Regional,HOLD,TAS,123
+12/2025,491SNR State or Territory Nominated - Regional,HOLD,NT,130
+12/2025,491FSR Family Sponsored - Regional,LODGED,N/A,276
+12/2025,491FSR Family Sponsored - Regional,CLOSED,N/A,3635
+12/2025,491FSR Family Sponsored - Regional,SUBMITTED,N/A,5854
+12/2025,491FSR Family Sponsored - Regional,INVITED,N/A,242
+12/2025,491FSR Family Sponsored - Regional,HOLD,N/A,42
+12/2025,132SBH Significant Business History,CLOSED,QLD,<20
+12/2025,188INV Investor,CLOSED,NSW,<20
+12/2025,188INV Investor,CLOSED,SA,<20
+12/2025,188INV Investor,CLOSED,ANY,<20
+12/2025,188INV Investor,CLOSED,WA,<20
+12/2025,188INV Investor,CLOSED,QLD,<20
+12/2025,188INV Investor,CLOSED,TAS,<20
+12/2025,188INV Investor,CLOSED,NT,<20
+12/2025,188EV Entrepreneur,CLOSED,VIC,<20
+12/2025,188EV Entrepreneur,CLOSED,NSW,<20
+12/2025,188EV Entrepreneur,CLOSED,SA,<20
+12/2025,188EV Entrepreneur,CLOSED,ANY,<20
+12/2025,188EV Entrepreneur,CLOSED,WA,<20
+12/2025,188EV Entrepreneur,CLOSED,ACT,<20
+12/2025,188EV Entrepreneur,CLOSED,QLD,<20
+12/2025,188EV Entrepreneur,CLOSED,TAS,<20
+12/2025,188EV Entrepreneur,CLOSED,NT,<20
+11/2025,190SAS Skilled Australian Sponsored,LODGED,VIC,3228
+11/2025,190SAS Skilled Australian Sponsored,LODGED,NSW,3066
+11/2025,190SAS Skilled Australian Sponsored,LODGED,SA,2239
+11/2025,190SAS Skilled Australian Sponsored,LODGED,ANY,849
+11/2025,190SAS Skilled Australian Sponsored,LODGED,WA,3605
+11/2025,190SAS Skilled Australian Sponsored,LODGED,ACT,1141
+11/2025,190SAS Skilled Australian Sponsored,LODGED,QLD,1181
+11/2025,190SAS Skilled Australian Sponsored,LODGED,TAS,1684
+11/2025,190SAS Skilled Australian Sponsored,LODGED,NT,821
+11/2025,190SAS Skilled Australian Sponsored,CLOSED,VIC,48444
+11/2025,190SAS Skilled Australian Sponsored,CLOSED,NSW,62062
+11/2025,190SAS Skilled Australian Sponsored,CLOSED,SA,23199
+11/2025,190SAS Skilled Australian Sponsored,CLOSED,ANY,11897
+11/2025,190SAS Skilled Australian Sponsored,CLOSED,WA,39607
+11/2025,190SAS Skilled Australian Sponsored,CLOSED,ACT,15122
+11/2025,190SAS Skilled Australian Sponsored,CLOSED,QLD,24340
+11/2025,190SAS Skilled Australian Sponsored,CLOSED,TAS,9525
+11/2025,190SAS Skilled Australian Sponsored,CLOSED,NT,7270
+11/2025,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,66644
+11/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,72346
+11/2025,190SAS Skilled Australian Sponsored,SUBMITTED,SA,44851
+11/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,20129
+11/2025,190SAS Skilled Australian Sponsored,SUBMITTED,WA,62131
+11/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,26088
+11/2025,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,30563
+11/2025,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,16877
+11/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NT,15357
+11/2025,190SAS Skilled Australian Sponsored,INVITED,VIC,1531
+11/2025,190SAS Skilled Australian Sponsored,INVITED,NSW,1206
+11/2025,190SAS Skilled Australian Sponsored,INVITED,SA,406
+11/2025,190SAS Skilled Australian Sponsored,INVITED,ANY,521
+11/2025,190SAS Skilled Australian Sponsored,INVITED,WA,901
+11/2025,190SAS Skilled Australian Sponsored,INVITED,ACT,242
+11/2025,190SAS Skilled Australian Sponsored,INVITED,QLD,676
+11/2025,190SAS Skilled Australian Sponsored,INVITED,TAS,174
+11/2025,190SAS Skilled Australian Sponsored,INVITED,NT,142
+11/2025,190SAS Skilled Australian Sponsored,HOLD,VIC,642
+11/2025,190SAS Skilled Australian Sponsored,HOLD,NSW,1106
+11/2025,190SAS Skilled Australian Sponsored,HOLD,SA,465
+11/2025,190SAS Skilled Australian Sponsored,HOLD,ANY,107
+11/2025,190SAS Skilled Australian Sponsored,HOLD,WA,824
+11/2025,190SAS Skilled Australian Sponsored,HOLD,ACT,219
+11/2025,190SAS Skilled Australian Sponsored,HOLD,QLD,313
+11/2025,190SAS Skilled Australian Sponsored,HOLD,TAS,89
+11/2025,190SAS Skilled Australian Sponsored,HOLD,NT,83
+11/2025,188BI Business Innovation,LODGED,VIC,<20
+11/2025,188BI Business Innovation,LODGED,SA,<20
+11/2025,188BI Business Innovation,LODGED,QLD,<20
+11/2025,188BI Business Innovation,CLOSED,VIC,<20
+11/2025,188BI Business Innovation,CLOSED,NSW,<20
+11/2025,188BI Business Innovation,CLOSED,SA,<20
+11/2025,188BI Business Innovation,CLOSED,ANY,<20
+11/2025,188BI Business Innovation,CLOSED,WA,<20
+11/2025,188BI Business Innovation,CLOSED,ACT,<20
+11/2025,188BI Business Innovation,CLOSED,QLD,<20
+11/2025,188BI Business Innovation,CLOSED,TAS,<20
+11/2025,188BI Business Innovation,CLOSED,NT,<20
+11/2025,188SIG Significant Investor,LODGED,NSW,<20
+11/2025,188SIG Significant Investor,CLOSED,QLD,<20
+11/2025,188SIG Significant Investor,CLOSED,AUSTRADE,<20
+11/2025,189PTS Points-Tested Stream,LODGED,N/A,10117
+11/2025,189PTS Points-Tested Stream,CLOSED,N/A,105915
+11/2025,189PTS Points-Tested Stream,SUBMITTED,N/A,129497
+11/2025,189PTS Points-Tested Stream,INVITED,N/A,8024
+11/2025,189PTS Points-Tested Stream,HOLD,N/A,3574
+11/2025,491SNR State or Territory Nominated - Regional,LODGED,VIC,1602
+11/2025,491SNR State or Territory Nominated - Regional,LODGED,NSW,2095
+11/2025,491SNR State or Territory Nominated - Regional,LODGED,SA,1391
+11/2025,491SNR State or Territory Nominated - Regional,LODGED,ANY,596
+11/2025,491SNR State or Territory Nominated - Regional,LODGED,WA,2365
+11/2025,491SNR State or Territory Nominated - Regional,LODGED,ACT,937
+11/2025,491SNR State or Territory Nominated - Regional,LODGED,QLD,820
+11/2025,491SNR State or Territory Nominated - Regional,LODGED,TAS,983
+11/2025,491SNR State or Territory Nominated - Regional,LODGED,NT,925
+11/2025,491SNR State or Territory Nominated - Regional,CLOSED,VIC,29977
+11/2025,491SNR State or Territory Nominated - Regional,CLOSED,NSW,37218
+11/2025,491SNR State or Territory Nominated - Regional,CLOSED,SA,24643
+11/2025,491SNR State or Territory Nominated - Regional,CLOSED,ANY,9576
+11/2025,491SNR State or Territory Nominated - Regional,CLOSED,WA,42259
+11/2025,491SNR State or Territory Nominated - Regional,CLOSED,ACT,15223
+11/2025,491SNR State or Territory Nominated - Regional,CLOSED,QLD,20011
+11/2025,491SNR State or Territory Nominated - Regional,CLOSED,TAS,10559
+11/2025,491SNR State or Territory Nominated - Regional,CLOSED,NT,9522
+11/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,54280
+11/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,60833
+11/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,48925
+11/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,18757
+11/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,81620
+11/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,30443
+11/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,29138
+11/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,21634
+11/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,23702
+11/2025,491SNR State or Territory Nominated - Regional,INVITED,VIC,496
+11/2025,491SNR State or Territory Nominated - Regional,INVITED,NSW,420
+11/2025,491SNR State or Territory Nominated - Regional,INVITED,SA,214
+11/2025,491SNR State or Territory Nominated - Regional,INVITED,ANY,240
+11/2025,491SNR State or Territory Nominated - Regional,INVITED,WA,452
+11/2025,491SNR State or Territory Nominated - Regional,INVITED,ACT,158
+11/2025,491SNR State or Territory Nominated - Regional,INVITED,QLD,251
+11/2025,491SNR State or Territory Nominated - Regional,INVITED,TAS,86
+11/2025,491SNR State or Territory Nominated - Regional,INVITED,NT,82
+11/2025,491SNR State or Territory Nominated - Regional,HOLD,VIC,440
+11/2025,491SNR State or Territory Nominated - Regional,HOLD,NSW,880
+11/2025,491SNR State or Territory Nominated - Regional,HOLD,SA,631
+11/2025,491SNR State or Territory Nominated - Regional,HOLD,ANY,96
+11/2025,491SNR State or Territory Nominated - Regional,HOLD,WA,1168
+11/2025,491SNR State or Territory Nominated - Regional,HOLD,ACT,286
+11/2025,491SNR State or Territory Nominated - Regional,HOLD,QLD,245
+11/2025,491SNR State or Territory Nominated - Regional,HOLD,TAS,123
+11/2025,491SNR State or Territory Nominated - Regional,HOLD,NT,124
+11/2025,491FSR Family Sponsored - Regional,LODGED,N/A,210
+11/2025,491FSR Family Sponsored - Regional,CLOSED,N/A,3307
+11/2025,491FSR Family Sponsored - Regional,SUBMITTED,N/A,5535
+11/2025,491FSR Family Sponsored - Regional,INVITED,N/A,307
+11/2025,491FSR Family Sponsored - Regional,HOLD,N/A,44
+11/2025,132SBH Significant Business History,LODGED,QLD,<20
+11/2025,188INV Investor,CLOSED,NSW,<20
+11/2025,188INV Investor,CLOSED,SA,<20
+11/2025,188INV Investor,CLOSED,ANY,<20
+11/2025,188INV Investor,CLOSED,WA,<20
+11/2025,188INV Investor,CLOSED,QLD,<20
+11/2025,188INV Investor,CLOSED,TAS,<20
+11/2025,188INV Investor,CLOSED,NT,<20
+11/2025,188EV Entrepreneur,CLOSED,VIC,<20
+11/2025,188EV Entrepreneur,CLOSED,NSW,<20
+11/2025,188EV Entrepreneur,CLOSED,SA,<20
+11/2025,188EV Entrepreneur,CLOSED,ANY,<20
+11/2025,188EV Entrepreneur,CLOSED,WA,<20
+11/2025,188EV Entrepreneur,CLOSED,ACT,<20
+11/2025,188EV Entrepreneur,CLOSED,QLD,<20
+11/2025,188EV Entrepreneur,CLOSED,TAS,<20
+11/2025,188EV Entrepreneur,CLOSED,NT,<20
+10/2025,190SAS Skilled Australian Sponsored,LODGED,VIC,2920
+10/2025,190SAS Skilled Australian Sponsored,LODGED,NSW,2803
+10/2025,190SAS Skilled Australian Sponsored,LODGED,SA,2186
+10/2025,190SAS Skilled Australian Sponsored,LODGED,ANY,787
+10/2025,190SAS Skilled Australian Sponsored,LODGED,WA,3584
+10/2025,190SAS Skilled Australian Sponsored,LODGED,ACT,1076
+10/2025,190SAS Skilled Australian Sponsored,LODGED,QLD,1083
+10/2025,190SAS Skilled Australian Sponsored,LODGED,TAS,1627
+10/2025,190SAS Skilled Australian Sponsored,LODGED,NT,752
+10/2025,190SAS Skilled Australian Sponsored,CLOSED,VIC,44456
+10/2025,190SAS Skilled Australian Sponsored,CLOSED,NSW,57119
+10/2025,190SAS Skilled Australian Sponsored,CLOSED,SA,20796
+10/2025,190SAS Skilled Australian Sponsored,CLOSED,ANY,10891
+10/2025,190SAS Skilled Australian Sponsored,CLOSED,WA,36101
+10/2025,190SAS Skilled Australian Sponsored,CLOSED,ACT,13440
+10/2025,190SAS Skilled Australian Sponsored,CLOSED,QLD,22004
+10/2025,190SAS Skilled Australian Sponsored,CLOSED,TAS,8584
+10/2025,190SAS Skilled Australian Sponsored,CLOSED,NT,6481
+10/2025,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,63926
+10/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,69414
+10/2025,190SAS Skilled Australian Sponsored,SUBMITTED,SA,41662
+10/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,19196
+10/2025,190SAS Skilled Australian Sponsored,SUBMITTED,WA,59187
+10/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,24889
+10/2025,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,29317
+10/2025,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,15928
+10/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NT,14221
+10/2025,190SAS Skilled Australian Sponsored,INVITED,VIC,161
+10/2025,190SAS Skilled Australian Sponsored,INVITED,NSW,152
+10/2025,190SAS Skilled Australian Sponsored,INVITED,SA,38
+10/2025,190SAS Skilled Australian Sponsored,INVITED,ANY,43
+10/2025,190SAS Skilled Australian Sponsored,INVITED,WA,46
+10/2025,190SAS Skilled Australian Sponsored,INVITED,ACT,<20
+10/2025,190SAS Skilled Australian Sponsored,INVITED,QLD,<20
+10/2025,190SAS Skilled Australian Sponsored,INVITED,TAS,<20
+10/2025,190SAS Skilled Australian Sponsored,INVITED,NT,22
+10/2025,190SAS Skilled Australian Sponsored,HOLD,VIC,568
+10/2025,190SAS Skilled Australian Sponsored,HOLD,NSW,978
+10/2025,190SAS Skilled Australian Sponsored,HOLD,SA,404
+10/2025,190SAS Skilled Australian Sponsored,HOLD,ANY,91
+10/2025,190SAS Skilled Australian Sponsored,HOLD,WA,752
+10/2025,190SAS Skilled Australian Sponsored,HOLD,ACT,208
+10/2025,190SAS Skilled Australian Sponsored,HOLD,QLD,293
+10/2025,190SAS Skilled Australian Sponsored,HOLD,TAS,77
+10/2025,190SAS Skilled Australian Sponsored,HOLD,NT,71
+10/2025,188BI Business Innovation,LODGED,VIC,<20
+10/2025,188BI Business Innovation,LODGED,SA,<20
+10/2025,188BI Business Innovation,LODGED,QLD,<20
+10/2025,188BI Business Innovation,CLOSED,VIC,<20
+10/2025,188BI Business Innovation,CLOSED,NSW,<20
+10/2025,188BI Business Innovation,CLOSED,SA,<20
+10/2025,188BI Business Innovation,CLOSED,ANY,<20
+10/2025,188BI Business Innovation,CLOSED,WA,<20
+10/2025,188BI Business Innovation,CLOSED,ACT,<20
+10/2025,188BI Business Innovation,CLOSED,QLD,<20
+10/2025,188BI Business Innovation,CLOSED,TAS,<20
+10/2025,188BI Business Innovation,CLOSED,NT,<20
+10/2025,188SIG Significant Investor,LODGED,NSW,<20
+10/2025,188SIG Significant Investor,CLOSED,QLD,<20
+10/2025,189PTS Points-Tested Stream,LODGED,N/A,8723
+10/2025,189PTS Points-Tested Stream,CLOSED,N/A,98572
+10/2025,189PTS Points-Tested Stream,SUBMITTED,N/A,127365
+10/2025,189PTS Points-Tested Stream,INVITED,N/A,168
+10/2025,189PTS Points-Tested Stream,HOLD,N/A,3372
+10/2025,491SNR State or Territory Nominated - Regional,LODGED,VIC,1557
+10/2025,491SNR State or Territory Nominated - Regional,LODGED,NSW,2035
+10/2025,491SNR State or Territory Nominated - Regional,LODGED,SA,1360
+10/2025,491SNR State or Territory Nominated - Regional,LODGED,ANY,571
+10/2025,491SNR State or Territory Nominated - Regional,LODGED,WA,2361
+10/2025,491SNR State or Territory Nominated - Regional,LODGED,ACT,876
+10/2025,491SNR State or Territory Nominated - Regional,LODGED,QLD,778
+10/2025,491SNR State or Territory Nominated - Regional,LODGED,TAS,972
+10/2025,491SNR State or Territory Nominated - Regional,LODGED,NT,915
+10/2025,491SNR State or Territory Nominated - Regional,CLOSED,VIC,27113
+10/2025,491SNR State or Territory Nominated - Regional,CLOSED,NSW,32515
+10/2025,491SNR State or Territory Nominated - Regional,CLOSED,SA,22058
+10/2025,491SNR State or Territory Nominated - Regional,CLOSED,ANY,8644
+10/2025,491SNR State or Territory Nominated - Regional,CLOSED,WA,37894
+10/2025,491SNR State or Territory Nominated - Regional,CLOSED,ACT,13389
+10/2025,491SNR State or Territory Nominated - Regional,CLOSED,QLD,17860
+10/2025,491SNR State or Territory Nominated - Regional,CLOSED,TAS,9413
+10/2025,491SNR State or Territory Nominated - Regional,CLOSED,NT,8407
+10/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,51167
+10/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,57152
+10/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,44769
+10/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,17540
+10/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,76336
+10/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,28730
+10/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,27412
+10/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,20045
+10/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,20185
+10/2025,491SNR State or Territory Nominated - Regional,INVITED,VIC,92
+10/2025,491SNR State or Territory Nominated - Regional,INVITED,NSW,127
+10/2025,491SNR State or Territory Nominated - Regional,INVITED,SA,27
+10/2025,491SNR State or Territory Nominated - Regional,INVITED,ANY,37
+10/2025,491SNR State or Territory Nominated - Regional,INVITED,WA,45
+10/2025,491SNR State or Territory Nominated - Regional,INVITED,ACT,20
+10/2025,491SNR State or Territory Nominated - Regional,INVITED,QLD,22
+10/2025,491SNR State or Territory Nominated - Regional,INVITED,TAS,<20
+10/2025,491SNR State or Territory Nominated - Regional,INVITED,NT,<20
+10/2025,491SNR State or Territory Nominated - Regional,HOLD,VIC,401
+10/2025,491SNR State or Territory Nominated - Regional,HOLD,NSW,864
+10/2025,491SNR State or Territory Nominated - Regional,HOLD,SA,440
+10/2025,491SNR State or Territory Nominated - Regional,HOLD,ANY,83
+10/2025,491SNR State or Territory Nominated - Regional,HOLD,WA,1092
+10/2025,491SNR State or Territory Nominated - Regional,HOLD,ACT,262
+10/2025,491SNR State or Territory Nominated - Regional,HOLD,QLD,230
+10/2025,491SNR State or Territory Nominated - Regional,HOLD,TAS,113
+10/2025,491SNR State or Territory Nominated - Regional,HOLD,NT,116
+10/2025,491FSR Family Sponsored - Regional,LODGED,N/A,182
+10/2025,491FSR Family Sponsored - Regional,CLOSED,N/A,2988
+10/2025,491FSR Family Sponsored - Regional,SUBMITTED,N/A,5193
+10/2025,491FSR Family Sponsored - Regional,INVITED,N/A,<20
+10/2025,491FSR Family Sponsored - Regional,HOLD,N/A,34
+10/2025,132SBH Significant Business History,LODGED,QLD,<20
+10/2025,188INV Investor,CLOSED,NSW,<20
+10/2025,188INV Investor,CLOSED,SA,<20
+10/2025,188INV Investor,CLOSED,ANY,<20
+10/2025,188INV Investor,CLOSED,WA,<20
+10/2025,188INV Investor,CLOSED,QLD,<20
+10/2025,188INV Investor,CLOSED,TAS,<20
+10/2025,188INV Investor,CLOSED,NT,<20
+10/2025,188EV Entrepreneur,CLOSED,VIC,<20
+10/2025,188EV Entrepreneur,CLOSED,NSW,<20
+10/2025,188EV Entrepreneur,CLOSED,SA,<20
+10/2025,188EV Entrepreneur,CLOSED,ANY,<20
+10/2025,188EV Entrepreneur,CLOSED,WA,<20
+10/2025,188EV Entrepreneur,CLOSED,ACT,<20
+10/2025,188EV Entrepreneur,CLOSED,QLD,<20
+10/2025,188EV Entrepreneur,CLOSED,TAS,<20
+10/2025,188EV Entrepreneur,CLOSED,NT,<20
+09/2025,190SAS Skilled Australian Sponsored,LODGED,VIC,2841
+09/2025,190SAS Skilled Australian Sponsored,LODGED,NSW,2871
+09/2025,190SAS Skilled Australian Sponsored,LODGED,SA,2207
+09/2025,190SAS Skilled Australian Sponsored,LODGED,ANY,767
+09/2025,190SAS Skilled Australian Sponsored,LODGED,WA,3600
+09/2025,190SAS Skilled Australian Sponsored,LODGED,ACT,1056
+09/2025,190SAS Skilled Australian Sponsored,LODGED,QLD,1023
+09/2025,190SAS Skilled Australian Sponsored,LODGED,TAS,1637
+09/2025,190SAS Skilled Australian Sponsored,LODGED,NT,715
+09/2025,190SAS Skilled Australian Sponsored,CLOSED,VIC,40024
+09/2025,190SAS Skilled Australian Sponsored,CLOSED,NSW,51674
+09/2025,190SAS Skilled Australian Sponsored,CLOSED,SA,17713
+09/2025,190SAS Skilled Australian Sponsored,CLOSED,ANY,9925
+09/2025,190SAS Skilled Australian Sponsored,CLOSED,WA,32216
+09/2025,190SAS Skilled Australian Sponsored,CLOSED,ACT,11799
+09/2025,190SAS Skilled Australian Sponsored,CLOSED,QLD,19417
+09/2025,190SAS Skilled Australian Sponsored,CLOSED,TAS,7649
+09/2025,190SAS Skilled Australian Sponsored,CLOSED,NT,5724
+09/2025,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,55511
+09/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,63263
+09/2025,190SAS Skilled Australian Sponsored,SUBMITTED,SA,38203
+09/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,17288
+09/2025,190SAS Skilled Australian Sponsored,SUBMITTED,WA,54382
+09/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,22908
+09/2025,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,26770
+09/2025,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,14283
+09/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NT,13033
+09/2025,190SAS Skilled Australian Sponsored,INVITED,VIC,500
+09/2025,190SAS Skilled Australian Sponsored,INVITED,NSW,428
+09/2025,190SAS Skilled Australian Sponsored,INVITED,SA,195
+09/2025,190SAS Skilled Australian Sponsored,INVITED,ANY,274
+09/2025,190SAS Skilled Australian Sponsored,INVITED,WA,468
+09/2025,190SAS Skilled Australian Sponsored,INVITED,ACT,99
+09/2025,190SAS Skilled Australian Sponsored,INVITED,QLD,270
+09/2025,190SAS Skilled Australian Sponsored,INVITED,TAS,84
+09/2025,190SAS Skilled Australian Sponsored,INVITED,NT,85
+09/2025,190SAS Skilled Australian Sponsored,HOLD,VIC,524
+09/2025,190SAS Skilled Australian Sponsored,HOLD,NSW,941
+09/2025,190SAS Skilled Australian Sponsored,HOLD,SA,394
+09/2025,190SAS Skilled Australian Sponsored,HOLD,ANY,91
+09/2025,190SAS Skilled Australian Sponsored,HOLD,WA,707
+09/2025,190SAS Skilled Australian Sponsored,HOLD,ACT,186
+09/2025,190SAS Skilled Australian Sponsored,HOLD,QLD,287
+09/2025,190SAS Skilled Australian Sponsored,HOLD,TAS,72
+09/2025,190SAS Skilled Australian Sponsored,HOLD,NT,72
+09/2025,188BI Business Innovation,LODGED,VIC,<20
+09/2025,188BI Business Innovation,LODGED,SA,<20
+09/2025,188BI Business Innovation,LODGED,QLD,<20
+09/2025,188BI Business Innovation,CLOSED,VIC,<20
+09/2025,188BI Business Innovation,CLOSED,NSW,<20
+09/2025,188BI Business Innovation,CLOSED,SA,<20
+09/2025,188BI Business Innovation,CLOSED,ANY,<20
+09/2025,188BI Business Innovation,CLOSED,WA,<20
+09/2025,188BI Business Innovation,CLOSED,ACT,<20
+09/2025,188BI Business Innovation,CLOSED,QLD,<20
+09/2025,188BI Business Innovation,CLOSED,TAS,<20
+09/2025,188BI Business Innovation,CLOSED,NT,<20
+09/2025,188SIG Significant Investor,LODGED,NSW,<20
+09/2025,189PTS Points-Tested Stream,LODGED,N/A,8170
+09/2025,189PTS Points-Tested Stream,CLOSED,N/A,90588
+09/2025,189PTS Points-Tested Stream,SUBMITTED,N/A,115391
+09/2025,189PTS Points-Tested Stream,INVITED,N/A,3551
+09/2025,189PTS Points-Tested Stream,HOLD,N/A,3198
+09/2025,491SNR State or Territory Nominated - Regional,LODGED,VIC,1614
+09/2025,491SNR State or Territory Nominated - Regional,LODGED,NSW,2024
+09/2025,491SNR State or Territory Nominated - Regional,LODGED,SA,1367
+09/2025,491SNR State or Territory Nominated - Regional,LODGED,ANY,550
+09/2025,491SNR State or Territory Nominated - Regional,LODGED,WA,2357
+09/2025,491SNR State or Territory Nominated - Regional,LODGED,ACT,835
+09/2025,491SNR State or Territory Nominated - Regional,LODGED,QLD,768
+09/2025,491SNR State or Territory Nominated - Regional,LODGED,TAS,954
+09/2025,491SNR State or Territory Nominated - Regional,LODGED,NT,873
+09/2025,491SNR State or Territory Nominated - Regional,CLOSED,VIC,23748
+09/2025,491SNR State or Territory Nominated - Regional,CLOSED,NSW,28565
+09/2025,491SNR State or Territory Nominated - Regional,CLOSED,SA,18767
+09/2025,491SNR State or Territory Nominated - Regional,CLOSED,ANY,7775
+09/2025,491SNR State or Territory Nominated - Regional,CLOSED,WA,33281
+09/2025,491SNR State or Territory Nominated - Regional,CLOSED,ACT,11496
+09/2025,491SNR State or Territory Nominated - Regional,CLOSED,QLD,15459
+09/2025,491SNR State or Territory Nominated - Regional,CLOSED,TAS,8176
+09/2025,491SNR State or Territory Nominated - Regional,CLOSED,NT,7259
+09/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,44286
+09/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,51595
+09/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,40763
+09/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,15790
+09/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,70155
+09/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,26281
+09/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,24876
+09/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,17456
+09/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,18219
+09/2025,491SNR State or Territory Nominated - Regional,INVITED,VIC,147
+09/2025,491SNR State or Territory Nominated - Regional,INVITED,NSW,145
+09/2025,491SNR State or Territory Nominated - Regional,INVITED,SA,97
+09/2025,491SNR State or Territory Nominated - Regional,INVITED,ANY,123
+09/2025,491SNR State or Territory Nominated - Regional,INVITED,WA,248
+09/2025,491SNR State or Territory Nominated - Regional,INVITED,ACT,50
+09/2025,491SNR State or Territory Nominated - Regional,INVITED,QLD,78
+09/2025,491SNR State or Territory Nominated - Regional,INVITED,TAS,62
+09/2025,491SNR State or Territory Nominated - Regional,INVITED,NT,70
+09/2025,491SNR State or Territory Nominated - Regional,HOLD,VIC,351
+09/2025,491SNR State or Territory Nominated - Regional,HOLD,NSW,808
+09/2025,491SNR State or Territory Nominated - Regional,HOLD,SA,421
+09/2025,491SNR State or Territory Nominated - Regional,HOLD,ANY,85
+09/2025,491SNR State or Territory Nominated - Regional,HOLD,WA,1035
+09/2025,491SNR State or Territory Nominated - Regional,HOLD,ACT,247
+09/2025,491SNR State or Territory Nominated - Regional,HOLD,QLD,232
+09/2025,491SNR State or Territory Nominated - Regional,HOLD,TAS,109
+09/2025,491SNR State or Territory Nominated - Regional,HOLD,NT,108
+09/2025,491FSR Family Sponsored - Regional,LODGED,N/A,141
+09/2025,491FSR Family Sponsored - Regional,CLOSED,N/A,2665
+09/2025,491FSR Family Sponsored - Regional,SUBMITTED,N/A,4584
+09/2025,491FSR Family Sponsored - Regional,INVITED,N/A,134
+09/2025,491FSR Family Sponsored - Regional,HOLD,N/A,37
+09/2025,132SBH Significant Business History,LODGED,QLD,<20
+09/2025,188INV Investor,CLOSED,NSW,<20
+09/2025,188INV Investor,CLOSED,SA,<20
+09/2025,188INV Investor,CLOSED,ANY,<20
+09/2025,188INV Investor,CLOSED,WA,<20
+09/2025,188INV Investor,CLOSED,QLD,<20
+09/2025,188INV Investor,CLOSED,TAS,<20
+09/2025,188INV Investor,CLOSED,NT,<20
+09/2025,188EV Entrepreneur,CLOSED,VIC,<20
+09/2025,188EV Entrepreneur,CLOSED,NSW,<20
+09/2025,188EV Entrepreneur,CLOSED,SA,<20
+09/2025,188EV Entrepreneur,CLOSED,ANY,<20
+09/2025,188EV Entrepreneur,CLOSED,WA,<20
+09/2025,188EV Entrepreneur,CLOSED,ACT,<20
+09/2025,188EV Entrepreneur,CLOSED,QLD,<20
+09/2025,188EV Entrepreneur,CLOSED,TAS,<20
+09/2025,188EV Entrepreneur,CLOSED,NT,<20
+08/2025,190SAS Skilled Australian Sponsored,LODGED,VIC,2597
+08/2025,190SAS Skilled Australian Sponsored,LODGED,NSW,2884
+08/2025,190SAS Skilled Australian Sponsored,LODGED,SA,2172
+08/2025,190SAS Skilled Australian Sponsored,LODGED,ANY,717
+08/2025,190SAS Skilled Australian Sponsored,LODGED,WA,3527
+08/2025,190SAS Skilled Australian Sponsored,LODGED,ACT,1042
+08/2025,190SAS Skilled Australian Sponsored,LODGED,QLD,917
+08/2025,190SAS Skilled Australian Sponsored,LODGED,TAS,1625
+08/2025,190SAS Skilled Australian Sponsored,LODGED,NT,681
+08/2025,190SAS Skilled Australian Sponsored,CLOSED,VIC,33368
+08/2025,190SAS Skilled Australian Sponsored,CLOSED,NSW,46096
+08/2025,190SAS Skilled Australian Sponsored,CLOSED,SA,14680
+08/2025,190SAS Skilled Australian Sponsored,CLOSED,ANY,8871
+08/2025,190SAS Skilled Australian Sponsored,CLOSED,WA,28103
+08/2025,190SAS Skilled Australian Sponsored,CLOSED,ACT,10008
+08/2025,190SAS Skilled Australian Sponsored,CLOSED,QLD,12797
+08/2025,190SAS Skilled Australian Sponsored,CLOSED,TAS,6595
+08/2025,190SAS Skilled Australian Sponsored,CLOSED,NT,4769
+08/2025,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,51546
+08/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,58851
+08/2025,190SAS Skilled Australian Sponsored,SUBMITTED,SA,35027
+08/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,15717
+08/2025,190SAS Skilled Australian Sponsored,SUBMITTED,WA,50352
+08/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,20966
+08/2025,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,23087
+08/2025,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,12984
+08/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NT,11815
+08/2025,190SAS Skilled Australian Sponsored,INVITED,VIC,920
+08/2025,190SAS Skilled Australian Sponsored,INVITED,NSW,566
+08/2025,190SAS Skilled Australian Sponsored,INVITED,SA,244
+08/2025,190SAS Skilled Australian Sponsored,INVITED,ANY,338
+08/2025,190SAS Skilled Australian Sponsored,INVITED,WA,575
+08/2025,190SAS Skilled Australian Sponsored,INVITED,ACT,84
+08/2025,190SAS Skilled Australian Sponsored,INVITED,QLD,434
+08/2025,190SAS Skilled Australian Sponsored,INVITED,TAS,65
+08/2025,190SAS Skilled Australian Sponsored,INVITED,NT,41
+08/2025,190SAS Skilled Australian Sponsored,HOLD,VIC,499
+08/2025,190SAS Skilled Australian Sponsored,HOLD,NSW,910
+08/2025,190SAS Skilled Australian Sponsored,HOLD,SA,373
+08/2025,190SAS Skilled Australian Sponsored,HOLD,ANY,80
+08/2025,190SAS Skilled Australian Sponsored,HOLD,WA,651
+08/2025,190SAS Skilled Australian Sponsored,HOLD,ACT,188
+08/2025,190SAS Skilled Australian Sponsored,HOLD,QLD,293
+08/2025,190SAS Skilled Australian Sponsored,HOLD,TAS,70
+08/2025,190SAS Skilled Australian Sponsored,HOLD,NT,71
+08/2025,188BI Business Innovation,LODGED,VIC,<20
+08/2025,188BI Business Innovation,LODGED,SA,<20
+08/2025,188BI Business Innovation,LODGED,QLD,<20
+08/2025,188BI Business Innovation,CLOSED,VIC,<20
+08/2025,188BI Business Innovation,CLOSED,NSW,<20
+08/2025,188BI Business Innovation,CLOSED,SA,<20
+08/2025,188BI Business Innovation,CLOSED,ANY,<20
+08/2025,188BI Business Innovation,CLOSED,WA,<20
+08/2025,188BI Business Innovation,CLOSED,ACT,<20
+08/2025,188BI Business Innovation,CLOSED,QLD,<20
+08/2025,188BI Business Innovation,CLOSED,TAS,<20
+08/2025,188BI Business Innovation,CLOSED,NT,<20
+08/2025,188SIG Significant Investor,LODGED,NSW,<20
+08/2025,189PTS Points-Tested Stream,LODGED,N/A,6448
+08/2025,189PTS Points-Tested Stream,CLOSED,N/A,81766
+08/2025,189PTS Points-Tested Stream,SUBMITTED,N/A,106189
+08/2025,189PTS Points-Tested Stream,INVITED,N/A,5750
+08/2025,189PTS Points-Tested Stream,HOLD,N/A,3120
+08/2025,491SNR State or Territory Nominated - Regional,LODGED,VIC,1588
+08/2025,491SNR State or Territory Nominated - Regional,LODGED,NSW,2023
+08/2025,491SNR State or Territory Nominated - Regional,LODGED,SA,1338
+08/2025,491SNR State or Territory Nominated - Regional,LODGED,ANY,526
+08/2025,491SNR State or Territory Nominated - Regional,LODGED,WA,2324
+08/2025,491SNR State or Territory Nominated - Regional,LODGED,ACT,828
+08/2025,491SNR State or Territory Nominated - Regional,LODGED,QLD,752
+08/2025,491SNR State or Territory Nominated - Regional,LODGED,TAS,921
+08/2025,491SNR State or Territory Nominated - Regional,LODGED,NT,846
+08/2025,491SNR State or Territory Nominated - Regional,CLOSED,VIC,18907
+08/2025,491SNR State or Territory Nominated - Regional,CLOSED,NSW,24787
+08/2025,491SNR State or Territory Nominated - Regional,CLOSED,SA,15552
+08/2025,491SNR State or Territory Nominated - Regional,CLOSED,ANY,6813
+08/2025,491SNR State or Territory Nominated - Regional,CLOSED,WA,28213
+08/2025,491SNR State or Territory Nominated - Regional,CLOSED,ACT,9525
+08/2025,491SNR State or Territory Nominated - Regional,CLOSED,QLD,9179
+08/2025,491SNR State or Territory Nominated - Regional,CLOSED,TAS,6838
+08/2025,491SNR State or Territory Nominated - Regional,CLOSED,NT,6104
+08/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,40863
+08/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,47454
+08/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,37177
+08/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,14249
+08/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,65200
+08/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,23870
+08/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,21090
+08/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,15843
+08/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,16386
+08/2025,491SNR State or Territory Nominated - Regional,INVITED,VIC,254
+08/2025,491SNR State or Territory Nominated - Regional,INVITED,NSW,123
+08/2025,491SNR State or Territory Nominated - Regional,INVITED,SA,119
+08/2025,491SNR State or Territory Nominated - Regional,INVITED,ANY,142
+08/2025,491SNR State or Territory Nominated - Regional,INVITED,WA,255
+08/2025,491SNR State or Territory Nominated - Regional,INVITED,ACT,28
+08/2025,491SNR State or Territory Nominated - Regional,INVITED,QLD,113
+08/2025,491SNR State or Territory Nominated - Regional,INVITED,TAS,33
+08/2025,491SNR State or Territory Nominated - Regional,INVITED,NT,24
+08/2025,491SNR State or Territory Nominated - Regional,HOLD,VIC,333
+08/2025,491SNR State or Territory Nominated - Regional,HOLD,NSW,800
+08/2025,491SNR State or Territory Nominated - Regional,HOLD,SA,411
+08/2025,491SNR State or Territory Nominated - Regional,HOLD,ANY,77
+08/2025,491SNR State or Territory Nominated - Regional,HOLD,WA,995
+08/2025,491SNR State or Territory Nominated - Regional,HOLD,ACT,243
+08/2025,491SNR State or Territory Nominated - Regional,HOLD,QLD,243
+08/2025,491SNR State or Territory Nominated - Regional,HOLD,TAS,112
+08/2025,491SNR State or Territory Nominated - Regional,HOLD,NT,109
+08/2025,491FSR Family Sponsored - Regional,LODGED,N/A,111
+08/2025,491FSR Family Sponsored - Regional,CLOSED,N/A,2282
+08/2025,491FSR Family Sponsored - Regional,SUBMITTED,N/A,3971
+08/2025,491FSR Family Sponsored - Regional,INVITED,N/A,163
+08/2025,491FSR Family Sponsored - Regional,HOLD,N/A,35
+08/2025,132SBH Significant Business History,LODGED,QLD,<20
+08/2025,188INV Investor,CLOSED,NSW,<20
+08/2025,188INV Investor,CLOSED,SA,<20
+08/2025,188INV Investor,CLOSED,ANY,<20
+08/2025,188INV Investor,CLOSED,WA,<20
+08/2025,188INV Investor,CLOSED,QLD,<20
+08/2025,188INV Investor,CLOSED,TAS,<20
+08/2025,188INV Investor,CLOSED,NT,<20
+08/2025,188EV Entrepreneur,CLOSED,VIC,<20
+08/2025,188EV Entrepreneur,CLOSED,NSW,<20
+08/2025,188EV Entrepreneur,CLOSED,SA,<20
+08/2025,188EV Entrepreneur,CLOSED,ANY,<20
+08/2025,188EV Entrepreneur,CLOSED,WA,<20
+08/2025,188EV Entrepreneur,CLOSED,ACT,<20
+08/2025,188EV Entrepreneur,CLOSED,QLD,<20
+08/2025,188EV Entrepreneur,CLOSED,TAS,<20
+08/2025,188EV Entrepreneur,CLOSED,NT,<20
+07/2025,190SAS Skilled Australian Sponsored,LODGED,VIC,2582
+07/2025,190SAS Skilled Australian Sponsored,LODGED,NSW,2864
+07/2025,190SAS Skilled Australian Sponsored,LODGED,SA,2170
+07/2025,190SAS Skilled Australian Sponsored,LODGED,ANY,681
+07/2025,190SAS Skilled Australian Sponsored,LODGED,WA,3472
+07/2025,190SAS Skilled Australian Sponsored,LODGED,ACT,1038
+07/2025,190SAS Skilled Australian Sponsored,LODGED,QLD,920
+07/2025,190SAS Skilled Australian Sponsored,LODGED,TAS,1642
+07/2025,190SAS Skilled Australian Sponsored,LODGED,NT,679
+07/2025,190SAS Skilled Australian Sponsored,CLOSED,VIC,29608
+07/2025,190SAS Skilled Australian Sponsored,CLOSED,NSW,41110
+07/2025,190SAS Skilled Australian Sponsored,CLOSED,SA,12695
+07/2025,190SAS Skilled Australian Sponsored,CLOSED,ANY,7848
+07/2025,190SAS Skilled Australian Sponsored,CLOSED,WA,23551
+07/2025,190SAS Skilled Australian Sponsored,CLOSED,ACT,8360
+07/2025,190SAS Skilled Australian Sponsored,CLOSED,QLD,11238
+07/2025,190SAS Skilled Australian Sponsored,CLOSED,TAS,5665
+07/2025,190SAS Skilled Australian Sponsored,CLOSED,NT,3976
+07/2025,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,47420
+07/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,53596
+07/2025,190SAS Skilled Australian Sponsored,SUBMITTED,SA,31276
+07/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,14257
+07/2025,190SAS Skilled Australian Sponsored,SUBMITTED,WA,46340
+07/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,18548
+07/2025,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,21062
+07/2025,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,11610
+07/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NT,10392
+07/2025,190SAS Skilled Australian Sponsored,INVITED,VIC,20
+07/2025,190SAS Skilled Australian Sponsored,INVITED,NSW,60
+07/2025,190SAS Skilled Australian Sponsored,INVITED,SA,39
+07/2025,190SAS Skilled Australian Sponsored,INVITED,ANY,29
+07/2025,190SAS Skilled Australian Sponsored,INVITED,WA,114
+07/2025,190SAS Skilled Australian Sponsored,INVITED,ACT,20
+07/2025,190SAS Skilled Australian Sponsored,INVITED,QLD,<20
+07/2025,190SAS Skilled Australian Sponsored,INVITED,TAS,<20
+07/2025,190SAS Skilled Australian Sponsored,INVITED,NT,<20
+07/2025,190SAS Skilled Australian Sponsored,HOLD,VIC,473
+07/2025,190SAS Skilled Australian Sponsored,HOLD,NSW,883
+07/2025,190SAS Skilled Australian Sponsored,HOLD,SA,357
+07/2025,190SAS Skilled Australian Sponsored,HOLD,ANY,87
+07/2025,190SAS Skilled Australian Sponsored,HOLD,WA,637
+07/2025,190SAS Skilled Australian Sponsored,HOLD,ACT,179
+07/2025,190SAS Skilled Australian Sponsored,HOLD,QLD,274
+07/2025,190SAS Skilled Australian Sponsored,HOLD,TAS,71
+07/2025,190SAS Skilled Australian Sponsored,HOLD,NT,66
+07/2025,188BI Business Innovation,LODGED,VIC,<20
+07/2025,188BI Business Innovation,LODGED,SA,<20
+07/2025,188BI Business Innovation,LODGED,QLD,<20
+07/2025,188BI Business Innovation,CLOSED,VIC,<20
+07/2025,188BI Business Innovation,CLOSED,NSW,<20
+07/2025,188BI Business Innovation,CLOSED,SA,<20
+07/2025,188BI Business Innovation,CLOSED,ANY,<20
+07/2025,188BI Business Innovation,CLOSED,WA,<20
+07/2025,188BI Business Innovation,CLOSED,ACT,<20
+07/2025,188BI Business Innovation,CLOSED,QLD,<20
+07/2025,188BI Business Innovation,CLOSED,TAS,<20
+07/2025,188BI Business Innovation,CLOSED,NT,<20
+07/2025,188SIG Significant Investor,LODGED,NSW,<20
+07/2025,189PTS Points-Tested Stream,LODGED,N/A,5981
+07/2025,189PTS Points-Tested Stream,CLOSED,N/A,73335
+07/2025,189PTS Points-Tested Stream,SUBMITTED,N/A,100979
+07/2025,189PTS Points-Tested Stream,INVITED,N/A,116
+07/2025,189PTS Points-Tested Stream,HOLD,N/A,2949
+07/2025,491SNR State or Territory Nominated - Regional,LODGED,VIC,1596
+07/2025,491SNR State or Territory Nominated - Regional,LODGED,NSW,1852
+07/2025,491SNR State or Territory Nominated - Regional,LODGED,SA,1336
+07/2025,491SNR State or Territory Nominated - Regional,LODGED,ANY,501
+07/2025,491SNR State or Territory Nominated - Regional,LODGED,WA,2222
+07/2025,491SNR State or Territory Nominated - Regional,LODGED,ACT,828
+07/2025,491SNR State or Territory Nominated - Regional,LODGED,QLD,748
+07/2025,491SNR State or Territory Nominated - Regional,LODGED,TAS,930
+07/2025,491SNR State or Territory Nominated - Regional,LODGED,NT,821
+07/2025,491SNR State or Territory Nominated - Regional,CLOSED,VIC,16147
+07/2025,491SNR State or Territory Nominated - Regional,CLOSED,NSW,21258
+07/2025,491SNR State or Territory Nominated - Regional,CLOSED,SA,13329
+07/2025,491SNR State or Territory Nominated - Regional,CLOSED,ANY,5893
+07/2025,491SNR State or Territory Nominated - Regional,CLOSED,WA,23037
+07/2025,491SNR State or Territory Nominated - Regional,CLOSED,ACT,7661
+07/2025,491SNR State or Territory Nominated - Regional,CLOSED,QLD,7896
+07/2025,491SNR State or Territory Nominated - Regional,CLOSED,TAS,5586
+07/2025,491SNR State or Territory Nominated - Regional,CLOSED,NT,4935
+07/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,36967
+07/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,42579
+07/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,33037
+07/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,12701
+07/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,59544
+07/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,21086
+07/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,18999
+07/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,14083
+07/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,14209
+07/2025,491SNR State or Territory Nominated - Regional,INVITED,VIC,22
+07/2025,491SNR State or Territory Nominated - Regional,INVITED,NSW,228
+07/2025,491SNR State or Territory Nominated - Regional,INVITED,SA,22
+07/2025,491SNR State or Territory Nominated - Regional,INVITED,ANY,31
+07/2025,491SNR State or Territory Nominated - Regional,INVITED,WA,131
+07/2025,491SNR State or Territory Nominated - Regional,INVITED,ACT,<20
+07/2025,491SNR State or Territory Nominated - Regional,INVITED,QLD,<20
+07/2025,491SNR State or Territory Nominated - Regional,INVITED,TAS,<20
+07/2025,491SNR State or Territory Nominated - Regional,INVITED,NT,38
+07/2025,491SNR State or Territory Nominated - Regional,HOLD,VIC,304
+07/2025,491SNR State or Territory Nominated - Regional,HOLD,NSW,764
+07/2025,491SNR State or Territory Nominated - Regional,HOLD,SA,386
+07/2025,491SNR State or Territory Nominated - Regional,HOLD,ANY,82
+07/2025,491SNR State or Territory Nominated - Regional,HOLD,WA,951
+07/2025,491SNR State or Territory Nominated - Regional,HOLD,ACT,234
+07/2025,491SNR State or Territory Nominated - Regional,HOLD,QLD,226
+07/2025,491SNR State or Territory Nominated - Regional,HOLD,TAS,116
+07/2025,491SNR State or Territory Nominated - Regional,HOLD,NT,103
+07/2025,491FSR Family Sponsored - Regional,LODGED,N/A,103
+07/2025,491FSR Family Sponsored - Regional,CLOSED,N/A,1982
+07/2025,491FSR Family Sponsored - Regional,SUBMITTED,N/A,3516
+07/2025,491FSR Family Sponsored - Regional,INVITED,N/A,<20
+07/2025,491FSR Family Sponsored - Regional,HOLD,N/A,28
+07/2025,132SBH Significant Business History,LODGED,QLD,<20
+07/2025,188INV Investor,CLOSED,NSW,<20
+07/2025,188INV Investor,CLOSED,SA,<20
+07/2025,188INV Investor,CLOSED,ANY,<20
+07/2025,188INV Investor,CLOSED,WA,<20
+07/2025,188INV Investor,CLOSED,QLD,<20
+07/2025,188INV Investor,CLOSED,TAS,<20
+07/2025,188INV Investor,CLOSED,NT,<20
+07/2025,188EV Entrepreneur,CLOSED,VIC,<20
+07/2025,188EV Entrepreneur,CLOSED,NSW,<20
+07/2025,188EV Entrepreneur,CLOSED,SA,<20
+07/2025,188EV Entrepreneur,CLOSED,ANY,<20
+07/2025,188EV Entrepreneur,CLOSED,WA,<20
+07/2025,188EV Entrepreneur,CLOSED,ACT,<20
+07/2025,188EV Entrepreneur,CLOSED,QLD,<20
+07/2025,188EV Entrepreneur,CLOSED,TAS,<20
+07/2025,188EV Entrepreneur,CLOSED,NT,<20
+06/2025,190SAS Skilled Australian Sponsored,LODGED,VIC,2659
+06/2025,190SAS Skilled Australian Sponsored,LODGED,NSW,2682
+06/2025,190SAS Skilled Australian Sponsored,LODGED,SA,2112
+06/2025,190SAS Skilled Australian Sponsored,LODGED,ANY,642
+06/2025,190SAS Skilled Australian Sponsored,LODGED,WA,3180
+06/2025,190SAS Skilled Australian Sponsored,LODGED,ACT,965
+06/2025,190SAS Skilled Australian Sponsored,LODGED,QLD,901
+06/2025,190SAS Skilled Australian Sponsored,LODGED,TAS,1624
+06/2025,190SAS Skilled Australian Sponsored,LODGED,NT,650
+06/2025,190SAS Skilled Australian Sponsored,CLOSED,VIC,26277
+06/2025,190SAS Skilled Australian Sponsored,CLOSED,NSW,36890
+06/2025,190SAS Skilled Australian Sponsored,CLOSED,SA,10975
+06/2025,190SAS Skilled Australian Sponsored,CLOSED,ANY,6957
+06/2025,190SAS Skilled Australian Sponsored,CLOSED,WA,21054
+06/2025,190SAS Skilled Australian Sponsored,CLOSED,ACT,7017
+06/2025,190SAS Skilled Australian Sponsored,CLOSED,QLD,9841
+06/2025,190SAS Skilled Australian Sponsored,CLOSED,TAS,4824
+06/2025,190SAS Skilled Australian Sponsored,CLOSED,NT,3301
+06/2025,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,42906
+06/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,48397
+06/2025,190SAS Skilled Australian Sponsored,SUBMITTED,SA,27857
+06/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,12718
+06/2025,190SAS Skilled Australian Sponsored,SUBMITTED,WA,41617
+06/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,16367
+06/2025,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,18893
+06/2025,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,10236
+06/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NT,9035
+06/2025,190SAS Skilled Australian Sponsored,INVITED,VIC,74
+06/2025,190SAS Skilled Australian Sponsored,INVITED,NSW,337
+06/2025,190SAS Skilled Australian Sponsored,INVITED,SA,161
+06/2025,190SAS Skilled Australian Sponsored,INVITED,ANY,95
+06/2025,190SAS Skilled Australian Sponsored,INVITED,WA,534
+06/2025,190SAS Skilled Australian Sponsored,INVITED,ACT,115
+06/2025,190SAS Skilled Australian Sponsored,INVITED,QLD,69
+06/2025,190SAS Skilled Australian Sponsored,INVITED,TAS,70
+06/2025,190SAS Skilled Australian Sponsored,INVITED,NT,51
+06/2025,190SAS Skilled Australian Sponsored,HOLD,VIC,420
+06/2025,190SAS Skilled Australian Sponsored,HOLD,NSW,819
+06/2025,190SAS Skilled Australian Sponsored,HOLD,SA,319
+06/2025,190SAS Skilled Australian Sponsored,HOLD,ANY,87
+06/2025,190SAS Skilled Australian Sponsored,HOLD,WA,568
+06/2025,190SAS Skilled Australian Sponsored,HOLD,ACT,161
+06/2025,190SAS Skilled Australian Sponsored,HOLD,QLD,235
+06/2025,190SAS Skilled Australian Sponsored,HOLD,TAS,57
+06/2025,190SAS Skilled Australian Sponsored,HOLD,NT,54
+06/2025,188BI Business Innovation,LODGED,VIC,<20
+06/2025,188BI Business Innovation,LODGED,SA,<20
+06/2025,188BI Business Innovation,LODGED,QLD,<20
+06/2025,188BI Business Innovation,CLOSED,VIC,<20
+06/2025,188BI Business Innovation,CLOSED,NSW,<20
+06/2025,188BI Business Innovation,CLOSED,SA,<20
+06/2025,188BI Business Innovation,CLOSED,ANY,<20
+06/2025,188BI Business Innovation,CLOSED,WA,<20
+06/2025,188BI Business Innovation,CLOSED,ACT,<20
+06/2025,188BI Business Innovation,CLOSED,QLD,<20
+06/2025,188SIG Significant Investor,LODGED,NSW,<20
+06/2025,189PTS Points-Tested Stream,LODGED,N/A,6046
+06/2025,189PTS Points-Tested Stream,CLOSED,N/A,66182
+06/2025,189PTS Points-Tested Stream,SUBMITTED,N/A,91020
+06/2025,189PTS Points-Tested Stream,INVITED,N/A,433
+06/2025,189PTS Points-Tested Stream,HOLD,N/A,2553
+06/2025,491SNR State or Territory Nominated - Regional,LODGED,VIC,1614
+06/2025,491SNR State or Territory Nominated - Regional,LODGED,NSW,1556
+06/2025,491SNR State or Territory Nominated - Regional,LODGED,SA,1304
+06/2025,491SNR State or Territory Nominated - Regional,LODGED,ANY,453
+06/2025,491SNR State or Territory Nominated - Regional,LODGED,WA,1973
+06/2025,491SNR State or Territory Nominated - Regional,LODGED,ACT,801
+06/2025,491SNR State or Territory Nominated - Regional,LODGED,QLD,704
+06/2025,491SNR State or Territory Nominated - Regional,LODGED,TAS,903
+06/2025,491SNR State or Territory Nominated - Regional,LODGED,NT,707
+06/2025,491SNR State or Territory Nominated - Regional,CLOSED,VIC,14046
+06/2025,491SNR State or Territory Nominated - Regional,CLOSED,NSW,18588
+06/2025,491SNR State or Territory Nominated - Regional,CLOSED,SA,11528
+06/2025,491SNR State or Territory Nominated - Regional,CLOSED,ANY,5100
+06/2025,491SNR State or Territory Nominated - Regional,CLOSED,WA,20435
+06/2025,491SNR State or Territory Nominated - Regional,CLOSED,ACT,6341
+06/2025,491SNR State or Territory Nominated - Regional,CLOSED,QLD,6847
+06/2025,491SNR State or Territory Nominated - Regional,CLOSED,TAS,4638
+06/2025,491SNR State or Territory Nominated - Regional,CLOSED,NT,4034
+06/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,33322
+06/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,38176
+06/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,29257
+06/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,11315
+06/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,53662
+06/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,18568
+06/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,16991
+06/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,12433
+06/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,12112
+06/2025,491SNR State or Territory Nominated - Regional,INVITED,VIC,70
+06/2025,491SNR State or Territory Nominated - Regional,INVITED,NSW,551
+06/2025,491SNR State or Territory Nominated - Regional,INVITED,SA,93
+06/2025,491SNR State or Territory Nominated - Regional,INVITED,ANY,97
+06/2025,491SNR State or Territory Nominated - Regional,INVITED,WA,441
+06/2025,491SNR State or Territory Nominated - Regional,INVITED,ACT,56
+06/2025,491SNR State or Territory Nominated - Regional,INVITED,QLD,83
+06/2025,491SNR State or Territory Nominated - Regional,INVITED,TAS,51
+06/2025,491SNR State or Territory Nominated - Regional,INVITED,NT,164
+06/2025,491SNR State or Territory Nominated - Regional,HOLD,VIC,268
+06/2025,491SNR State or Territory Nominated - Regional,HOLD,NSW,686
+06/2025,491SNR State or Territory Nominated - Regional,HOLD,SA,347
+06/2025,491SNR State or Territory Nominated - Regional,HOLD,ANY,85
+06/2025,491SNR State or Territory Nominated - Regional,HOLD,WA,869
+06/2025,491SNR State or Territory Nominated - Regional,HOLD,ACT,212
+06/2025,491SNR State or Territory Nominated - Regional,HOLD,QLD,200
+06/2025,491SNR State or Territory Nominated - Regional,HOLD,TAS,106
+06/2025,491SNR State or Territory Nominated - Regional,HOLD,NT,94
+06/2025,491FSR Family Sponsored - Regional,LODGED,N/A,95
+06/2025,491FSR Family Sponsored - Regional,CLOSED,N/A,1661
+06/2025,491FSR Family Sponsored - Regional,SUBMITTED,N/A,3137
+06/2025,491FSR Family Sponsored - Regional,INVITED,N/A,<20
+06/2025,491FSR Family Sponsored - Regional,HOLD,N/A,26
+06/2025,132SBH Significant Business History,LODGED,QLD,<20
+06/2025,188INV Investor,CLOSED,NSW,<20
+06/2025,188INV Investor,CLOSED,SA,<20
+06/2025,188INV Investor,CLOSED,ANY,<20
+06/2025,188EV Entrepreneur,CLOSED,VIC,<20
+06/2025,188EV Entrepreneur,CLOSED,NSW,<20
+06/2025,188EV Entrepreneur,CLOSED,SA,<20
+06/2025,188EV Entrepreneur,CLOSED,ANY,<20
+06/2025,188EV Entrepreneur,CLOSED,WA,<20
+06/2025,188EV Entrepreneur,CLOSED,ACT,<20
+06/2025,188EV Entrepreneur,CLOSED,QLD,<20
+06/2025,188EV Entrepreneur,CLOSED,NT,<20
+05/2025,190SAS Skilled Australian Sponsored,LODGED,VIC,2569
+05/2025,190SAS Skilled Australian Sponsored,LODGED,NSW,2005
+05/2025,190SAS Skilled Australian Sponsored,LODGED,SA,1778
+05/2025,190SAS Skilled Australian Sponsored,LODGED,ANY,529
+05/2025,190SAS Skilled Australian Sponsored,LODGED,WA,2131
+05/2025,190SAS Skilled Australian Sponsored,LODGED,ACT,755
+05/2025,190SAS Skilled Australian Sponsored,LODGED,QLD,809
+05/2025,190SAS Skilled Australian Sponsored,LODGED,TAS,1355
+05/2025,190SAS Skilled Australian Sponsored,LODGED,NT,625
+05/2025,190SAS Skilled Australian Sponsored,CLOSED,VIC,24012
+05/2025,190SAS Skilled Australian Sponsored,CLOSED,NSW,33190
+05/2025,190SAS Skilled Australian Sponsored,CLOSED,SA,9656
+05/2025,190SAS Skilled Australian Sponsored,CLOSED,ANY,6217
+05/2025,190SAS Skilled Australian Sponsored,CLOSED,WA,18759
+05/2025,190SAS Skilled Australian Sponsored,CLOSED,ACT,5999
+05/2025,190SAS Skilled Australian Sponsored,CLOSED,QLD,8591
+05/2025,190SAS Skilled Australian Sponsored,CLOSED,TAS,4269
+05/2025,190SAS Skilled Australian Sponsored,CLOSED,NT,2841
+05/2025,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,39357
+05/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,43684
+05/2025,190SAS Skilled Australian Sponsored,SUBMITTED,SA,25128
+05/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,11431
+05/2025,190SAS Skilled Australian Sponsored,SUBMITTED,WA,38165
+05/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,14573
+05/2025,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,17162
+05/2025,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,9213
+05/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NT,7931
+05/2025,190SAS Skilled Australian Sponsored,INVITED,VIC,140
+05/2025,190SAS Skilled Australian Sponsored,INVITED,NSW,816
+05/2025,190SAS Skilled Australian Sponsored,INVITED,SA,262
+05/2025,190SAS Skilled Australian Sponsored,INVITED,ANY,129
+05/2025,190SAS Skilled Australian Sponsored,INVITED,WA,809
+05/2025,190SAS Skilled Australian Sponsored,INVITED,ACT,188
+05/2025,190SAS Skilled Australian Sponsored,INVITED,QLD,110
+05/2025,190SAS Skilled Australian Sponsored,INVITED,TAS,196
+05/2025,190SAS Skilled Australian Sponsored,INVITED,NT,25
+05/2025,190SAS Skilled Australian Sponsored,HOLD,VIC,372
+05/2025,190SAS Skilled Australian Sponsored,HOLD,NSW,771
+05/2025,190SAS Skilled Australian Sponsored,HOLD,SA,291
+05/2025,190SAS Skilled Australian Sponsored,HOLD,ANY,77
+05/2025,190SAS Skilled Australian Sponsored,HOLD,WA,489
+05/2025,190SAS Skilled Australian Sponsored,HOLD,ACT,141
+05/2025,190SAS Skilled Australian Sponsored,HOLD,QLD,219
+05/2025,190SAS Skilled Australian Sponsored,HOLD,TAS,51
+05/2025,190SAS Skilled Australian Sponsored,HOLD,NT,45
+05/2025,188BI Business Innovation,LODGED,VIC,<20
+05/2025,188BI Business Innovation,LODGED,SA,<20
+05/2025,188BI Business Innovation,LODGED,QLD,<20
+05/2025,188BI Business Innovation,CLOSED,VIC,<20
+05/2025,188BI Business Innovation,CLOSED,NSW,<20
+05/2025,188BI Business Innovation,CLOSED,SA,<20
+05/2025,188BI Business Innovation,CLOSED,ANY,<20
+05/2025,188BI Business Innovation,CLOSED,WA,<20
+05/2025,188BI Business Innovation,CLOSED,ACT,<20
+05/2025,188BI Business Innovation,CLOSED,QLD,<20
+05/2025,188SIG Significant Investor,LODGED,NSW,<20
+05/2025,189PTS Points-Tested Stream,LODGED,N/A,5434
+05/2025,189PTS Points-Tested Stream,CLOSED,N/A,60675
+05/2025,189PTS Points-Tested Stream,SUBMITTED,N/A,82636
+05/2025,189PTS Points-Tested Stream,INVITED,N/A,637
+05/2025,189PTS Points-Tested Stream,HOLD,N/A,2217
+05/2025,491SNR State or Territory Nominated - Regional,LODGED,VIC,1502
+05/2025,491SNR State or Territory Nominated - Regional,LODGED,NSW,1192
+05/2025,491SNR State or Territory Nominated - Regional,LODGED,SA,1106
+05/2025,491SNR State or Territory Nominated - Regional,LODGED,ANY,363
+05/2025,491SNR State or Territory Nominated - Regional,LODGED,WA,1407
+05/2025,491SNR State or Territory Nominated - Regional,LODGED,ACT,687
+05/2025,491SNR State or Territory Nominated - Regional,LODGED,QLD,605
+05/2025,491SNR State or Territory Nominated - Regional,LODGED,TAS,792
+05/2025,491SNR State or Territory Nominated - Regional,LODGED,NT,566
+05/2025,491SNR State or Territory Nominated - Regional,CLOSED,VIC,12565
+05/2025,491SNR State or Territory Nominated - Regional,CLOSED,NSW,16196
+05/2025,491SNR State or Territory Nominated - Regional,CLOSED,SA,9895
+05/2025,491SNR State or Territory Nominated - Regional,CLOSED,ANY,4469
+05/2025,491SNR State or Territory Nominated - Regional,CLOSED,WA,17832
+05/2025,491SNR State or Territory Nominated - Regional,CLOSED,ACT,5298
+05/2025,491SNR State or Territory Nominated - Regional,CLOSED,QLD,5839
+05/2025,491SNR State or Territory Nominated - Regional,CLOSED,TAS,3985
+05/2025,491SNR State or Territory Nominated - Regional,CLOSED,NT,3369
+05/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,30593
+05/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,33997
+05/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,26322
+05/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,10109
+05/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,48920
+05/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,16614
+05/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,15535
+05/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,11121
+05/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,10548
+05/2025,491SNR State or Territory Nominated - Regional,INVITED,VIC,170
+05/2025,491SNR State or Territory Nominated - Regional,INVITED,NSW,198
+05/2025,491SNR State or Territory Nominated - Regional,INVITED,SA,165
+05/2025,491SNR State or Territory Nominated - Regional,INVITED,ANY,95
+05/2025,491SNR State or Territory Nominated - Regional,INVITED,WA,486
+05/2025,491SNR State or Territory Nominated - Regional,INVITED,ACT,95
+05/2025,491SNR State or Territory Nominated - Regional,INVITED,QLD,120
+05/2025,491SNR State or Territory Nominated - Regional,INVITED,TAS,118
+05/2025,491SNR State or Territory Nominated - Regional,INVITED,NT,85
+05/2025,491SNR State or Territory Nominated - Regional,HOLD,VIC,239
+05/2025,491SNR State or Territory Nominated - Regional,HOLD,NSW,622
+05/2025,491SNR State or Territory Nominated - Regional,HOLD,SA,296
+05/2025,491SNR State or Territory Nominated - Regional,HOLD,ANY,82
+05/2025,491SNR State or Territory Nominated - Regional,HOLD,WA,744
+05/2025,491SNR State or Territory Nominated - Regional,HOLD,ACT,187
+05/2025,491SNR State or Territory Nominated - Regional,HOLD,QLD,176
+05/2025,491SNR State or Territory Nominated - Regional,HOLD,TAS,91
+05/2025,491SNR State or Territory Nominated - Regional,HOLD,NT,79
+05/2025,491FSR Family Sponsored - Regional,LODGED,N/A,74
+05/2025,491FSR Family Sponsored - Regional,CLOSED,N/A,1459
+05/2025,491FSR Family Sponsored - Regional,SUBMITTED,N/A,2821
+05/2025,491FSR Family Sponsored - Regional,INVITED,N/A,<20
+05/2025,491FSR Family Sponsored - Regional,HOLD,N/A,20
+05/2025,188INV Investor,CLOSED,NSW,<20
+05/2025,188INV Investor,CLOSED,SA,<20
+05/2025,188EV Entrepreneur,CLOSED,VIC,<20
+05/2025,188EV Entrepreneur,CLOSED,NSW,<20
+05/2025,188EV Entrepreneur,CLOSED,SA,<20
+05/2025,188EV Entrepreneur,CLOSED,ANY,<20
+05/2025,188EV Entrepreneur,CLOSED,WA,<20
+05/2025,188EV Entrepreneur,CLOSED,ACT,<20
+05/2025,188EV Entrepreneur,CLOSED,QLD,<20
+05/2025,188EV Entrepreneur,CLOSED,NT,<20
+04/2025,190SAS Skilled Australian Sponsored,LODGED,VIC,2429
+04/2025,190SAS Skilled Australian Sponsored,LODGED,NSW,1338
+04/2025,190SAS Skilled Australian Sponsored,LODGED,SA,1485
+04/2025,190SAS Skilled Australian Sponsored,LODGED,ANY,426
+04/2025,190SAS Skilled Australian Sponsored,LODGED,WA,1540
+04/2025,190SAS Skilled Australian Sponsored,LODGED,ACT,591
+04/2025,190SAS Skilled Australian Sponsored,LODGED,QLD,688
+04/2025,190SAS Skilled Australian Sponsored,LODGED,TAS,1083
+04/2025,190SAS Skilled Australian Sponsored,LODGED,NT,584
+04/2025,190SAS Skilled Australian Sponsored,CLOSED,VIC,20273
+04/2025,190SAS Skilled Australian Sponsored,CLOSED,NSW,27949
+04/2025,190SAS Skilled Australian Sponsored,CLOSED,SA,7878
+04/2025,190SAS Skilled Australian Sponsored,CLOSED,ANY,5229
+04/2025,190SAS Skilled Australian Sponsored,CLOSED,WA,15581
+04/2025,190SAS Skilled Australian Sponsored,CLOSED,ACT,4596
+04/2025,190SAS Skilled Australian Sponsored,CLOSED,QLD,7208
+04/2025,190SAS Skilled Australian Sponsored,CLOSED,TAS,3476
+04/2025,190SAS Skilled Australian Sponsored,CLOSED,NT,2224
+04/2025,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,35519
+04/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,37956
+04/2025,190SAS Skilled Australian Sponsored,SUBMITTED,SA,21508
+04/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,9987
+04/2025,190SAS Skilled Australian Sponsored,SUBMITTED,WA,33980
+04/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,12566
+04/2025,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,14929
+04/2025,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,8106
+04/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NT,6814
+04/2025,190SAS Skilled Australian Sponsored,INVITED,VIC,216
+04/2025,190SAS Skilled Australian Sponsored,INVITED,NSW,554
+04/2025,190SAS Skilled Australian Sponsored,INVITED,SA,323
+04/2025,190SAS Skilled Australian Sponsored,INVITED,ANY,106
+04/2025,190SAS Skilled Australian Sponsored,INVITED,WA,337
+04/2025,190SAS Skilled Australian Sponsored,INVITED,ACT,164
+04/2025,190SAS Skilled Australian Sponsored,INVITED,QLD,152
+04/2025,190SAS Skilled Australian Sponsored,INVITED,TAS,154
+04/2025,190SAS Skilled Australian Sponsored,INVITED,NT,58
+04/2025,190SAS Skilled Australian Sponsored,HOLD,VIC,318
+04/2025,190SAS Skilled Australian Sponsored,HOLD,NSW,700
+04/2025,190SAS Skilled Australian Sponsored,HOLD,SA,228
+04/2025,190SAS Skilled Australian Sponsored,HOLD,ANY,65
+04/2025,190SAS Skilled Australian Sponsored,HOLD,WA,419
+04/2025,190SAS Skilled Australian Sponsored,HOLD,ACT,115
+04/2025,190SAS Skilled Australian Sponsored,HOLD,QLD,181
+04/2025,190SAS Skilled Australian Sponsored,HOLD,TAS,44
+04/2025,190SAS Skilled Australian Sponsored,HOLD,NT,40
+04/2025,188BI Business Innovation,LODGED,VIC,<20
+04/2025,188BI Business Innovation,LODGED,SA,<20
+04/2025,188BI Business Innovation,LODGED,QLD,<20
+04/2025,188BI Business Innovation,CLOSED,VIC,<20
+04/2025,188BI Business Innovation,CLOSED,NSW,<20
+04/2025,188BI Business Innovation,CLOSED,SA,<20
+04/2025,188BI Business Innovation,CLOSED,ANY,<20
+04/2025,188BI Business Innovation,CLOSED,WA,<20
+04/2025,188BI Business Innovation,CLOSED,ACT,<20
+04/2025,188BI Business Innovation,CLOSED,QLD,<20
+04/2025,188SIG Significant Investor,LODGED,NSW,<20
+04/2025,189PTS Points-Tested Stream,LODGED,N/A,4915
+04/2025,189PTS Points-Tested Stream,CLOSED,N/A,52917
+04/2025,189PTS Points-Tested Stream,SUBMITTED,N/A,72185
+04/2025,189PTS Points-Tested Stream,INVITED,N/A,445
+04/2025,189PTS Points-Tested Stream,HOLD,N/A,1866
+04/2025,491SNR State or Territory Nominated - Regional,LODGED,VIC,1333
+04/2025,491SNR State or Territory Nominated - Regional,LODGED,NSW,1007
+04/2025,491SNR State or Territory Nominated - Regional,LODGED,SA,937
+04/2025,491SNR State or Territory Nominated - Regional,LODGED,ANY,293
+04/2025,491SNR State or Territory Nominated - Regional,LODGED,WA,1057
+04/2025,491SNR State or Territory Nominated - Regional,LODGED,ACT,553
+04/2025,491SNR State or Territory Nominated - Regional,LODGED,QLD,511
+04/2025,491SNR State or Territory Nominated - Regional,LODGED,TAS,629
+04/2025,491SNR State or Territory Nominated - Regional,LODGED,NT,472
+04/2025,491SNR State or Territory Nominated - Regional,CLOSED,VIC,10431
+04/2025,491SNR State or Territory Nominated - Regional,CLOSED,NSW,13066
+04/2025,491SNR State or Territory Nominated - Regional,CLOSED,SA,7884
+04/2025,491SNR State or Territory Nominated - Regional,CLOSED,ANY,3655
+04/2025,491SNR State or Territory Nominated - Regional,CLOSED,WA,14332
+04/2025,491SNR State or Territory Nominated - Regional,CLOSED,ACT,3997
+04/2025,491SNR State or Territory Nominated - Regional,CLOSED,QLD,4798
+04/2025,491SNR State or Territory Nominated - Regional,CLOSED,TAS,3127
+04/2025,491SNR State or Territory Nominated - Regional,CLOSED,NT,2413
+04/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,27578
+04/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,28945
+04/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,22505
+04/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,8749
+04/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,42775
+04/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,14173
+04/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,13513
+04/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,9696
+04/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,8941
+04/2025,491SNR State or Territory Nominated - Regional,INVITED,VIC,265
+04/2025,491SNR State or Territory Nominated - Regional,INVITED,NSW,259
+04/2025,491SNR State or Territory Nominated - Regional,INVITED,SA,206
+04/2025,491SNR State or Territory Nominated - Regional,INVITED,ANY,89
+04/2025,491SNR State or Territory Nominated - Regional,INVITED,WA,277
+04/2025,491SNR State or Territory Nominated - Regional,INVITED,ACT,159
+04/2025,491SNR State or Territory Nominated - Regional,INVITED,QLD,111
+04/2025,491SNR State or Territory Nominated - Regional,INVITED,TAS,104
+04/2025,491SNR State or Territory Nominated - Regional,INVITED,NT,111
+04/2025,491SNR State or Territory Nominated - Regional,HOLD,VIC,195
+04/2025,491SNR State or Territory Nominated - Regional,HOLD,NSW,517
+04/2025,491SNR State or Territory Nominated - Regional,HOLD,SA,228
+04/2025,491SNR State or Territory Nominated - Regional,HOLD,ANY,71
+04/2025,491SNR State or Territory Nominated - Regional,HOLD,WA,618
+04/2025,491SNR State or Territory Nominated - Regional,HOLD,ACT,166
+04/2025,491SNR State or Territory Nominated - Regional,HOLD,QLD,132
+04/2025,491SNR State or Territory Nominated - Regional,HOLD,TAS,82
+04/2025,491SNR State or Territory Nominated - Regional,HOLD,NT,69
+04/2025,491FSR Family Sponsored - Regional,LODGED,N/A,70
+04/2025,491FSR Family Sponsored - Regional,CLOSED,N/A,1227
+04/2025,491FSR Family Sponsored - Regional,SUBMITTED,N/A,2471
+04/2025,491FSR Family Sponsored - Regional,INVITED,N/A,<20
+04/2025,491FSR Family Sponsored - Regional,HOLD,N/A,<20
+04/2025,188INV Investor,CLOSED,NSW,<20
+04/2025,188INV Investor,CLOSED,SA,<20
+04/2025,188EV Entrepreneur,CLOSED,VIC,<20
+04/2025,188EV Entrepreneur,CLOSED,NSW,<20
+04/2025,188EV Entrepreneur,CLOSED,SA,<20
+04/2025,188EV Entrepreneur,CLOSED,ANY,<20
+04/2025,188EV Entrepreneur,CLOSED,WA,<20
+04/2025,188EV Entrepreneur,CLOSED,ACT,<20
+04/2025,188EV Entrepreneur,CLOSED,QLD,<20
+04/2025,188EV Entrepreneur,CLOSED,NT,<20
+03/2025,190SAS Skilled Australian Sponsored,LODGED,VIC,2260
+03/2025,190SAS Skilled Australian Sponsored,LODGED,NSW,1121
+03/2025,190SAS Skilled Australian Sponsored,LODGED,SA,1232
+03/2025,190SAS Skilled Australian Sponsored,LODGED,ANY,375
+03/2025,190SAS Skilled Australian Sponsored,LODGED,WA,1278
+03/2025,190SAS Skilled Australian Sponsored,LODGED,ACT,464
+03/2025,190SAS Skilled Australian Sponsored,LODGED,QLD,571
+03/2025,190SAS Skilled Australian Sponsored,LODGED,TAS,843
+03/2025,190SAS Skilled Australian Sponsored,LODGED,NT,521
+03/2025,190SAS Skilled Australian Sponsored,CLOSED,VIC,15797
+03/2025,190SAS Skilled Australian Sponsored,CLOSED,NSW,22575
+03/2025,190SAS Skilled Australian Sponsored,CLOSED,SA,6242
+03/2025,190SAS Skilled Australian Sponsored,CLOSED,ANY,4323
+03/2025,190SAS Skilled Australian Sponsored,CLOSED,WA,12629
+03/2025,190SAS Skilled Australian Sponsored,CLOSED,ACT,3562
+03/2025,190SAS Skilled Australian Sponsored,CLOSED,QLD,5798
+03/2025,190SAS Skilled Australian Sponsored,CLOSED,TAS,2797
+03/2025,190SAS Skilled Australian Sponsored,CLOSED,NT,1750
+03/2025,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,29313
+03/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,32173
+03/2025,190SAS Skilled Australian Sponsored,SUBMITTED,SA,17787
+03/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,8324
+03/2025,190SAS Skilled Australian Sponsored,SUBMITTED,WA,28645
+03/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,10341
+03/2025,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,12505
+03/2025,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,6791
+03/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NT,5638
+03/2025,190SAS Skilled Australian Sponsored,INVITED,VIC,327
+03/2025,190SAS Skilled Australian Sponsored,INVITED,NSW,262
+03/2025,190SAS Skilled Australian Sponsored,INVITED,SA,301
+03/2025,190SAS Skilled Australian Sponsored,INVITED,ANY,88
+03/2025,190SAS Skilled Australian Sponsored,INVITED,WA,295
+03/2025,190SAS Skilled Australian Sponsored,INVITED,ACT,144
+03/2025,190SAS Skilled Australian Sponsored,INVITED,QLD,177
+03/2025,190SAS Skilled Australian Sponsored,INVITED,TAS,192
+03/2025,190SAS Skilled Australian Sponsored,INVITED,NT,85
+03/2025,190SAS Skilled Australian Sponsored,HOLD,VIC,252
+03/2025,190SAS Skilled Australian Sponsored,HOLD,NSW,581
+03/2025,190SAS Skilled Australian Sponsored,HOLD,SA,182
+03/2025,190SAS Skilled Australian Sponsored,HOLD,ANY,46
+03/2025,190SAS Skilled Australian Sponsored,HOLD,WA,333
+03/2025,190SAS Skilled Australian Sponsored,HOLD,ACT,85
+03/2025,190SAS Skilled Australian Sponsored,HOLD,QLD,151
+03/2025,190SAS Skilled Australian Sponsored,HOLD,TAS,36
+03/2025,190SAS Skilled Australian Sponsored,HOLD,NT,34
+03/2025,188BI Business Innovation,LODGED,VIC,<20
+03/2025,188BI Business Innovation,LODGED,SA,<20
+03/2025,188BI Business Innovation,LODGED,QLD,<20
+03/2025,188BI Business Innovation,CLOSED,VIC,<20
+03/2025,188BI Business Innovation,CLOSED,NSW,<20
+03/2025,188BI Business Innovation,CLOSED,SA,<20
+03/2025,188BI Business Innovation,CLOSED,ANY,<20
+03/2025,188BI Business Innovation,CLOSED,WA,<20
+03/2025,188BI Business Innovation,CLOSED,ACT,<20
+03/2025,188BI Business Innovation,CLOSED,QLD,<20
+03/2025,188SIG Significant Investor,LODGED,NSW,<20
+03/2025,189PTS Points-Tested Stream,LODGED,N/A,4610
+03/2025,189PTS Points-Tested Stream,CLOSED,N/A,44561
+03/2025,189PTS Points-Tested Stream,SUBMITTED,N/A,60829
+03/2025,189PTS Points-Tested Stream,INVITED,N/A,386
+03/2025,189PTS Points-Tested Stream,HOLD,N/A,1478
+03/2025,491SNR State or Territory Nominated - Regional,LODGED,VIC,1095
+03/2025,491SNR State or Territory Nominated - Regional,LODGED,NSW,808
+03/2025,491SNR State or Territory Nominated - Regional,LODGED,SA,747
+03/2025,491SNR State or Territory Nominated - Regional,LODGED,ANY,250
+03/2025,491SNR State or Territory Nominated - Regional,LODGED,WA,858
+03/2025,491SNR State or Territory Nominated - Regional,LODGED,ACT,419
+03/2025,491SNR State or Territory Nominated - Regional,LODGED,QLD,394
+03/2025,491SNR State or Territory Nominated - Regional,LODGED,TAS,496
+03/2025,491SNR State or Territory Nominated - Regional,LODGED,NT,393
+03/2025,491SNR State or Territory Nominated - Regional,CLOSED,VIC,7882
+03/2025,491SNR State or Territory Nominated - Regional,CLOSED,NSW,10265
+03/2025,491SNR State or Territory Nominated - Regional,CLOSED,SA,6129
+03/2025,491SNR State or Territory Nominated - Regional,CLOSED,ANY,2955
+03/2025,491SNR State or Territory Nominated - Regional,CLOSED,WA,11548
+03/2025,491SNR State or Territory Nominated - Regional,CLOSED,ACT,2995
+03/2025,491SNR State or Territory Nominated - Regional,CLOSED,QLD,3789
+03/2025,491SNR State or Territory Nominated - Regional,CLOSED,TAS,2486
+03/2025,491SNR State or Territory Nominated - Regional,CLOSED,NT,1860
+03/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,22711
+03/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,24177
+03/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,18404
+03/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,7244
+03/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,35846
+03/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,11652
+03/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,11280
+03/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,8089
+03/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,7390
+03/2025,491SNR State or Territory Nominated - Regional,INVITED,VIC,317
+03/2025,491SNR State or Territory Nominated - Regional,INVITED,NSW,231
+03/2025,491SNR State or Territory Nominated - Regional,INVITED,SA,248
+03/2025,491SNR State or Territory Nominated - Regional,INVITED,ANY,76
+03/2025,491SNR State or Territory Nominated - Regional,INVITED,WA,255
+03/2025,491SNR State or Territory Nominated - Regional,INVITED,ACT,133
+03/2025,491SNR State or Territory Nominated - Regional,INVITED,QLD,147
+03/2025,491SNR State or Territory Nominated - Regional,INVITED,TAS,102
+03/2025,491SNR State or Territory Nominated - Regional,INVITED,NT,103
+03/2025,491SNR State or Territory Nominated - Regional,HOLD,VIC,151
+03/2025,491SNR State or Territory Nominated - Regional,HOLD,NSW,430
+03/2025,491SNR State or Territory Nominated - Regional,HOLD,SA,175
+03/2025,491SNR State or Territory Nominated - Regional,HOLD,ANY,41
+03/2025,491SNR State or Territory Nominated - Regional,HOLD,WA,485
+03/2025,491SNR State or Territory Nominated - Regional,HOLD,ACT,127
+03/2025,491SNR State or Territory Nominated - Regional,HOLD,QLD,109
+03/2025,491SNR State or Territory Nominated - Regional,HOLD,TAS,61
+03/2025,491SNR State or Territory Nominated - Regional,HOLD,NT,49
+03/2025,491FSR Family Sponsored - Regional,LODGED,N/A,58
+03/2025,491FSR Family Sponsored - Regional,CLOSED,N/A,1020
+03/2025,491FSR Family Sponsored - Regional,SUBMITTED,N/A,2083
+03/2025,491FSR Family Sponsored - Regional,INVITED,N/A,<20
+03/2025,491FSR Family Sponsored - Regional,HOLD,N/A,<20
+03/2025,188INV Investor,CLOSED,NSW,<20
+03/2025,188INV Investor,CLOSED,SA,<20
+03/2025,188EV Entrepreneur,CLOSED,VIC,<20
+03/2025,188EV Entrepreneur,CLOSED,NSW,<20
+03/2025,188EV Entrepreneur,CLOSED,SA,<20
+03/2025,188EV Entrepreneur,CLOSED,ANY,<20
+03/2025,188EV Entrepreneur,CLOSED,WA,<20
+03/2025,188EV Entrepreneur,CLOSED,ACT,<20
+03/2025,188EV Entrepreneur,CLOSED,QLD,<20
+03/2025,188EV Entrepreneur,CLOSED,NT,<20
+02/2025,190SAS Skilled Australian Sponsored,LODGED,VIC,2043
+02/2025,190SAS Skilled Australian Sponsored,LODGED,NSW,935
+02/2025,190SAS Skilled Australian Sponsored,LODGED,SA,953
+02/2025,190SAS Skilled Australian Sponsored,LODGED,ANY,297
+02/2025,190SAS Skilled Australian Sponsored,LODGED,WA,960
+02/2025,190SAS Skilled Australian Sponsored,LODGED,ACT,313
+02/2025,190SAS Skilled Australian Sponsored,LODGED,QLD,442
+02/2025,190SAS Skilled Australian Sponsored,LODGED,TAS,551
+02/2025,190SAS Skilled Australian Sponsored,LODGED,NT,399
+02/2025,190SAS Skilled Australian Sponsored,CLOSED,VIC,11052
+02/2025,190SAS Skilled Australian Sponsored,CLOSED,NSW,16657
+02/2025,190SAS Skilled Australian Sponsored,CLOSED,SA,4429
+02/2025,190SAS Skilled Australian Sponsored,CLOSED,ANY,3312
+02/2025,190SAS Skilled Australian Sponsored,CLOSED,WA,9104
+02/2025,190SAS Skilled Australian Sponsored,CLOSED,ACT,2549
+02/2025,190SAS Skilled Australian Sponsored,CLOSED,QLD,4270
+02/2025,190SAS Skilled Australian Sponsored,CLOSED,TAS,1999
+02/2025,190SAS Skilled Australian Sponsored,CLOSED,NT,1196
+02/2025,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,22921
+02/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,24967
+02/2025,190SAS Skilled Australian Sponsored,SUBMITTED,SA,13841
+02/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,6529
+02/2025,190SAS Skilled Australian Sponsored,SUBMITTED,WA,22352
+02/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,7898
+02/2025,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,9845
+02/2025,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,5325
+02/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NT,4264
+02/2025,190SAS Skilled Australian Sponsored,INVITED,VIC,427
+02/2025,190SAS Skilled Australian Sponsored,INVITED,NSW,297
+02/2025,190SAS Skilled Australian Sponsored,INVITED,SA,260
+02/2025,190SAS Skilled Australian Sponsored,INVITED,ANY,88
+02/2025,190SAS Skilled Australian Sponsored,INVITED,WA,266
+02/2025,190SAS Skilled Australian Sponsored,INVITED,ACT,142
+02/2025,190SAS Skilled Australian Sponsored,INVITED,QLD,180
+02/2025,190SAS Skilled Australian Sponsored,INVITED,TAS,212
+02/2025,190SAS Skilled Australian Sponsored,INVITED,NT,121
+02/2025,190SAS Skilled Australian Sponsored,HOLD,VIC,213
+02/2025,190SAS Skilled Australian Sponsored,HOLD,NSW,500
+02/2025,190SAS Skilled Australian Sponsored,HOLD,SA,150
+02/2025,190SAS Skilled Australian Sponsored,HOLD,ANY,37
+02/2025,190SAS Skilled Australian Sponsored,HOLD,WA,281
+02/2025,190SAS Skilled Australian Sponsored,HOLD,ACT,71
+02/2025,190SAS Skilled Australian Sponsored,HOLD,QLD,114
+02/2025,190SAS Skilled Australian Sponsored,HOLD,TAS,33
+02/2025,190SAS Skilled Australian Sponsored,HOLD,NT,30
+02/2025,188BI Business Innovation,LODGED,VIC,<20
+02/2025,188BI Business Innovation,LODGED,SA,<20
+02/2025,188BI Business Innovation,CLOSED,NSW,<20
+02/2025,188BI Business Innovation,CLOSED,SA,<20
+02/2025,188BI Business Innovation,CLOSED,ANY,<20
+02/2025,188BI Business Innovation,CLOSED,WA,<20
+02/2025,188BI Business Innovation,CLOSED,QLD,<20
+02/2025,189PTS Points-Tested Stream,LODGED,N/A,4198
+02/2025,189PTS Points-Tested Stream,CLOSED,N/A,34144
+02/2025,189PTS Points-Tested Stream,SUBMITTED,N/A,48035
+02/2025,189PTS Points-Tested Stream,INVITED,N/A,421
+02/2025,189PTS Points-Tested Stream,HOLD,N/A,1165
+02/2025,491SNR State or Territory Nominated - Regional,LODGED,VIC,838
+02/2025,491SNR State or Territory Nominated - Regional,LODGED,NSW,582
+02/2025,491SNR State or Territory Nominated - Regional,LODGED,SA,492
+02/2025,491SNR State or Territory Nominated - Regional,LODGED,ANY,186
+02/2025,491SNR State or Territory Nominated - Regional,LODGED,WA,635
+02/2025,491SNR State or Territory Nominated - Regional,LODGED,ACT,283
+02/2025,491SNR State or Territory Nominated - Regional,LODGED,QLD,265
+02/2025,491SNR State or Territory Nominated - Regional,LODGED,TAS,321
+02/2025,491SNR State or Territory Nominated - Regional,LODGED,NT,275
+02/2025,491SNR State or Territory Nominated - Regional,CLOSED,VIC,5143
+02/2025,491SNR State or Territory Nominated - Regional,CLOSED,NSW,7598
+02/2025,491SNR State or Territory Nominated - Regional,CLOSED,SA,4343
+02/2025,491SNR State or Territory Nominated - Regional,CLOSED,ANY,2189
+02/2025,491SNR State or Territory Nominated - Regional,CLOSED,WA,8589
+02/2025,491SNR State or Territory Nominated - Regional,CLOSED,ACT,2151
+02/2025,491SNR State or Territory Nominated - Regional,CLOSED,QLD,2792
+02/2025,491SNR State or Territory Nominated - Regional,CLOSED,TAS,1789
+02/2025,491SNR State or Territory Nominated - Regional,CLOSED,NT,1266
+02/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,17628
+02/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,18852
+02/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,14178
+02/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,5649
+02/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,27773
+02/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,8813
+02/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,8810
+02/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,6324
+02/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,5620
+02/2025,491SNR State or Territory Nominated - Regional,INVITED,VIC,401
+02/2025,491SNR State or Territory Nominated - Regional,INVITED,NSW,189
+02/2025,491SNR State or Territory Nominated - Regional,INVITED,SA,233
+02/2025,491SNR State or Territory Nominated - Regional,INVITED,ANY,72
+02/2025,491SNR State or Territory Nominated - Regional,INVITED,WA,230
+02/2025,491SNR State or Territory Nominated - Regional,INVITED,ACT,141
+02/2025,491SNR State or Territory Nominated - Regional,INVITED,QLD,163
+02/2025,491SNR State or Territory Nominated - Regional,INVITED,TAS,126
+02/2025,491SNR State or Territory Nominated - Regional,INVITED,NT,114
+02/2025,491SNR State or Territory Nominated - Regional,HOLD,VIC,123
+02/2025,491SNR State or Territory Nominated - Regional,HOLD,NSW,346
+02/2025,491SNR State or Territory Nominated - Regional,HOLD,SA,138
+02/2025,491SNR State or Territory Nominated - Regional,HOLD,ANY,27
+02/2025,491SNR State or Territory Nominated - Regional,HOLD,WA,380
+02/2025,491SNR State or Territory Nominated - Regional,HOLD,ACT,105
+02/2025,491SNR State or Territory Nominated - Regional,HOLD,QLD,84
+02/2025,491SNR State or Territory Nominated - Regional,HOLD,TAS,55
+02/2025,491SNR State or Territory Nominated - Regional,HOLD,NT,41
+02/2025,491FSR Family Sponsored - Regional,LODGED,N/A,45
+02/2025,491FSR Family Sponsored - Regional,CLOSED,N/A,752
+02/2025,491FSR Family Sponsored - Regional,SUBMITTED,N/A,1611
+02/2025,491FSR Family Sponsored - Regional,INVITED,N/A,<20
+02/2025,491FSR Family Sponsored - Regional,HOLD,N/A,<20
+02/2025,188INV Investor,CLOSED,SA,<20
+02/2025,188EV Entrepreneur,CLOSED,VIC,<20
+02/2025,188EV Entrepreneur,CLOSED,NSW,<20
+02/2025,188EV Entrepreneur,CLOSED,SA,<20
+02/2025,188EV Entrepreneur,CLOSED,ANY,<20
+02/2025,188EV Entrepreneur,CLOSED,WA,<20
+02/2025,188EV Entrepreneur,CLOSED,ACT,<20
+02/2025,188EV Entrepreneur,CLOSED,QLD,<20
+02/2025,188EV Entrepreneur,CLOSED,NT,<20
+01/2025,190SAS Skilled Australian Sponsored,LODGED,VIC,1660
+01/2025,190SAS Skilled Australian Sponsored,LODGED,NSW,769
+01/2025,190SAS Skilled Australian Sponsored,LODGED,SA,785
+01/2025,190SAS Skilled Australian Sponsored,LODGED,ANY,250
+01/2025,190SAS Skilled Australian Sponsored,LODGED,WA,738
+01/2025,190SAS Skilled Australian Sponsored,LODGED,ACT,213
+01/2025,190SAS Skilled Australian Sponsored,LODGED,QLD,364
+01/2025,190SAS Skilled Australian Sponsored,LODGED,TAS,368
+01/2025,190SAS Skilled Australian Sponsored,LODGED,NT,294
+01/2025,190SAS Skilled Australian Sponsored,CLOSED,VIC,7135
+01/2025,190SAS Skilled Australian Sponsored,CLOSED,NSW,11678
+01/2025,190SAS Skilled Australian Sponsored,CLOSED,SA,2923
+01/2025,190SAS Skilled Australian Sponsored,CLOSED,ANY,2392
+01/2025,190SAS Skilled Australian Sponsored,CLOSED,WA,6449
+01/2025,190SAS Skilled Australian Sponsored,CLOSED,ACT,1705
+01/2025,190SAS Skilled Australian Sponsored,CLOSED,QLD,2762
+01/2025,190SAS Skilled Australian Sponsored,CLOSED,TAS,1295
+01/2025,190SAS Skilled Australian Sponsored,CLOSED,NT,809
+01/2025,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,16428
+01/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,17797
+01/2025,190SAS Skilled Australian Sponsored,SUBMITTED,SA,9718
+01/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,4706
+01/2025,190SAS Skilled Australian Sponsored,SUBMITTED,WA,16311
+01/2025,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,5582
+01/2025,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,6832
+01/2025,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,3866
+01/2025,190SAS Skilled Australian Sponsored,SUBMITTED,NT,3119
+01/2025,190SAS Skilled Australian Sponsored,INVITED,VIC,519
+01/2025,190SAS Skilled Australian Sponsored,INVITED,NSW,275
+01/2025,190SAS Skilled Australian Sponsored,INVITED,SA,264
+01/2025,190SAS Skilled Australian Sponsored,INVITED,ANY,73
+01/2025,190SAS Skilled Australian Sponsored,INVITED,WA,226
+01/2025,190SAS Skilled Australian Sponsored,INVITED,ACT,112
+01/2025,190SAS Skilled Australian Sponsored,INVITED,QLD,122
+01/2025,190SAS Skilled Australian Sponsored,INVITED,TAS,147
+01/2025,190SAS Skilled Australian Sponsored,INVITED,NT,106
+01/2025,190SAS Skilled Australian Sponsored,HOLD,VIC,154
+01/2025,190SAS Skilled Australian Sponsored,HOLD,NSW,390
+01/2025,190SAS Skilled Australian Sponsored,HOLD,SA,100
+01/2025,190SAS Skilled Australian Sponsored,HOLD,ANY,29
+01/2025,190SAS Skilled Australian Sponsored,HOLD,WA,208
+01/2025,190SAS Skilled Australian Sponsored,HOLD,ACT,43
+01/2025,190SAS Skilled Australian Sponsored,HOLD,QLD,65
+01/2025,190SAS Skilled Australian Sponsored,HOLD,TAS,25
+01/2025,190SAS Skilled Australian Sponsored,HOLD,NT,21
+01/2025,188BI Business Innovation,LODGED,VIC,<20
+01/2025,188BI Business Innovation,CLOSED,NSW,<20
+01/2025,188BI Business Innovation,CLOSED,SA,<20
+01/2025,188BI Business Innovation,CLOSED,ANY,<20
+01/2025,188BI Business Innovation,CLOSED,WA,<20
+01/2025,188BI Business Innovation,CLOSED,QLD,<20
+01/2025,189PTS Points-Tested Stream,LODGED,N/A,3804
+01/2025,189PTS Points-Tested Stream,CLOSED,N/A,23951
+01/2025,189PTS Points-Tested Stream,SUBMITTED,N/A,35454
+01/2025,189PTS Points-Tested Stream,INVITED,N/A,470
+01/2025,189PTS Points-Tested Stream,HOLD,N/A,832
+01/2025,491SNR State or Territory Nominated - Regional,LODGED,VIC,658
+01/2025,491SNR State or Territory Nominated - Regional,LODGED,NSW,435
+01/2025,491SNR State or Territory Nominated - Regional,LODGED,SA,336
+01/2025,491SNR State or Territory Nominated - Regional,LODGED,ANY,148
+01/2025,491SNR State or Territory Nominated - Regional,LODGED,WA,464
+01/2025,491SNR State or Territory Nominated - Regional,LODGED,ACT,161
+01/2025,491SNR State or Territory Nominated - Regional,LODGED,QLD,185
+01/2025,491SNR State or Territory Nominated - Regional,LODGED,TAS,210
+01/2025,491SNR State or Territory Nominated - Regional,LODGED,NT,191
+01/2025,491SNR State or Territory Nominated - Regional,CLOSED,VIC,3310
+01/2025,491SNR State or Territory Nominated - Regional,CLOSED,NSW,5221
+01/2025,491SNR State or Territory Nominated - Regional,CLOSED,SA,2827
+01/2025,491SNR State or Territory Nominated - Regional,CLOSED,ANY,1535
+01/2025,491SNR State or Territory Nominated - Regional,CLOSED,WA,5987
+01/2025,491SNR State or Territory Nominated - Regional,CLOSED,ACT,1459
+01/2025,491SNR State or Territory Nominated - Regional,CLOSED,QLD,1711
+01/2025,491SNR State or Territory Nominated - Regional,CLOSED,TAS,1144
+01/2025,491SNR State or Territory Nominated - Regional,CLOSED,NT,850
+01/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,12203
+01/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,13398
+01/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,9928
+01/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,4009
+01/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,19961
+01/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,6204
+01/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,5683
+01/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,4617
+01/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,4037
+01/2025,491SNR State or Territory Nominated - Regional,INVITED,VIC,263
+01/2025,491SNR State or Territory Nominated - Regional,INVITED,NSW,195
+01/2025,491SNR State or Territory Nominated - Regional,INVITED,SA,194
+01/2025,491SNR State or Territory Nominated - Regional,INVITED,ANY,50
+01/2025,491SNR State or Territory Nominated - Regional,INVITED,WA,186
+01/2025,491SNR State or Territory Nominated - Regional,INVITED,ACT,110
+01/2025,491SNR State or Territory Nominated - Regional,INVITED,QLD,133
+01/2025,491SNR State or Territory Nominated - Regional,INVITED,TAS,94
+01/2025,491SNR State or Territory Nominated - Regional,INVITED,NT,93
+01/2025,491SNR State or Territory Nominated - Regional,HOLD,VIC,68
+01/2025,491SNR State or Territory Nominated - Regional,HOLD,NSW,248
+01/2025,491SNR State or Territory Nominated - Regional,HOLD,SA,87
+01/2025,491SNR State or Territory Nominated - Regional,HOLD,ANY,23
+01/2025,491SNR State or Territory Nominated - Regional,HOLD,WA,287
+01/2025,491SNR State or Territory Nominated - Regional,HOLD,ACT,63
+01/2025,491SNR State or Territory Nominated - Regional,HOLD,QLD,38
+01/2025,491SNR State or Territory Nominated - Regional,HOLD,TAS,25
+01/2025,491SNR State or Territory Nominated - Regional,HOLD,NT,21
+01/2025,491FSR Family Sponsored - Regional,LODGED,N/A,31
+01/2025,491FSR Family Sponsored - Regional,CLOSED,N/A,535
+01/2025,491FSR Family Sponsored - Regional,SUBMITTED,N/A,1178
+01/2025,491FSR Family Sponsored - Regional,INVITED,N/A,<20
+01/2025,491FSR Family Sponsored - Regional,HOLD,N/A,<20
+01/2025,188EV Entrepreneur,CLOSED,VIC,<20
+01/2025,188EV Entrepreneur,CLOSED,NSW,<20
+01/2025,188EV Entrepreneur,CLOSED,SA,<20
+01/2025,188EV Entrepreneur,CLOSED,ANY,<20
+01/2025,188EV Entrepreneur,CLOSED,WA,<20
+01/2025,188EV Entrepreneur,CLOSED,ACT,<20
+01/2025,188EV Entrepreneur,CLOSED,QLD,<20
+01/2025,188EV Entrepreneur,CLOSED,NT,<20
+12/2024,190SAS Skilled Australian Sponsored,LODGED,VIC,954
+12/2024,190SAS Skilled Australian Sponsored,LODGED,NSW,429
+12/2024,190SAS Skilled Australian Sponsored,LODGED,SA,443
+12/2024,190SAS Skilled Australian Sponsored,LODGED,ANY,151
+12/2024,190SAS Skilled Australian Sponsored,LODGED,WA,420
+12/2024,190SAS Skilled Australian Sponsored,LODGED,ACT,120
+12/2024,190SAS Skilled Australian Sponsored,LODGED,QLD,226
+12/2024,190SAS Skilled Australian Sponsored,LODGED,TAS,215
+12/2024,190SAS Skilled Australian Sponsored,LODGED,NT,191
+12/2024,190SAS Skilled Australian Sponsored,CLOSED,VIC,3318
+12/2024,190SAS Skilled Australian Sponsored,CLOSED,NSW,7370
+12/2024,190SAS Skilled Australian Sponsored,CLOSED,SA,1443
+12/2024,190SAS Skilled Australian Sponsored,CLOSED,ANY,1339
+12/2024,190SAS Skilled Australian Sponsored,CLOSED,WA,3457
+12/2024,190SAS Skilled Australian Sponsored,CLOSED,ACT,892
+12/2024,190SAS Skilled Australian Sponsored,CLOSED,QLD,1326
+12/2024,190SAS Skilled Australian Sponsored,CLOSED,TAS,678
+12/2024,190SAS Skilled Australian Sponsored,CLOSED,NT,429
+12/2024,190SAS Skilled Australian Sponsored,SUBMITTED,VIC,8532
+12/2024,190SAS Skilled Australian Sponsored,SUBMITTED,NSW,9079
+12/2024,190SAS Skilled Australian Sponsored,SUBMITTED,SA,5158
+12/2024,190SAS Skilled Australian Sponsored,SUBMITTED,ANY,2368
+12/2024,190SAS Skilled Australian Sponsored,SUBMITTED,WA,8784
+12/2024,190SAS Skilled Australian Sponsored,SUBMITTED,ACT,3051
+12/2024,190SAS Skilled Australian Sponsored,SUBMITTED,QLD,3414
+12/2024,190SAS Skilled Australian Sponsored,SUBMITTED,TAS,2083
+12/2024,190SAS Skilled Australian Sponsored,SUBMITTED,NT,1697
+12/2024,190SAS Skilled Australian Sponsored,INVITED,VIC,444
+12/2024,190SAS Skilled Australian Sponsored,INVITED,NSW,189
+12/2024,190SAS Skilled Australian Sponsored,INVITED,SA,223
+12/2024,190SAS Skilled Australian Sponsored,INVITED,ANY,47
+12/2024,190SAS Skilled Australian Sponsored,INVITED,WA,163
+12/2024,190SAS Skilled Australian Sponsored,INVITED,ACT,40
+12/2024,190SAS Skilled Australian Sponsored,INVITED,QLD,71
+12/2024,190SAS Skilled Australian Sponsored,INVITED,TAS,101
+12/2024,190SAS Skilled Australian Sponsored,INVITED,NT,61
+12/2024,190SAS Skilled Australian Sponsored,HOLD,VIC,92
+12/2024,190SAS Skilled Australian Sponsored,HOLD,NSW,208
+12/2024,190SAS Skilled Australian Sponsored,HOLD,SA,52
+12/2024,190SAS Skilled Australian Sponsored,HOLD,ANY,<20
+12/2024,190SAS Skilled Australian Sponsored,HOLD,WA,118
+12/2024,190SAS Skilled Australian Sponsored,HOLD,ACT,27
+12/2024,190SAS Skilled Australian Sponsored,HOLD,QLD,33
+12/2024,190SAS Skilled Australian Sponsored,HOLD,TAS,<20
+12/2024,190SAS Skilled Australian Sponsored,HOLD,NT,<20
+12/2024,188BI Business Innovation,CLOSED,NSW,<20
+12/2024,188BI Business Innovation,CLOSED,SA,<20
+12/2024,188BI Business Innovation,CLOSED,ANY,<20
+12/2024,188BI Business Innovation,CLOSED,WA,<20
+12/2024,188BI Business Innovation,CLOSED,QLD,<20
+12/2024,189PTS Points-Tested Stream,LODGED,N/A,2689
+12/2024,189PTS Points-Tested Stream,CLOSED,N/A,12190
+12/2024,189PTS Points-Tested Stream,SUBMITTED,N/A,16475
+12/2024,189PTS Points-Tested Stream,INVITED,N/A,357
+12/2024,189PTS Points-Tested Stream,HOLD,N/A,404
+12/2024,491SNR State or Territory Nominated - Regional,LODGED,VIC,383
+12/2024,491SNR State or Territory Nominated - Regional,LODGED,NSW,238
+12/2024,491SNR State or Territory Nominated - Regional,LODGED,SA,186
+12/2024,491SNR State or Territory Nominated - Regional,LODGED,ANY,86
+12/2024,491SNR State or Territory Nominated - Regional,LODGED,WA,264
+12/2024,491SNR State or Territory Nominated - Regional,LODGED,ACT,90
+12/2024,491SNR State or Territory Nominated - Regional,LODGED,QLD,104
+12/2024,491SNR State or Territory Nominated - Regional,LODGED,TAS,119
+12/2024,491SNR State or Territory Nominated - Regional,LODGED,NT,111
+12/2024,491SNR State or Territory Nominated - Regional,CLOSED,VIC,1615
+12/2024,491SNR State or Territory Nominated - Regional,CLOSED,NSW,3208
+12/2024,491SNR State or Territory Nominated - Regional,CLOSED,SA,1402
+12/2024,491SNR State or Territory Nominated - Regional,CLOSED,ANY,862
+12/2024,491SNR State or Territory Nominated - Regional,CLOSED,WA,3159
+12/2024,491SNR State or Territory Nominated - Regional,CLOSED,ACT,749
+12/2024,491SNR State or Territory Nominated - Regional,CLOSED,QLD,869
+12/2024,491SNR State or Territory Nominated - Regional,CLOSED,TAS,614
+12/2024,491SNR State or Territory Nominated - Regional,CLOSED,NT,442
+12/2024,491SNR State or Territory Nominated - Regional,SUBMITTED,VIC,6497
+12/2024,491SNR State or Territory Nominated - Regional,SUBMITTED,NSW,6721
+12/2024,491SNR State or Territory Nominated - Regional,SUBMITTED,SA,5343
+12/2024,491SNR State or Territory Nominated - Regional,SUBMITTED,ANY,2076
+12/2024,491SNR State or Territory Nominated - Regional,SUBMITTED,WA,10747
+12/2024,491SNR State or Territory Nominated - Regional,SUBMITTED,ACT,3422
+12/2024,491SNR State or Territory Nominated - Regional,SUBMITTED,QLD,2913
+12/2024,491SNR State or Territory Nominated - Regional,SUBMITTED,TAS,2557
+12/2024,491SNR State or Territory Nominated - Regional,SUBMITTED,NT,2168
+12/2024,491SNR State or Territory Nominated - Regional,INVITED,VIC,169
+12/2024,491SNR State or Territory Nominated - Regional,INVITED,NSW,114
+12/2024,491SNR State or Territory Nominated - Regional,INVITED,SA,88
+12/2024,491SNR State or Territory Nominated - Regional,INVITED,ANY,34
+12/2024,491SNR State or Territory Nominated - Regional,INVITED,WA,123
+12/2024,491SNR State or Territory Nominated - Regional,INVITED,ACT,26
+12/2024,491SNR State or Territory Nominated - Regional,INVITED,QLD,36
+12/2024,491SNR State or Territory Nominated - Regional,INVITED,TAS,47
+12/2024,491SNR State or Territory Nominated - Regional,INVITED,NT,54
+12/2024,491SNR State or Territory Nominated - Regional,HOLD,VIC,40
+12/2024,491SNR State or Territory Nominated - Regional,HOLD,NSW,113
+12/2024,491SNR State or Territory Nominated - Regional,HOLD,SA,49
+12/2024,491SNR State or Territory Nominated - Regional,HOLD,ANY,<20
+12/2024,491SNR State or Territory Nominated - Regional,HOLD,WA,152
+12/2024,491SNR State or Territory Nominated - Regional,HOLD,ACT,20
+12/2024,491SNR State or Territory Nominated - Regional,HOLD,QLD,20
+12/2024,491SNR State or Territory Nominated - Regional,HOLD,TAS,<20
+12/2024,491SNR State or Territory Nominated - Regional,HOLD,NT,<20
+12/2024,491FSR Family Sponsored - Regional,LODGED,N/A,<20
+12/2024,491FSR Family Sponsored - Regional,CLOSED,N/A,269
+12/2024,491FSR Family Sponsored - Regional,SUBMITTED,N/A,599
+12/2024,491FSR Family Sponsored - Regional,INVITED,N/A,<20
+12/2024,491FSR Family Sponsored - Regional,HOLD,N/A,<20
+12/2024,188EV Entrepreneur,CLOSED,SA,<20
+12/2024,188EV Entrepreneur,CLOSED,ANY,<20
+12/2024,188EV Entrepreneur,CLOSED,WA,<20

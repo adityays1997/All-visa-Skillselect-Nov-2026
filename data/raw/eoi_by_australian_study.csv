@@ -1,0 +1,1113 @@
+as_at_month,visa_type,eoi_status,australian_study,eoi_count
+11/2026,190SAS Skilled Australian Sponsored,LODGED,N,4213
+11/2026,190SAS Skilled Australian Sponsored,LODGED,Y,7677
+11/2026,190SAS Skilled Australian Sponsored,CLOSED,N,261411
+11/2026,190SAS Skilled Australian Sponsored,CLOSED,Y,199897
+11/2026,190SAS Skilled Australian Sponsored,SUBMITTED,N,241116
+11/2026,190SAS Skilled Australian Sponsored,SUBMITTED,Y,161781
+11/2026,190SAS Skilled Australian Sponsored,INVITED,N,2219
+11/2026,190SAS Skilled Australian Sponsored,INVITED,Y,3865
+11/2026,190SAS Skilled Australian Sponsored,HOLD,N,2519
+11/2026,190SAS Skilled Australian Sponsored,HOLD,Y,2514
+11/2026,188BI Business Innovation,LODGED,N/A,<20
+11/2026,188BI Business Innovation,CLOSED,N/A,139
+11/2026,188SIG Significant Investor,LODGED,N/A,<20
+11/2026,188SIG Significant Investor,CLOSED,N/A,<20
+11/2026,189PTS Points-Tested Stream,LODGED,N,3462
+11/2026,189PTS Points-Tested Stream,LODGED,Y,8199
+11/2026,189PTS Points-Tested Stream,CLOSED,N,69151
+11/2026,189PTS Points-Tested Stream,CLOSED,Y,140304
+11/2026,189PTS Points-Tested Stream,SUBMITTED,N,56505
+11/2026,189PTS Points-Tested Stream,SUBMITTED,Y,109035
+11/2026,189PTS Points-Tested Stream,INVITED,N,3787
+11/2026,189PTS Points-Tested Stream,INVITED,Y,7527
+11/2026,189PTS Points-Tested Stream,HOLD,N,837
+11/2026,189PTS Points-Tested Stream,HOLD,Y,4435
+11/2026,491SNR State or Territory Nominated - Regional,LODGED,N,3923
+11/2026,491SNR State or Territory Nominated - Regional,LODGED,Y,6526
+11/2026,491SNR State or Territory Nominated - Regional,CLOSED,N,291919
+11/2026,491SNR State or Territory Nominated - Regional,CLOSED,Y,138852
+11/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,N,299768
+11/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,137637
+11/2026,491SNR State or Territory Nominated - Regional,INVITED,N,1134
+11/2026,491SNR State or Territory Nominated - Regional,INVITED,Y,1616
+11/2026,491SNR State or Territory Nominated - Regional,HOLD,N,2845
+11/2026,491SNR State or Territory Nominated - Regional,HOLD,Y,2133
+11/2026,491FSR Family Sponsored - Regional,LODGED,N,106
+11/2026,491FSR Family Sponsored - Regional,LODGED,Y,125
+11/2026,491FSR Family Sponsored - Regional,CLOSED,N,3861
+11/2026,491FSR Family Sponsored - Regional,CLOSED,Y,3843
+11/2026,491FSR Family Sponsored - Regional,SUBMITTED,N,3840
+11/2026,491FSR Family Sponsored - Regional,SUBMITTED,Y,5301
+11/2026,491FSR Family Sponsored - Regional,INVITED,N,33
+11/2026,491FSR Family Sponsored - Regional,INVITED,Y,66
+11/2026,491FSR Family Sponsored - Regional,HOLD,N,22
+11/2026,491FSR Family Sponsored - Regional,HOLD,Y,30
+11/2026,132SBH Significant Business History,CLOSED,N/A,<20
+11/2026,188INV Investor,CLOSED,N/A,236
+11/2026,188EV Entrepreneur,CLOSED,N/A,82
+10/2026,190SAS Skilled Australian Sponsored,LODGED,N,4018
+10/2026,190SAS Skilled Australian Sponsored,LODGED,Y,7489
+10/2026,190SAS Skilled Australian Sponsored,CLOSED,N,251235
+10/2026,190SAS Skilled Australian Sponsored,CLOSED,Y,192071
+10/2026,190SAS Skilled Australian Sponsored,SUBMITTED,N,237172
+10/2026,190SAS Skilled Australian Sponsored,SUBMITTED,Y,158652
+10/2026,190SAS Skilled Australian Sponsored,INVITED,N,2654
+10/2026,190SAS Skilled Australian Sponsored,INVITED,Y,5002
+10/2026,190SAS Skilled Australian Sponsored,HOLD,N,2531
+10/2026,190SAS Skilled Australian Sponsored,HOLD,Y,2477
+10/2026,188BI Business Innovation,LODGED,N/A,<20
+10/2026,188BI Business Innovation,CLOSED,N/A,139
+10/2026,188SIG Significant Investor,LODGED,N/A,<20
+10/2026,188SIG Significant Investor,CLOSED,N/A,<20
+10/2026,189PTS Points-Tested Stream,LODGED,N,2545
+10/2026,189PTS Points-Tested Stream,LODGED,Y,6427
+10/2026,189PTS Points-Tested Stream,CLOSED,N,66405
+10/2026,189PTS Points-Tested Stream,CLOSED,Y,134445
+10/2026,189PTS Points-Tested Stream,SUBMITTED,N,55985
+10/2026,189PTS Points-Tested Stream,SUBMITTED,Y,107834
+10/2026,189PTS Points-Tested Stream,INVITED,N,5069
+10/2026,189PTS Points-Tested Stream,INVITED,Y,10311
+10/2026,189PTS Points-Tested Stream,HOLD,N,828
+10/2026,189PTS Points-Tested Stream,HOLD,Y,4419
+10/2026,491SNR State or Territory Nominated - Regional,LODGED,N,3914
+10/2026,491SNR State or Territory Nominated - Regional,LODGED,Y,6808
+10/2026,491SNR State or Territory Nominated - Regional,CLOSED,N,280479
+10/2026,491SNR State or Territory Nominated - Regional,CLOSED,Y,132626
+10/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,N,295991
+10/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,135017
+10/2026,491SNR State or Territory Nominated - Regional,INVITED,N,1334
+10/2026,491SNR State or Territory Nominated - Regional,INVITED,Y,1984
+10/2026,491SNR State or Territory Nominated - Regional,HOLD,N,2828
+10/2026,491SNR State or Territory Nominated - Regional,HOLD,Y,2062
+10/2026,491FSR Family Sponsored - Regional,LODGED,N,103
+10/2026,491FSR Family Sponsored - Regional,LODGED,Y,107
+10/2026,491FSR Family Sponsored - Regional,CLOSED,N,3695
+10/2026,491FSR Family Sponsored - Regional,CLOSED,Y,3661
+10/2026,491FSR Family Sponsored - Regional,SUBMITTED,N,3771
+10/2026,491FSR Family Sponsored - Regional,SUBMITTED,Y,5215
+10/2026,491FSR Family Sponsored - Regional,INVITED,N,43
+10/2026,491FSR Family Sponsored - Regional,INVITED,Y,84
+10/2026,491FSR Family Sponsored - Regional,HOLD,N,23
+10/2026,491FSR Family Sponsored - Regional,HOLD,Y,33
+10/2026,132SBH Significant Business History,CLOSED,N/A,<20
+10/2026,188INV Investor,CLOSED,N/A,236
+10/2026,188EV Entrepreneur,CLOSED,N/A,82
+09/2026,190SAS Skilled Australian Sponsored,LODGED,N,4276
+09/2026,190SAS Skilled Australian Sponsored,LODGED,Y,7536
+09/2026,190SAS Skilled Australian Sponsored,CLOSED,N,236777
+09/2026,190SAS Skilled Australian Sponsored,CLOSED,Y,182669
+09/2026,190SAS Skilled Australian Sponsored,SUBMITTED,N,233856
+09/2026,190SAS Skilled Australian Sponsored,SUBMITTED,Y,158388
+09/2026,190SAS Skilled Australian Sponsored,INVITED,N,22
+09/2026,190SAS Skilled Australian Sponsored,INVITED,Y,132
+09/2026,190SAS Skilled Australian Sponsored,HOLD,N,2423
+09/2026,190SAS Skilled Australian Sponsored,HOLD,Y,2311
+09/2026,188BI Business Innovation,LODGED,N/A,<20
+09/2026,188BI Business Innovation,CLOSED,N/A,139
+09/2026,188SIG Significant Investor,LODGED,N/A,<20
+09/2026,188SIG Significant Investor,CLOSED,N/A,<20
+09/2026,189PTS Points-Tested Stream,LODGED,N,2176
+09/2026,189PTS Points-Tested Stream,LODGED,Y,4427
+09/2026,189PTS Points-Tested Stream,CLOSED,N,63032
+09/2026,189PTS Points-Tested Stream,CLOSED,Y,128509
+09/2026,189PTS Points-Tested Stream,SUBMITTED,N,60542
+09/2026,189PTS Points-Tested Stream,SUBMITTED,Y,117479
+09/2026,189PTS Points-Tested Stream,INVITED,N,<20
+09/2026,189PTS Points-Tested Stream,INVITED,Y,32
+09/2026,189PTS Points-Tested Stream,HOLD,N,726
+09/2026,189PTS Points-Tested Stream,HOLD,Y,4353
+09/2026,491SNR State or Territory Nominated - Regional,LODGED,N,3982
+09/2026,491SNR State or Territory Nominated - Regional,LODGED,Y,6877
+09/2026,491SNR State or Territory Nominated - Regional,CLOSED,N,264268
+09/2026,491SNR State or Territory Nominated - Regional,CLOSED,Y,125000
+09/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,N,292761
+09/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,133258
+09/2026,491SNR State or Territory Nominated - Regional,INVITED,N,159
+09/2026,491SNR State or Territory Nominated - Regional,INVITED,Y,79
+09/2026,491SNR State or Territory Nominated - Regional,HOLD,N,2713
+09/2026,491SNR State or Territory Nominated - Regional,HOLD,Y,1989
+09/2026,491FSR Family Sponsored - Regional,LODGED,N,101
+09/2026,491FSR Family Sponsored - Regional,LODGED,Y,104
+09/2026,491FSR Family Sponsored - Regional,CLOSED,N,3488
+09/2026,491FSR Family Sponsored - Regional,CLOSED,Y,3469
+09/2026,491FSR Family Sponsored - Regional,SUBMITTED,N,3742
+09/2026,491FSR Family Sponsored - Regional,SUBMITTED,Y,5055
+09/2026,491FSR Family Sponsored - Regional,INVITED,N,<20
+09/2026,491FSR Family Sponsored - Regional,HOLD,N,<20
+09/2026,491FSR Family Sponsored - Regional,HOLD,Y,30
+09/2026,132SBH Significant Business History,CLOSED,N/A,<20
+09/2026,188INV Investor,CLOSED,N/A,236
+09/2026,188EV Entrepreneur,CLOSED,N/A,82
+08/2026,190SAS Skilled Australian Sponsored,LODGED,N,5136
+08/2026,190SAS Skilled Australian Sponsored,LODGED,Y,9621
+08/2026,190SAS Skilled Australian Sponsored,CLOSED,N,221697
+08/2026,190SAS Skilled Australian Sponsored,CLOSED,Y,170765
+08/2026,190SAS Skilled Australian Sponsored,SUBMITTED,N,228537
+08/2026,190SAS Skilled Australian Sponsored,SUBMITTED,Y,153888
+08/2026,190SAS Skilled Australian Sponsored,INVITED,N,28
+08/2026,190SAS Skilled Australian Sponsored,INVITED,Y,174
+08/2026,190SAS Skilled Australian Sponsored,HOLD,N,2460
+08/2026,190SAS Skilled Australian Sponsored,HOLD,Y,2311
+08/2026,188BI Business Innovation,LODGED,N/A,<20
+08/2026,188BI Business Innovation,CLOSED,N/A,138
+08/2026,188SIG Significant Investor,LODGED,N/A,<20
+08/2026,188SIG Significant Investor,CLOSED,N/A,<20
+08/2026,189PTS Points-Tested Stream,LODGED,N,2827
+08/2026,189PTS Points-Tested Stream,LODGED,Y,6023
+08/2026,189PTS Points-Tested Stream,CLOSED,N,59482
+08/2026,189PTS Points-Tested Stream,CLOSED,Y,121012
+08/2026,189PTS Points-Tested Stream,SUBMITTED,N,58094
+08/2026,189PTS Points-Tested Stream,SUBMITTED,Y,112265
+08/2026,189PTS Points-Tested Stream,INVITED,N,<20
+08/2026,189PTS Points-Tested Stream,INVITED,Y,45
+08/2026,189PTS Points-Tested Stream,HOLD,N,708
+08/2026,189PTS Points-Tested Stream,HOLD,Y,4306
+08/2026,491SNR State or Territory Nominated - Regional,LODGED,N,4124
+08/2026,491SNR State or Territory Nominated - Regional,LODGED,Y,7341
+08/2026,491SNR State or Territory Nominated - Regional,CLOSED,N,246872
+08/2026,491SNR State or Territory Nominated - Regional,CLOSED,Y,115176
+08/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,N,286645
+08/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,129900
+08/2026,491SNR State or Territory Nominated - Regional,INVITED,N,35
+08/2026,491SNR State or Territory Nominated - Regional,INVITED,Y,120
+08/2026,491SNR State or Territory Nominated - Regional,HOLD,N,2804
+08/2026,491SNR State or Territory Nominated - Regional,HOLD,Y,1998
+08/2026,491FSR Family Sponsored - Regional,LODGED,N,104
+08/2026,491FSR Family Sponsored - Regional,LODGED,Y,113
+08/2026,491FSR Family Sponsored - Regional,CLOSED,N,3280
+08/2026,491FSR Family Sponsored - Regional,CLOSED,Y,3224
+08/2026,491FSR Family Sponsored - Regional,SUBMITTED,N,3632
+08/2026,491FSR Family Sponsored - Regional,SUBMITTED,Y,4789
+08/2026,491FSR Family Sponsored - Regional,INVITED,N,<20
+08/2026,491FSR Family Sponsored - Regional,INVITED,Y,<20
+08/2026,491FSR Family Sponsored - Regional,HOLD,N,<20
+08/2026,491FSR Family Sponsored - Regional,HOLD,Y,28
+08/2026,132SBH Significant Business History,CLOSED,N/A,<20
+08/2026,188INV Investor,CLOSED,N/A,235
+08/2026,188EV Entrepreneur,CLOSED,N/A,82
+07/2026,190SAS Skilled Australian Sponsored,LODGED,N,5654
+07/2026,190SAS Skilled Australian Sponsored,LODGED,Y,11602
+07/2026,190SAS Skilled Australian Sponsored,CLOSED,N,201228
+07/2026,190SAS Skilled Australian Sponsored,CLOSED,Y,156502
+07/2026,190SAS Skilled Australian Sponsored,SUBMITTED,N,225518
+07/2026,190SAS Skilled Australian Sponsored,SUBMITTED,Y,150817
+07/2026,190SAS Skilled Australian Sponsored,INVITED,N,730
+07/2026,190SAS Skilled Australian Sponsored,INVITED,Y,1678
+07/2026,190SAS Skilled Australian Sponsored,HOLD,N,2562
+07/2026,190SAS Skilled Australian Sponsored,HOLD,Y,2394
+07/2026,188BI Business Innovation,LODGED,N/A,<20
+07/2026,188BI Business Innovation,CLOSED,N/A,138
+07/2026,188SIG Significant Investor,CLOSED,N/A,<20
+07/2026,189PTS Points-Tested Stream,LODGED,N,3215
+07/2026,189PTS Points-Tested Stream,LODGED,Y,7700
+07/2026,189PTS Points-Tested Stream,CLOSED,N,55293
+07/2026,189PTS Points-Tested Stream,CLOSED,Y,112502
+07/2026,189PTS Points-Tested Stream,SUBMITTED,N,56106
+07/2026,189PTS Points-Tested Stream,SUBMITTED,Y,107799
+07/2026,189PTS Points-Tested Stream,INVITED,N,1412
+07/2026,189PTS Points-Tested Stream,INVITED,Y,3188
+07/2026,189PTS Points-Tested Stream,HOLD,N,713
+07/2026,189PTS Points-Tested Stream,HOLD,Y,4274
+07/2026,491SNR State or Territory Nominated - Regional,LODGED,N,4171
+07/2026,491SNR State or Territory Nominated - Regional,LODGED,Y,7823
+07/2026,491SNR State or Territory Nominated - Regional,CLOSED,N,221121
+07/2026,491SNR State or Territory Nominated - Regional,CLOSED,Y,103226
+07/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,N,283260
+07/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,128507
+07/2026,491SNR State or Territory Nominated - Regional,INVITED,N,372
+07/2026,491SNR State or Territory Nominated - Regional,INVITED,Y,654
+07/2026,491SNR State or Territory Nominated - Regional,HOLD,N,2879
+07/2026,491SNR State or Territory Nominated - Regional,HOLD,Y,2071
+07/2026,491FSR Family Sponsored - Regional,LODGED,N,107
+07/2026,491FSR Family Sponsored - Regional,LODGED,Y,123
+07/2026,491FSR Family Sponsored - Regional,CLOSED,N,3034
+07/2026,491FSR Family Sponsored - Regional,CLOSED,Y,2940
+07/2026,491FSR Family Sponsored - Regional,SUBMITTED,N,3559
+07/2026,491FSR Family Sponsored - Regional,SUBMITTED,Y,4660
+07/2026,491FSR Family Sponsored - Regional,INVITED,N,<20
+07/2026,491FSR Family Sponsored - Regional,INVITED,Y,<20
+07/2026,491FSR Family Sponsored - Regional,HOLD,N,20
+07/2026,491FSR Family Sponsored - Regional,HOLD,Y,27
+07/2026,132SBH Significant Business History,CLOSED,N/A,<20
+07/2026,188INV Investor,CLOSED,N/A,234
+07/2026,188EV Entrepreneur,CLOSED,N/A,82
+06/2026,190SAS Skilled Australian Sponsored,LODGED,N,5856
+06/2026,190SAS Skilled Australian Sponsored,LODGED,Y,13160
+06/2026,190SAS Skilled Australian Sponsored,CLOSED,N,187007
+06/2026,190SAS Skilled Australian Sponsored,CLOSED,Y,144804
+06/2026,190SAS Skilled Australian Sponsored,SUBMITTED,N,220506
+06/2026,190SAS Skilled Australian Sponsored,SUBMITTED,Y,147911
+06/2026,190SAS Skilled Australian Sponsored,INVITED,N,1229
+06/2026,190SAS Skilled Australian Sponsored,INVITED,Y,2600
+06/2026,190SAS Skilled Australian Sponsored,HOLD,N,2555
+06/2026,190SAS Skilled Australian Sponsored,HOLD,Y,2401
+06/2026,188BI Business Innovation,LODGED,N/A,<20
+06/2026,188BI Business Innovation,CLOSED,N/A,134
+06/2026,188SIG Significant Investor,CLOSED,N/A,<20
+06/2026,189PTS Points-Tested Stream,LODGED,N,3070
+06/2026,189PTS Points-Tested Stream,LODGED,Y,8700
+06/2026,189PTS Points-Tested Stream,CLOSED,N,52052
+06/2026,189PTS Points-Tested Stream,CLOSED,Y,105761
+06/2026,189PTS Points-Tested Stream,SUBMITTED,N,54937
+06/2026,189PTS Points-Tested Stream,SUBMITTED,Y,105114
+06/2026,189PTS Points-Tested Stream,INVITED,N,2036
+06/2026,189PTS Points-Tested Stream,INVITED,Y,4360
+06/2026,189PTS Points-Tested Stream,HOLD,N,709
+06/2026,189PTS Points-Tested Stream,HOLD,Y,4172
+06/2026,491SNR State or Territory Nominated - Regional,LODGED,N,4051
+06/2026,491SNR State or Territory Nominated - Regional,LODGED,Y,8165
+06/2026,491SNR State or Territory Nominated - Regional,CLOSED,N,202173
+06/2026,491SNR State or Territory Nominated - Regional,CLOSED,Y,92434
+06/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,N,277610
+06/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,126864
+06/2026,491SNR State or Territory Nominated - Regional,INVITED,N,691
+06/2026,491SNR State or Territory Nominated - Regional,INVITED,Y,1182
+06/2026,491SNR State or Territory Nominated - Regional,HOLD,N,2902
+06/2026,491SNR State or Territory Nominated - Regional,HOLD,Y,2132
+06/2026,491FSR Family Sponsored - Regional,LODGED,N,106
+06/2026,491FSR Family Sponsored - Regional,LODGED,Y,123
+06/2026,491FSR Family Sponsored - Regional,CLOSED,N,2827
+06/2026,491FSR Family Sponsored - Regional,CLOSED,Y,2724
+06/2026,491FSR Family Sponsored - Regional,SUBMITTED,N,3500
+06/2026,491FSR Family Sponsored - Regional,SUBMITTED,Y,4537
+06/2026,491FSR Family Sponsored - Regional,INVITED,N,<20
+06/2026,491FSR Family Sponsored - Regional,INVITED,Y,29
+06/2026,491FSR Family Sponsored - Regional,HOLD,N,<20
+06/2026,491FSR Family Sponsored - Regional,HOLD,Y,31
+06/2026,132SBH Significant Business History,CLOSED,N/A,<20
+06/2026,188INV Investor,CLOSED,N/A,219
+06/2026,188EV Entrepreneur,CLOSED,N/A,80
+05/2026,190SAS Skilled Australian Sponsored,LODGED,N,5071
+05/2026,190SAS Skilled Australian Sponsored,LODGED,Y,11046
+05/2026,190SAS Skilled Australian Sponsored,CLOSED,N,177134
+05/2026,190SAS Skilled Australian Sponsored,CLOSED,Y,140050
+05/2026,190SAS Skilled Australian Sponsored,SUBMITTED,N,216200
+05/2026,190SAS Skilled Australian Sponsored,SUBMITTED,Y,147593
+05/2026,190SAS Skilled Australian Sponsored,INVITED,N,602
+05/2026,190SAS Skilled Australian Sponsored,INVITED,Y,1304
+05/2026,190SAS Skilled Australian Sponsored,HOLD,N,2486
+05/2026,190SAS Skilled Australian Sponsored,HOLD,Y,2328
+05/2026,188BI Business Innovation,LODGED,N/A,<20
+05/2026,188BI Business Innovation,CLOSED,N/A,135
+05/2026,188SIG Significant Investor,LODGED,N/A,<20
+05/2026,188SIG Significant Investor,CLOSED,N/A,<20
+05/2026,189PTS Points-Tested Stream,LODGED,N,2111
+05/2026,189PTS Points-Tested Stream,LODGED,Y,5446
+05/2026,189PTS Points-Tested Stream,CLOSED,N,49712
+05/2026,189PTS Points-Tested Stream,CLOSED,Y,102459
+05/2026,189PTS Points-Tested Stream,SUBMITTED,N,55701
+05/2026,189PTS Points-Tested Stream,SUBMITTED,Y,107947
+05/2026,189PTS Points-Tested Stream,INVITED,N,212
+05/2026,189PTS Points-Tested Stream,INVITED,Y,526
+05/2026,189PTS Points-Tested Stream,HOLD,N,690
+05/2026,189PTS Points-Tested Stream,HOLD,Y,4007
+05/2026,491SNR State or Territory Nominated - Regional,LODGED,N,3569
+05/2026,491SNR State or Territory Nominated - Regional,LODGED,Y,7215
+05/2026,491SNR State or Territory Nominated - Regional,CLOSED,N,190958
+05/2026,491SNR State or Territory Nominated - Regional,CLOSED,Y,88616
+05/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,N,271174
+05/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,124783
+05/2026,491SNR State or Territory Nominated - Regional,INVITED,N,434
+05/2026,491SNR State or Territory Nominated - Regional,INVITED,Y,983
+05/2026,491SNR State or Territory Nominated - Regional,HOLD,N,2817
+05/2026,491SNR State or Territory Nominated - Regional,HOLD,Y,2113
+05/2026,491FSR Family Sponsored - Regional,LODGED,N,98
+05/2026,491FSR Family Sponsored - Regional,LODGED,Y,112
+05/2026,491FSR Family Sponsored - Regional,CLOSED,N,2697
+05/2026,491FSR Family Sponsored - Regional,CLOSED,Y,2564
+05/2026,491FSR Family Sponsored - Regional,SUBMITTED,N,3351
+05/2026,491FSR Family Sponsored - Regional,SUBMITTED,Y,4341
+05/2026,491FSR Family Sponsored - Regional,INVITED,N,<20
+05/2026,491FSR Family Sponsored - Regional,INVITED,Y,<20
+05/2026,491FSR Family Sponsored - Regional,HOLD,N,<20
+05/2026,491FSR Family Sponsored - Regional,HOLD,Y,37
+05/2026,132SBH Significant Business History,CLOSED,N/A,<20
+05/2026,188INV Investor,CLOSED,N/A,218
+05/2026,188EV Entrepreneur,CLOSED,N/A,75
+04/2026,190SAS Skilled Australian Sponsored,LODGED,N,5211
+04/2026,190SAS Skilled Australian Sponsored,LODGED,Y,11363
+04/2026,190SAS Skilled Australian Sponsored,CLOSED,N,166562
+04/2026,190SAS Skilled Australian Sponsored,CLOSED,Y,133262
+04/2026,190SAS Skilled Australian Sponsored,SUBMITTED,N,210764
+04/2026,190SAS Skilled Australian Sponsored,SUBMITTED,Y,144546
+04/2026,190SAS Skilled Australian Sponsored,INVITED,N,638
+04/2026,190SAS Skilled Australian Sponsored,INVITED,Y,1568
+04/2026,190SAS Skilled Australian Sponsored,HOLD,N,2381
+04/2026,190SAS Skilled Australian Sponsored,HOLD,Y,2162
+04/2026,188BI Business Innovation,LODGED,N/A,<20
+04/2026,188BI Business Innovation,CLOSED,N/A,133
+04/2026,188SIG Significant Investor,LODGED,N/A,<20
+04/2026,188SIG Significant Investor,CLOSED,N/A,<20
+04/2026,189PTS Points-Tested Stream,LODGED,N,2344
+04/2026,189PTS Points-Tested Stream,LODGED,Y,6575
+04/2026,189PTS Points-Tested Stream,CLOSED,N,46770
+04/2026,189PTS Points-Tested Stream,CLOSED,Y,97583
+04/2026,189PTS Points-Tested Stream,SUBMITTED,N,54027
+04/2026,189PTS Points-Tested Stream,SUBMITTED,Y,104722
+04/2026,189PTS Points-Tested Stream,INVITED,N,219
+04/2026,189PTS Points-Tested Stream,INVITED,Y,572
+04/2026,189PTS Points-Tested Stream,HOLD,N,670
+04/2026,189PTS Points-Tested Stream,HOLD,Y,3768
+04/2026,491SNR State or Territory Nominated - Regional,LODGED,N,3694
+04/2026,491SNR State or Territory Nominated - Regional,LODGED,Y,7554
+04/2026,491SNR State or Territory Nominated - Regional,CLOSED,N,179277
+04/2026,491SNR State or Territory Nominated - Regional,CLOSED,Y,83551
+04/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,N,263641
+04/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,121258
+04/2026,491SNR State or Territory Nominated - Regional,INVITED,N,317
+04/2026,491SNR State or Territory Nominated - Regional,INVITED,Y,696
+04/2026,491SNR State or Territory Nominated - Regional,HOLD,N,2711
+04/2026,491SNR State or Territory Nominated - Regional,HOLD,Y,1976
+04/2026,491FSR Family Sponsored - Regional,LODGED,N,98
+04/2026,491FSR Family Sponsored - Regional,LODGED,Y,128
+04/2026,491FSR Family Sponsored - Regional,CLOSED,N,2553
+04/2026,491FSR Family Sponsored - Regional,CLOSED,Y,2368
+04/2026,491FSR Family Sponsored - Regional,SUBMITTED,N,3214
+04/2026,491FSR Family Sponsored - Regional,SUBMITTED,Y,4144
+04/2026,491FSR Family Sponsored - Regional,INVITED,N,<20
+04/2026,491FSR Family Sponsored - Regional,INVITED,Y,<20
+04/2026,491FSR Family Sponsored - Regional,HOLD,N,<20
+04/2026,491FSR Family Sponsored - Regional,HOLD,Y,35
+04/2026,132SBH Significant Business History,CLOSED,N/A,<20
+04/2026,188INV Investor,CLOSED,N/A,213
+04/2026,188EV Entrepreneur,CLOSED,N/A,74
+03/2026,190SAS Skilled Australian Sponsored,LODGED,N,5382
+03/2026,190SAS Skilled Australian Sponsored,LODGED,Y,11281
+03/2026,190SAS Skilled Australian Sponsored,CLOSED,N,155745
+03/2026,190SAS Skilled Australian Sponsored,CLOSED,Y,126412
+03/2026,190SAS Skilled Australian Sponsored,SUBMITTED,N,204299
+03/2026,190SAS Skilled Australian Sponsored,SUBMITTED,Y,139394
+03/2026,190SAS Skilled Australian Sponsored,INVITED,N,683
+03/2026,190SAS Skilled Australian Sponsored,INVITED,Y,1255
+03/2026,190SAS Skilled Australian Sponsored,HOLD,N,2348
+03/2026,190SAS Skilled Australian Sponsored,HOLD,Y,1992
+03/2026,188BI Business Innovation,LODGED,N/A,<20
+03/2026,188BI Business Innovation,CLOSED,N/A,128
+03/2026,188SIG Significant Investor,LODGED,N/A,<20
+03/2026,188SIG Significant Investor,CLOSED,N/A,<20
+03/2026,189PTS Points-Tested Stream,LODGED,N,2639
+03/2026,189PTS Points-Tested Stream,LODGED,Y,7274
+03/2026,189PTS Points-Tested Stream,CLOSED,N,43945
+03/2026,189PTS Points-Tested Stream,CLOSED,Y,92954
+03/2026,189PTS Points-Tested Stream,SUBMITTED,N,52442
+03/2026,189PTS Points-Tested Stream,SUBMITTED,Y,101004
+03/2026,189PTS Points-Tested Stream,INVITED,N,212
+03/2026,189PTS Points-Tested Stream,INVITED,Y,538
+03/2026,189PTS Points-Tested Stream,HOLD,N,678
+03/2026,189PTS Points-Tested Stream,HOLD,Y,3587
+03/2026,491SNR State or Territory Nominated - Regional,LODGED,N,3651
+03/2026,491SNR State or Territory Nominated - Regional,LODGED,Y,7396
+03/2026,491SNR State or Territory Nominated - Regional,CLOSED,N,167577
+03/2026,491SNR State or Territory Nominated - Regional,CLOSED,Y,78607
+03/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,N,254414
+03/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,115242
+03/2026,491SNR State or Territory Nominated - Regional,INVITED,N,497
+03/2026,491SNR State or Territory Nominated - Regional,INVITED,Y,963
+03/2026,491SNR State or Territory Nominated - Regional,HOLD,N,2654
+03/2026,491SNR State or Territory Nominated - Regional,HOLD,Y,1780
+03/2026,491FSR Family Sponsored - Regional,LODGED,N,105
+03/2026,491FSR Family Sponsored - Regional,LODGED,Y,146
+03/2026,491FSR Family Sponsored - Regional,CLOSED,N,2403
+03/2026,491FSR Family Sponsored - Regional,CLOSED,Y,2205
+03/2026,491FSR Family Sponsored - Regional,SUBMITTED,N,3110
+03/2026,491FSR Family Sponsored - Regional,SUBMITTED,Y,3882
+03/2026,491FSR Family Sponsored - Regional,INVITED,N,<20
+03/2026,491FSR Family Sponsored - Regional,INVITED,Y,<20
+03/2026,491FSR Family Sponsored - Regional,HOLD,N,22
+03/2026,491FSR Family Sponsored - Regional,HOLD,Y,27
+03/2026,132SBH Significant Business History,CLOSED,N/A,<20
+03/2026,188INV Investor,CLOSED,N/A,208
+03/2026,188EV Entrepreneur,CLOSED,N/A,69
+02/2026,190SAS Skilled Australian Sponsored,LODGED,N,5618
+02/2026,190SAS Skilled Australian Sponsored,LODGED,Y,11429
+02/2026,190SAS Skilled Australian Sponsored,CLOSED,N,142890
+02/2026,190SAS Skilled Australian Sponsored,CLOSED,Y,118686
+02/2026,190SAS Skilled Australian Sponsored,SUBMITTED,N,198374
+02/2026,190SAS Skilled Australian Sponsored,SUBMITTED,Y,134094
+02/2026,190SAS Skilled Australian Sponsored,INVITED,N,768
+02/2026,190SAS Skilled Australian Sponsored,INVITED,Y,1186
+02/2026,190SAS Skilled Australian Sponsored,HOLD,N,2272
+02/2026,190SAS Skilled Australian Sponsored,HOLD,Y,1851
+02/2026,188BI Business Innovation,LODGED,N/A,<20
+02/2026,188BI Business Innovation,CLOSED,N/A,124
+02/2026,188SIG Significant Investor,LODGED,N/A,<20
+02/2026,188SIG Significant Investor,CLOSED,N/A,<20
+02/2026,189PTS Points-Tested Stream,LODGED,N,3012
+02/2026,189PTS Points-Tested Stream,LODGED,Y,8143
+02/2026,189PTS Points-Tested Stream,CLOSED,N,40570
+02/2026,189PTS Points-Tested Stream,CLOSED,Y,87844
+02/2026,189PTS Points-Tested Stream,SUBMITTED,N,51064
+02/2026,189PTS Points-Tested Stream,SUBMITTED,Y,97428
+02/2026,189PTS Points-Tested Stream,INVITED,N,207
+02/2026,189PTS Points-Tested Stream,INVITED,Y,496
+02/2026,189PTS Points-Tested Stream,HOLD,N,652
+02/2026,189PTS Points-Tested Stream,HOLD,Y,3417
+02/2026,491SNR State or Territory Nominated - Regional,LODGED,N,3663
+02/2026,491SNR State or Territory Nominated - Regional,LODGED,Y,7105
+02/2026,491SNR State or Territory Nominated - Regional,CLOSED,N,153136
+02/2026,491SNR State or Territory Nominated - Regional,CLOSED,Y,73028
+02/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,N,246184
+02/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,110146
+02/2026,491SNR State or Territory Nominated - Regional,INVITED,N,601
+02/2026,491SNR State or Territory Nominated - Regional,INVITED,Y,1087
+02/2026,491SNR State or Territory Nominated - Regional,HOLD,N,2685
+02/2026,491SNR State or Territory Nominated - Regional,HOLD,Y,1632
+02/2026,491FSR Family Sponsored - Regional,LODGED,N,133
+02/2026,491FSR Family Sponsored - Regional,LODGED,Y,160
+02/2026,491FSR Family Sponsored - Regional,CLOSED,N,2228
+02/2026,491FSR Family Sponsored - Regional,CLOSED,Y,2010
+02/2026,491FSR Family Sponsored - Regional,SUBMITTED,N,3020
+02/2026,491FSR Family Sponsored - Regional,SUBMITTED,Y,3614
+02/2026,491FSR Family Sponsored - Regional,INVITED,N,<20
+02/2026,491FSR Family Sponsored - Regional,INVITED,Y,<20
+02/2026,491FSR Family Sponsored - Regional,HOLD,N,21
+02/2026,491FSR Family Sponsored - Regional,HOLD,Y,28
+02/2026,132SBH Significant Business History,CLOSED,N/A,<20
+02/2026,188INV Investor,CLOSED,N/A,202
+02/2026,188EV Entrepreneur,CLOSED,N/A,68
+01/2026,190SAS Skilled Australian Sponsored,LODGED,N,5736
+01/2026,190SAS Skilled Australian Sponsored,LODGED,Y,11190
+01/2026,190SAS Skilled Australian Sponsored,CLOSED,N,131550
+01/2026,190SAS Skilled Australian Sponsored,CLOSED,Y,112626
+01/2026,190SAS Skilled Australian Sponsored,SUBMITTED,N,191380
+01/2026,190SAS Skilled Australian Sponsored,SUBMITTED,Y,128262
+01/2026,190SAS Skilled Australian Sponsored,INVITED,N,547
+01/2026,190SAS Skilled Australian Sponsored,INVITED,Y,889
+01/2026,190SAS Skilled Australian Sponsored,HOLD,N,2158
+01/2026,190SAS Skilled Australian Sponsored,HOLD,Y,1712
+01/2026,188BI Business Innovation,LODGED,N/A,<20
+01/2026,188BI Business Innovation,CLOSED,N/A,117
+01/2026,188SIG Significant Investor,LODGED,N/A,<20
+01/2026,188SIG Significant Investor,CLOSED,N/A,<20
+01/2026,189PTS Points-Tested Stream,LODGED,N,3261
+01/2026,189PTS Points-Tested Stream,LODGED,Y,8521
+01/2026,189PTS Points-Tested Stream,CLOSED,N,37658
+01/2026,189PTS Points-Tested Stream,CLOSED,Y,83685
+01/2026,189PTS Points-Tested Stream,SUBMITTED,N,49213
+01/2026,189PTS Points-Tested Stream,SUBMITTED,Y,93338
+01/2026,189PTS Points-Tested Stream,INVITED,N,175
+01/2026,189PTS Points-Tested Stream,INVITED,Y,345
+01/2026,189PTS Points-Tested Stream,HOLD,N,620
+01/2026,189PTS Points-Tested Stream,HOLD,Y,3275
+01/2026,491SNR State or Territory Nominated - Regional,LODGED,N,3704
+01/2026,491SNR State or Territory Nominated - Regional,LODGED,Y,6919
+01/2026,491SNR State or Territory Nominated - Regional,CLOSED,N,140321
+01/2026,491SNR State or Territory Nominated - Regional,CLOSED,Y,68429
+01/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,N,236851
+01/2026,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,105890
+01/2026,491SNR State or Territory Nominated - Regional,INVITED,N,341
+01/2026,491SNR State or Territory Nominated - Regional,INVITED,Y,533
+01/2026,491SNR State or Territory Nominated - Regional,HOLD,N,2527
+01/2026,491SNR State or Territory Nominated - Regional,HOLD,Y,1531
+01/2026,491FSR Family Sponsored - Regional,LODGED,N,142
+01/2026,491FSR Family Sponsored - Regional,LODGED,Y,164
+01/2026,491FSR Family Sponsored - Regional,CLOSED,N,2056
+01/2026,491FSR Family Sponsored - Regional,CLOSED,Y,1868
+01/2026,491FSR Family Sponsored - Regional,SUBMITTED,N,2894
+01/2026,491FSR Family Sponsored - Regional,SUBMITTED,Y,3406
+01/2026,491FSR Family Sponsored - Regional,INVITED,N,<20
+01/2026,491FSR Family Sponsored - Regional,INVITED,Y,<20
+01/2026,491FSR Family Sponsored - Regional,HOLD,N,20
+01/2026,491FSR Family Sponsored - Regional,HOLD,Y,29
+01/2026,132SBH Significant Business History,CLOSED,N/A,<20
+01/2026,188INV Investor,CLOSED,N/A,199
+01/2026,188EV Entrepreneur,CLOSED,N/A,66
+12/2025,190SAS Skilled Australian Sponsored,LODGED,N,5584
+12/2025,190SAS Skilled Australian Sponsored,LODGED,Y,10861
+12/2025,190SAS Skilled Australian Sponsored,CLOSED,N,119187
+12/2025,190SAS Skilled Australian Sponsored,CLOSED,Y,105190
+12/2025,190SAS Skilled Australian Sponsored,SUBMITTED,N,184248
+12/2025,190SAS Skilled Australian Sponsored,SUBMITTED,Y,122338
+12/2025,190SAS Skilled Australian Sponsored,INVITED,N,1290
+12/2025,190SAS Skilled Australian Sponsored,INVITED,Y,2271
+12/2025,190SAS Skilled Australian Sponsored,HOLD,N,2058
+12/2025,190SAS Skilled Australian Sponsored,HOLD,Y,1614
+12/2025,188BI Business Innovation,LODGED,N/A,<20
+12/2025,188BI Business Innovation,CLOSED,N/A,113
+12/2025,188SIG Significant Investor,LODGED,N/A,<20
+12/2025,188SIG Significant Investor,CLOSED,N/A,<20
+12/2025,189PTS Points-Tested Stream,LODGED,N,3173
+12/2025,189PTS Points-Tested Stream,LODGED,Y,8506
+12/2025,189PTS Points-Tested Stream,CLOSED,N,34097
+12/2025,189PTS Points-Tested Stream,CLOSED,Y,77948
+12/2025,189PTS Points-Tested Stream,SUBMITTED,N,46741
+12/2025,189PTS Points-Tested Stream,SUBMITTED,Y,87610
+12/2025,189PTS Points-Tested Stream,INVITED,N,1824
+12/2025,189PTS Points-Tested Stream,INVITED,Y,3853
+12/2025,189PTS Points-Tested Stream,HOLD,N,592
+12/2025,189PTS Points-Tested Stream,HOLD,Y,3144
+12/2025,491SNR State or Territory Nominated - Regional,LODGED,N,3628
+12/2025,491SNR State or Territory Nominated - Regional,LODGED,Y,6720
+12/2025,491SNR State or Territory Nominated - Regional,CLOSED,N,126088
+12/2025,491SNR State or Territory Nominated - Regional,CLOSED,Y,62805
+12/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,N,226900
+12/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,100924
+12/2025,491SNR State or Territory Nominated - Regional,INVITED,N,538
+12/2025,491SNR State or Territory Nominated - Regional,INVITED,Y,931
+12/2025,491SNR State or Territory Nominated - Regional,HOLD,N,2442
+12/2025,491SNR State or Territory Nominated - Regional,HOLD,Y,1463
+12/2025,491FSR Family Sponsored - Regional,LODGED,N,134
+12/2025,491FSR Family Sponsored - Regional,LODGED,Y,142
+12/2025,491FSR Family Sponsored - Regional,CLOSED,N,1847
+12/2025,491FSR Family Sponsored - Regional,CLOSED,Y,1688
+12/2025,491FSR Family Sponsored - Regional,SUBMITTED,N,2687
+12/2025,491FSR Family Sponsored - Regional,SUBMITTED,Y,3178
+12/2025,491FSR Family Sponsored - Regional,INVITED,N,112
+12/2025,491FSR Family Sponsored - Regional,INVITED,Y,130
+12/2025,491FSR Family Sponsored - Regional,HOLD,N,<20
+12/2025,491FSR Family Sponsored - Regional,HOLD,Y,25
+12/2025,132SBH Significant Business History,CLOSED,N/A,<20
+12/2025,188INV Investor,CLOSED,N/A,188
+12/2025,188EV Entrepreneur,CLOSED,N/A,61
+11/2025,190SAS Skilled Australian Sponsored,LODGED,N,5207
+11/2025,190SAS Skilled Australian Sponsored,LODGED,Y,9834
+11/2025,190SAS Skilled Australian Sponsored,CLOSED,N,109208
+11/2025,190SAS Skilled Australian Sponsored,CLOSED,Y,98551
+11/2025,190SAS Skilled Australian Sponsored,SUBMITTED,N,175831
+11/2025,190SAS Skilled Australian Sponsored,SUBMITTED,Y,117803
+11/2025,190SAS Skilled Australian Sponsored,INVITED,N,1452
+11/2025,190SAS Skilled Australian Sponsored,INVITED,Y,2995
+11/2025,190SAS Skilled Australian Sponsored,HOLD,N,1922
+11/2025,190SAS Skilled Australian Sponsored,HOLD,Y,1552
+11/2025,188BI Business Innovation,LODGED,N/A,<20
+11/2025,188BI Business Innovation,CLOSED,N/A,106
+11/2025,188SIG Significant Investor,LODGED,N/A,<20
+11/2025,188SIG Significant Investor,CLOSED,N/A,<20
+11/2025,189PTS Points-Tested Stream,LODGED,N,2706
+11/2025,189PTS Points-Tested Stream,LODGED,Y,7414
+11/2025,189PTS Points-Tested Stream,CLOSED,N,31223
+11/2025,189PTS Points-Tested Stream,CLOSED,Y,72305
+11/2025,189PTS Points-Tested Stream,SUBMITTED,N,45117
+11/2025,189PTS Points-Tested Stream,SUBMITTED,Y,84545
+11/2025,189PTS Points-Tested Stream,INVITED,N,2440
+11/2025,189PTS Points-Tested Stream,INVITED,Y,5589
+11/2025,189PTS Points-Tested Stream,HOLD,N,563
+11/2025,189PTS Points-Tested Stream,HOLD,Y,3019
+11/2025,491SNR State or Territory Nominated - Regional,LODGED,N,3487
+11/2025,491SNR State or Territory Nominated - Regional,LODGED,Y,6359
+11/2025,491SNR State or Territory Nominated - Regional,CLOSED,N,114511
+11/2025,491SNR State or Territory Nominated - Regional,CLOSED,Y,57691
+11/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,N,215436
+11/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,96591
+11/2025,491SNR State or Territory Nominated - Regional,INVITED,N,600
+11/2025,491SNR State or Territory Nominated - Regional,INVITED,Y,1131
+11/2025,491SNR State or Territory Nominated - Regional,HOLD,N,2268
+11/2025,491SNR State or Territory Nominated - Regional,HOLD,Y,1434
+11/2025,491FSR Family Sponsored - Regional,LODGED,N,100
+11/2025,491FSR Family Sponsored - Regional,LODGED,Y,110
+11/2025,491FSR Family Sponsored - Regional,CLOSED,N,1704
+11/2025,491FSR Family Sponsored - Regional,CLOSED,Y,1515
+11/2025,491FSR Family Sponsored - Regional,SUBMITTED,N,2547
+11/2025,491FSR Family Sponsored - Regional,SUBMITTED,Y,2998
+11/2025,491FSR Family Sponsored - Regional,INVITED,N,146
+11/2025,491FSR Family Sponsored - Regional,INVITED,Y,161
+11/2025,491FSR Family Sponsored - Regional,HOLD,N,<20
+11/2025,491FSR Family Sponsored - Regional,HOLD,Y,28
+11/2025,132SBH Significant Business History,LODGED,N/A,<20
+11/2025,188INV Investor,CLOSED,N/A,182
+11/2025,188EV Entrepreneur,CLOSED,N/A,60
+10/2025,190SAS Skilled Australian Sponsored,LODGED,N,5016
+10/2025,190SAS Skilled Australian Sponsored,LODGED,Y,9195
+10/2025,190SAS Skilled Australian Sponsored,CLOSED,N,97278
+10/2025,190SAS Skilled Australian Sponsored,CLOSED,Y,91722
+10/2025,190SAS Skilled Australian Sponsored,SUBMITTED,N,165599
+10/2025,190SAS Skilled Australian Sponsored,SUBMITTED,Y,112934
+10/2025,190SAS Skilled Australian Sponsored,INVITED,N,181
+10/2025,190SAS Skilled Australian Sponsored,INVITED,Y,223
+10/2025,190SAS Skilled Australian Sponsored,HOLD,N,1801
+10/2025,190SAS Skilled Australian Sponsored,HOLD,Y,1349
+10/2025,188BI Business Innovation,LODGED,N/A,<20
+10/2025,188BI Business Innovation,CLOSED,N/A,96
+10/2025,188SIG Significant Investor,LODGED,N/A,<20
+10/2025,188SIG Significant Investor,CLOSED,N/A,<20
+10/2025,189PTS Points-Tested Stream,LODGED,N,2418
+10/2025,189PTS Points-Tested Stream,LODGED,Y,6308
+10/2025,189PTS Points-Tested Stream,CLOSED,N,28259
+10/2025,189PTS Points-Tested Stream,CLOSED,Y,68091
+10/2025,189PTS Points-Tested Stream,SUBMITTED,N,44416
+10/2025,189PTS Points-Tested Stream,SUBMITTED,Y,83108
+10/2025,189PTS Points-Tested Stream,INVITED,N,67
+10/2025,189PTS Points-Tested Stream,INVITED,Y,101
+10/2025,189PTS Points-Tested Stream,HOLD,N,511
+10/2025,189PTS Points-Tested Stream,HOLD,Y,2870
+10/2025,491SNR State or Territory Nominated - Regional,LODGED,N,3470
+10/2025,491SNR State or Territory Nominated - Regional,LODGED,Y,6187
+10/2025,491SNR State or Territory Nominated - Regional,CLOSED,N,100472
+10/2025,491SNR State or Territory Nominated - Regional,CLOSED,Y,52579
+10/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,N,198764
+10/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,90233
+10/2025,491SNR State or Territory Nominated - Regional,INVITED,N,170
+10/2025,491SNR State or Territory Nominated - Regional,INVITED,Y,152
+10/2025,491SNR State or Territory Nominated - Regional,HOLD,N,2033
+10/2025,491SNR State or Territory Nominated - Regional,HOLD,Y,1311
+10/2025,491FSR Family Sponsored - Regional,LODGED,N,88
+10/2025,491FSR Family Sponsored - Regional,LODGED,Y,94
+10/2025,491FSR Family Sponsored - Regional,CLOSED,N,1549
+10/2025,491FSR Family Sponsored - Regional,CLOSED,Y,1364
+10/2025,491FSR Family Sponsored - Regional,SUBMITTED,N,2469
+10/2025,491FSR Family Sponsored - Regional,SUBMITTED,Y,2733
+10/2025,491FSR Family Sponsored - Regional,INVITED,N,<20
+10/2025,491FSR Family Sponsored - Regional,INVITED,Y,<20
+10/2025,491FSR Family Sponsored - Regional,HOLD,N,<20
+10/2025,491FSR Family Sponsored - Regional,HOLD,Y,<20
+10/2025,132SBH Significant Business History,LODGED,N/A,<20
+10/2025,188INV Investor,CLOSED,N/A,177
+10/2025,188EV Entrepreneur,CLOSED,N/A,59
+09/2025,190SAS Skilled Australian Sponsored,LODGED,N,5016
+09/2025,190SAS Skilled Australian Sponsored,LODGED,Y,9117
+09/2025,190SAS Skilled Australian Sponsored,CLOSED,N,84162
+09/2025,190SAS Skilled Australian Sponsored,CLOSED,Y,83866
+09/2025,190SAS Skilled Australian Sponsored,SUBMITTED,N,149688
+09/2025,190SAS Skilled Australian Sponsored,SUBMITTED,Y,101468
+09/2025,190SAS Skilled Australian Sponsored,INVITED,N,580
+09/2025,190SAS Skilled Australian Sponsored,INVITED,Y,1363
+09/2025,190SAS Skilled Australian Sponsored,HOLD,N,1732
+09/2025,190SAS Skilled Australian Sponsored,HOLD,Y,1273
+09/2025,188BI Business Innovation,LODGED,N/A,<20
+09/2025,188BI Business Innovation,CLOSED,N/A,93
+09/2025,188SIG Significant Investor,LODGED,N/A,<20
+09/2025,188SIG Significant Investor,CLOSED,N/A,<20
+09/2025,189PTS Points-Tested Stream,LODGED,N,2240
+09/2025,189PTS Points-Tested Stream,LODGED,Y,5933
+09/2025,189PTS Points-Tested Stream,CLOSED,N,25060
+09/2025,189PTS Points-Tested Stream,CLOSED,Y,63504
+09/2025,189PTS Points-Tested Stream,SUBMITTED,N,40349
+09/2025,189PTS Points-Tested Stream,SUBMITTED,Y,75192
+09/2025,189PTS Points-Tested Stream,INVITED,N,928
+09/2025,189PTS Points-Tested Stream,INVITED,Y,2627
+09/2025,189PTS Points-Tested Stream,HOLD,N,485
+09/2025,189PTS Points-Tested Stream,HOLD,Y,2720
+09/2025,491SNR State or Territory Nominated - Regional,LODGED,N,3517
+09/2025,491SNR State or Territory Nominated - Regional,LODGED,Y,6082
+09/2025,491SNR State or Territory Nominated - Regional,CLOSED,N,85523
+09/2025,491SNR State or Territory Nominated - Regional,CLOSED,Y,47173
+09/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,N,178051
+09/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,81692
+09/2025,491SNR State or Territory Nominated - Regional,INVITED,N,201
+09/2025,491SNR State or Territory Nominated - Regional,INVITED,Y,597
+09/2025,491SNR State or Territory Nominated - Regional,HOLD,N,1947
+09/2025,491SNR State or Territory Nominated - Regional,HOLD,Y,1222
+09/2025,491FSR Family Sponsored - Regional,LODGED,N,61
+09/2025,491FSR Family Sponsored - Regional,LODGED,Y,80
+09/2025,491FSR Family Sponsored - Regional,CLOSED,N,1389
+09/2025,491FSR Family Sponsored - Regional,CLOSED,Y,1212
+09/2025,491FSR Family Sponsored - Regional,SUBMITTED,N,2148
+09/2025,491FSR Family Sponsored - Regional,SUBMITTED,Y,2444
+09/2025,491FSR Family Sponsored - Regional,INVITED,N,76
+09/2025,491FSR Family Sponsored - Regional,INVITED,Y,58
+09/2025,491FSR Family Sponsored - Regional,HOLD,N,<20
+09/2025,491FSR Family Sponsored - Regional,HOLD,Y,20
+09/2025,132SBH Significant Business History,LODGED,N/A,<20
+09/2025,188INV Investor,CLOSED,N/A,169
+09/2025,188EV Entrepreneur,CLOSED,N/A,52
+08/2025,190SAS Skilled Australian Sponsored,LODGED,N,5010
+08/2025,190SAS Skilled Australian Sponsored,LODGED,Y,8644
+08/2025,190SAS Skilled Australian Sponsored,CLOSED,N,67231
+08/2025,190SAS Skilled Australian Sponsored,CLOSED,Y,73769
+08/2025,190SAS Skilled Australian Sponsored,SUBMITTED,N,136392
+08/2025,190SAS Skilled Australian Sponsored,SUBMITTED,Y,93464
+08/2025,190SAS Skilled Australian Sponsored,INVITED,N,691
+08/2025,190SAS Skilled Australian Sponsored,INVITED,Y,1933
+08/2025,190SAS Skilled Australian Sponsored,HOLD,N,1636
+08/2025,190SAS Skilled Australian Sponsored,HOLD,Y,1220
+08/2025,188BI Business Innovation,LODGED,N/A,<20
+08/2025,188BI Business Innovation,CLOSED,N/A,85
+08/2025,188SIG Significant Investor,LODGED,N/A,<20
+08/2025,188SIG Significant Investor,CLOSED,N/A,<20
+08/2025,189PTS Points-Tested Stream,LODGED,N,1900
+08/2025,189PTS Points-Tested Stream,LODGED,Y,4550
+08/2025,189PTS Points-Tested Stream,CLOSED,N,21559
+08/2025,189PTS Points-Tested Stream,CLOSED,Y,58388
+08/2025,189PTS Points-Tested Stream,SUBMITTED,N,36941
+08/2025,189PTS Points-Tested Stream,SUBMITTED,Y,69385
+08/2025,189PTS Points-Tested Stream,INVITED,N,1421
+08/2025,189PTS Points-Tested Stream,INVITED,Y,4334
+08/2025,189PTS Points-Tested Stream,HOLD,N,463
+08/2025,189PTS Points-Tested Stream,HOLD,Y,2664
+08/2025,491SNR State or Territory Nominated - Regional,LODGED,N,3560
+08/2025,491SNR State or Territory Nominated - Regional,LODGED,Y,5872
+08/2025,491SNR State or Territory Nominated - Regional,CLOSED,N,66529
+08/2025,491SNR State or Territory Nominated - Regional,CLOSED,Y,40862
+08/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,N,161103
+08/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,75305
+08/2025,491SNR State or Territory Nominated - Regional,INVITED,N,144
+08/2025,491SNR State or Territory Nominated - Regional,INVITED,Y,667
+08/2025,491SNR State or Territory Nominated - Regional,HOLD,N,1889
+08/2025,491SNR State or Territory Nominated - Regional,HOLD,Y,1188
+08/2025,491FSR Family Sponsored - Regional,LODGED,N,43
+08/2025,491FSR Family Sponsored - Regional,LODGED,Y,68
+08/2025,491FSR Family Sponsored - Regional,CLOSED,N,1194
+08/2025,491FSR Family Sponsored - Regional,CLOSED,Y,1031
+08/2025,491FSR Family Sponsored - Regional,SUBMITTED,N,1922
+08/2025,491FSR Family Sponsored - Regional,SUBMITTED,Y,2057
+08/2025,491FSR Family Sponsored - Regional,INVITED,N,94
+08/2025,491FSR Family Sponsored - Regional,INVITED,Y,69
+08/2025,491FSR Family Sponsored - Regional,HOLD,N,<20
+08/2025,491FSR Family Sponsored - Regional,HOLD,Y,<20
+08/2025,132SBH Significant Business History,LODGED,N/A,<20
+08/2025,188INV Investor,CLOSED,N/A,152
+08/2025,188EV Entrepreneur,CLOSED,N/A,47
+07/2025,190SAS Skilled Australian Sponsored,LODGED,N,5056
+07/2025,190SAS Skilled Australian Sponsored,LODGED,Y,8530
+07/2025,190SAS Skilled Australian Sponsored,CLOSED,N,56423
+07/2025,190SAS Skilled Australian Sponsored,CLOSED,Y,66300
+07/2025,190SAS Skilled Australian Sponsored,SUBMITTED,N,121264
+07/2025,190SAS Skilled Australian Sponsored,SUBMITTED,Y,86799
+07/2025,190SAS Skilled Australian Sponsored,INVITED,N,103
+07/2025,190SAS Skilled Australian Sponsored,INVITED,Y,126
+07/2025,190SAS Skilled Australian Sponsored,HOLD,N,1596
+07/2025,190SAS Skilled Australian Sponsored,HOLD,Y,1175
+07/2025,188BI Business Innovation,LODGED,N/A,<20
+07/2025,188BI Business Innovation,CLOSED,N/A,75
+07/2025,188SIG Significant Investor,LODGED,N/A,<20
+07/2025,188SIG Significant Investor,CLOSED,N/A,<20
+07/2025,189PTS Points-Tested Stream,LODGED,N,1928
+07/2025,189PTS Points-Tested Stream,LODGED,Y,4055
+07/2025,189PTS Points-Tested Stream,CLOSED,N,18453
+07/2025,189PTS Points-Tested Stream,CLOSED,Y,53265
+07/2025,189PTS Points-Tested Stream,SUBMITTED,N,34158
+07/2025,189PTS Points-Tested Stream,SUBMITTED,Y,66938
+07/2025,189PTS Points-Tested Stream,INVITED,N,49
+07/2025,189PTS Points-Tested Stream,INVITED,Y,67
+07/2025,189PTS Points-Tested Stream,HOLD,N,435
+07/2025,189PTS Points-Tested Stream,HOLD,Y,2521
+07/2025,491SNR State or Territory Nominated - Regional,LODGED,N,3424
+07/2025,491SNR State or Territory Nominated - Regional,LODGED,Y,5749
+07/2025,491SNR State or Territory Nominated - Regional,CLOSED,N,54140
+07/2025,491SNR State or Territory Nominated - Regional,CLOSED,Y,35707
+07/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,N,142354
+07/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,69204
+07/2025,491SNR State or Territory Nominated - Regional,INVITED,N,248
+07/2025,491SNR State or Territory Nominated - Regional,INVITED,Y,169
+07/2025,491SNR State or Territory Nominated - Regional,HOLD,N,1787
+07/2025,491SNR State or Territory Nominated - Regional,HOLD,Y,1152
+07/2025,491FSR Family Sponsored - Regional,LODGED,N,41
+07/2025,491FSR Family Sponsored - Regional,LODGED,Y,62
+07/2025,491FSR Family Sponsored - Regional,CLOSED,N,1024
+07/2025,491FSR Family Sponsored - Regional,CLOSED,Y,909
+07/2025,491FSR Family Sponsored - Regional,SUBMITTED,N,1737
+07/2025,491FSR Family Sponsored - Regional,SUBMITTED,Y,1785
+07/2025,491FSR Family Sponsored - Regional,INVITED,Y,<20
+07/2025,491FSR Family Sponsored - Regional,HOLD,N,<20
+07/2025,491FSR Family Sponsored - Regional,HOLD,Y,<20
+07/2025,132SBH Significant Business History,LODGED,N/A,<20
+07/2025,188INV Investor,CLOSED,N/A,135
+07/2025,188EV Entrepreneur,CLOSED,N/A,41
+06/2025,190SAS Skilled Australian Sponsored,LODGED,N,4851
+06/2025,190SAS Skilled Australian Sponsored,LODGED,Y,8251
+06/2025,190SAS Skilled Australian Sponsored,CLOSED,N,47650
+06/2025,190SAS Skilled Australian Sponsored,CLOSED,Y,60703
+06/2025,190SAS Skilled Australian Sponsored,SUBMITTED,N,107675
+06/2025,190SAS Skilled Australian Sponsored,SUBMITTED,Y,78709
+06/2025,190SAS Skilled Australian Sponsored,INVITED,N,489
+06/2025,190SAS Skilled Australian Sponsored,INVITED,Y,703
+06/2025,190SAS Skilled Australian Sponsored,HOLD,N,1428
+06/2025,190SAS Skilled Australian Sponsored,HOLD,Y,1089
+06/2025,188BI Business Innovation,LODGED,N/A,<20
+06/2025,188BI Business Innovation,CLOSED,N/A,71
+06/2025,188SIG Significant Investor,LODGED,N/A,<20
+06/2025,188SIG Significant Investor,CLOSED,N/A,<20
+06/2025,189PTS Points-Tested Stream,LODGED,N,1907
+06/2025,189PTS Points-Tested Stream,LODGED,Y,4141
+06/2025,189PTS Points-Tested Stream,CLOSED,N,15840
+06/2025,189PTS Points-Tested Stream,CLOSED,Y,48874
+06/2025,189PTS Points-Tested Stream,SUBMITTED,N,30543
+06/2025,189PTS Points-Tested Stream,SUBMITTED,Y,60574
+06/2025,189PTS Points-Tested Stream,INVITED,N,177
+06/2025,189PTS Points-Tested Stream,INVITED,Y,256
+06/2025,189PTS Points-Tested Stream,HOLD,N,393
+06/2025,189PTS Points-Tested Stream,HOLD,Y,2166
+06/2025,491SNR State or Territory Nominated - Regional,LODGED,N,3088
+06/2025,491SNR State or Territory Nominated - Regional,LODGED,Y,5400
+06/2025,491SNR State or Territory Nominated - Regional,CLOSED,N,45343
+06/2025,491SNR State or Territory Nominated - Regional,CLOSED,Y,32452
+06/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,N,125709
+06/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,62886
+06/2025,491SNR State or Territory Nominated - Regional,INVITED,N,704
+06/2025,491SNR State or Territory Nominated - Regional,INVITED,Y,635
+06/2025,491SNR State or Territory Nominated - Regional,HOLD,N,1627
+06/2025,491SNR State or Territory Nominated - Regional,HOLD,Y,1049
+06/2025,491FSR Family Sponsored - Regional,LODGED,N,38
+06/2025,491FSR Family Sponsored - Regional,LODGED,Y,57
+06/2025,491FSR Family Sponsored - Regional,CLOSED,N,788
+06/2025,491FSR Family Sponsored - Regional,CLOSED,Y,831
+06/2025,491FSR Family Sponsored - Regional,SUBMITTED,N,1570
+06/2025,491FSR Family Sponsored - Regional,SUBMITTED,Y,1573
+06/2025,491FSR Family Sponsored - Regional,INVITED,N,<20
+06/2025,491FSR Family Sponsored - Regional,INVITED,Y,<20
+06/2025,491FSR Family Sponsored - Regional,HOLD,N,<20
+06/2025,491FSR Family Sponsored - Regional,HOLD,Y,<20
+06/2025,132SBH Significant Business History,LODGED,N/A,<20
+06/2025,188INV Investor,CLOSED,N/A,123
+06/2025,188EV Entrepreneur,CLOSED,N/A,38
+05/2025,190SAS Skilled Australian Sponsored,LODGED,N,3923
+05/2025,190SAS Skilled Australian Sponsored,LODGED,Y,6660
+05/2025,190SAS Skilled Australian Sponsored,CLOSED,N,41003
+05/2025,190SAS Skilled Australian Sponsored,CLOSED,Y,55847
+05/2025,190SAS Skilled Australian Sponsored,SUBMITTED,N,96030
+05/2025,190SAS Skilled Australian Sponsored,SUBMITTED,Y,72839
+05/2025,190SAS Skilled Australian Sponsored,INVITED,N,1086
+05/2025,190SAS Skilled Australian Sponsored,INVITED,Y,1248
+05/2025,190SAS Skilled Australian Sponsored,HOLD,N,1261
+05/2025,190SAS Skilled Australian Sponsored,HOLD,Y,998
+05/2025,188BI Business Innovation,LODGED,N/A,<20
+05/2025,188BI Business Innovation,CLOSED,N/A,67
+05/2025,188SIG Significant Investor,LODGED,N/A,<20
+05/2025,188SIG Significant Investor,CLOSED,N/A,<20
+05/2025,189PTS Points-Tested Stream,LODGED,N,1705
+05/2025,189PTS Points-Tested Stream,LODGED,Y,3731
+05/2025,189PTS Points-Tested Stream,CLOSED,N,13766
+05/2025,189PTS Points-Tested Stream,CLOSED,Y,45592
+05/2025,189PTS Points-Tested Stream,SUBMITTED,N,27258
+05/2025,189PTS Points-Tested Stream,SUBMITTED,Y,55464
+05/2025,189PTS Points-Tested Stream,INVITED,N,244
+05/2025,189PTS Points-Tested Stream,INVITED,Y,393
+05/2025,189PTS Points-Tested Stream,HOLD,N,358
+05/2025,189PTS Points-Tested Stream,HOLD,Y,1867
+05/2025,491SNR State or Territory Nominated - Regional,LODGED,N,2432
+05/2025,491SNR State or Territory Nominated - Regional,LODGED,Y,4521
+05/2025,491SNR State or Territory Nominated - Regional,CLOSED,N,38242
+05/2025,491SNR State or Territory Nominated - Regional,CLOSED,Y,29227
+05/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,N,112316
+05/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,57609
+05/2025,491SNR State or Territory Nominated - Regional,INVITED,N,550
+05/2025,491SNR State or Territory Nominated - Regional,INVITED,Y,764
+05/2025,491SNR State or Territory Nominated - Regional,HOLD,N,1395
+05/2025,491SNR State or Territory Nominated - Regional,HOLD,Y,935
+05/2025,491FSR Family Sponsored - Regional,LODGED,N,27
+05/2025,491FSR Family Sponsored - Regional,LODGED,Y,47
+05/2025,491FSR Family Sponsored - Regional,CLOSED,N,684
+05/2025,491FSR Family Sponsored - Regional,CLOSED,Y,738
+05/2025,491FSR Family Sponsored - Regional,SUBMITTED,N,1416
+05/2025,491FSR Family Sponsored - Regional,SUBMITTED,Y,1410
+05/2025,491FSR Family Sponsored - Regional,INVITED,N,<20
+05/2025,491FSR Family Sponsored - Regional,INVITED,Y,<20
+05/2025,491FSR Family Sponsored - Regional,HOLD,N,<20
+05/2025,491FSR Family Sponsored - Regional,HOLD,Y,<20
+05/2025,188INV Investor,CLOSED,N/A,109
+05/2025,188EV Entrepreneur,CLOSED,N/A,36
+04/2025,190SAS Skilled Australian Sponsored,LODGED,N,3062
+04/2025,190SAS Skilled Australian Sponsored,LODGED,Y,5412
+04/2025,190SAS Skilled Australian Sponsored,CLOSED,N,32639
+04/2025,190SAS Skilled Australian Sponsored,CLOSED,Y,47777
+04/2025,190SAS Skilled Australian Sponsored,SUBMITTED,N,83065
+04/2025,190SAS Skilled Australian Sponsored,SUBMITTED,Y,65005
+04/2025,190SAS Skilled Australian Sponsored,INVITED,N,911
+04/2025,190SAS Skilled Australian Sponsored,INVITED,Y,766
+04/2025,190SAS Skilled Australian Sponsored,HOLD,N,1035
+04/2025,190SAS Skilled Australian Sponsored,HOLD,Y,899
+04/2025,188BI Business Innovation,LODGED,N/A,<20
+04/2025,188BI Business Innovation,CLOSED,N/A,47
+04/2025,188SIG Significant Investor,LODGED,N/A,<20
+04/2025,188SIG Significant Investor,CLOSED,N/A,<20
+04/2025,189PTS Points-Tested Stream,LODGED,N,1516
+04/2025,189PTS Points-Tested Stream,LODGED,Y,3401
+04/2025,189PTS Points-Tested Stream,CLOSED,N,11521
+04/2025,189PTS Points-Tested Stream,CLOSED,Y,40282
+04/2025,189PTS Points-Tested Stream,SUBMITTED,N,23516
+04/2025,189PTS Points-Tested Stream,SUBMITTED,Y,48747
+04/2025,189PTS Points-Tested Stream,INVITED,N,199
+04/2025,189PTS Points-Tested Stream,INVITED,Y,246
+04/2025,189PTS Points-Tested Stream,HOLD,N,304
+04/2025,189PTS Points-Tested Stream,HOLD,Y,1569
+04/2025,491SNR State or Territory Nominated - Regional,LODGED,N,1954
+04/2025,491SNR State or Territory Nominated - Regional,LODGED,Y,3791
+04/2025,491SNR State or Territory Nominated - Regional,CLOSED,N,29799
+04/2025,491SNR State or Territory Nominated - Regional,CLOSED,Y,24155
+04/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,N,96271
+04/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,50931
+04/2025,491SNR State or Territory Nominated - Regional,INVITED,N,689
+04/2025,491SNR State or Territory Nominated - Regional,INVITED,Y,571
+04/2025,491SNR State or Territory Nominated - Regional,HOLD,N,1166
+04/2025,491SNR State or Territory Nominated - Regional,HOLD,Y,762
+04/2025,491FSR Family Sponsored - Regional,LODGED,N,24
+04/2025,491FSR Family Sponsored - Regional,LODGED,Y,46
+04/2025,491FSR Family Sponsored - Regional,CLOSED,N,563
+04/2025,491FSR Family Sponsored - Regional,CLOSED,Y,632
+04/2025,491FSR Family Sponsored - Regional,SUBMITTED,N,1207
+04/2025,491FSR Family Sponsored - Regional,SUBMITTED,Y,1269
+04/2025,491FSR Family Sponsored - Regional,INVITED,N,<20
+04/2025,491FSR Family Sponsored - Regional,INVITED,Y,<20
+04/2025,491FSR Family Sponsored - Regional,HOLD,N,<20
+04/2025,491FSR Family Sponsored - Regional,HOLD,Y,<20
+04/2025,188INV Investor,CLOSED,N/A,60
+04/2025,188EV Entrepreneur,CLOSED,N/A,22
+03/2025,190SAS Skilled Australian Sponsored,LODGED,N,2595
+03/2025,190SAS Skilled Australian Sponsored,LODGED,Y,4648
+03/2025,190SAS Skilled Australian Sponsored,CLOSED,N,25144
+03/2025,190SAS Skilled Australian Sponsored,CLOSED,Y,38831
+03/2025,190SAS Skilled Australian Sponsored,SUBMITTED,N,68556
+03/2025,190SAS Skilled Australian Sponsored,SUBMITTED,Y,54753
+03/2025,190SAS Skilled Australian Sponsored,INVITED,N,703
+03/2025,190SAS Skilled Australian Sponsored,INVITED,Y,805
+03/2025,190SAS Skilled Australian Sponsored,HOLD,N,810
+03/2025,190SAS Skilled Australian Sponsored,HOLD,Y,726
+03/2025,188BI Business Innovation,LODGED,N/A,<20
+03/2025,188BI Business Innovation,CLOSED,N/A,36
+03/2025,188SIG Significant Investor,LODGED,N/A,<20
+03/2025,188SIG Significant Investor,CLOSED,N/A,<20
+03/2025,189PTS Points-Tested Stream,LODGED,N,1427
+03/2025,189PTS Points-Tested Stream,LODGED,Y,3185
+03/2025,189PTS Points-Tested Stream,CLOSED,N,9330
+03/2025,189PTS Points-Tested Stream,CLOSED,Y,34279
+03/2025,189PTS Points-Tested Stream,SUBMITTED,N,19492
+03/2025,189PTS Points-Tested Stream,SUBMITTED,Y,41399
+03/2025,189PTS Points-Tested Stream,INVITED,N,142
+03/2025,189PTS Points-Tested Stream,INVITED,Y,244
+03/2025,189PTS Points-Tested Stream,HOLD,N,243
+03/2025,189PTS Points-Tested Stream,HOLD,Y,1239
+03/2025,491SNR State or Territory Nominated - Regional,LODGED,N,1461
+03/2025,491SNR State or Territory Nominated - Regional,LODGED,Y,3165
+03/2025,491SNR State or Territory Nominated - Regional,CLOSED,N,22849
+03/2025,491SNR State or Territory Nominated - Regional,CLOSED,Y,19200
+03/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,N,78931
+03/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,42899
+03/2025,491SNR State or Territory Nominated - Regional,INVITED,N,643
+03/2025,491SNR State or Territory Nominated - Regional,INVITED,Y,643
+03/2025,491SNR State or Territory Nominated - Regional,HOLD,N,927
+03/2025,491SNR State or Territory Nominated - Regional,HOLD,Y,582
+03/2025,491FSR Family Sponsored - Regional,LODGED,N,21
+03/2025,491FSR Family Sponsored - Regional,LODGED,Y,37
+03/2025,491FSR Family Sponsored - Regional,CLOSED,N,453
+03/2025,491FSR Family Sponsored - Regional,CLOSED,Y,542
+03/2025,491FSR Family Sponsored - Regional,SUBMITTED,N,990
+03/2025,491FSR Family Sponsored - Regional,SUBMITTED,Y,1098
+03/2025,491FSR Family Sponsored - Regional,INVITED,N,<20
+03/2025,491FSR Family Sponsored - Regional,INVITED,Y,<20
+03/2025,491FSR Family Sponsored - Regional,HOLD,N,<20
+03/2025,491FSR Family Sponsored - Regional,HOLD,Y,<20
+03/2025,188INV Investor,CLOSED,N/A,41
+03/2025,188EV Entrepreneur,CLOSED,N/A,<20
+02/2025,190SAS Skilled Australian Sponsored,LODGED,N,2055
+02/2025,190SAS Skilled Australian Sponsored,LODGED,Y,3687
+02/2025,190SAS Skilled Australian Sponsored,CLOSED,N,17586
+02/2025,190SAS Skilled Australian Sponsored,CLOSED,Y,28288
+02/2025,190SAS Skilled Australian Sponsored,SUBMITTED,N,52468
+02/2025,190SAS Skilled Australian Sponsored,SUBMITTED,Y,43028
+02/2025,190SAS Skilled Australian Sponsored,INVITED,N,810
+02/2025,190SAS Skilled Australian Sponsored,INVITED,Y,855
+02/2025,190SAS Skilled Australian Sponsored,HOLD,N,658
+02/2025,190SAS Skilled Australian Sponsored,HOLD,Y,630
+02/2025,188BI Business Innovation,LODGED,N/A,<20
+02/2025,188BI Business Innovation,CLOSED,N/A,29
+02/2025,188SIG Significant Investor,CLOSED,N/A,<20
+02/2025,189PTS Points-Tested Stream,LODGED,N,1319
+02/2025,189PTS Points-Tested Stream,LODGED,Y,2881
+02/2025,189PTS Points-Tested Stream,CLOSED,N,6811
+02/2025,189PTS Points-Tested Stream,CLOSED,Y,26597
+02/2025,189PTS Points-Tested Stream,SUBMITTED,N,15205
+02/2025,189PTS Points-Tested Stream,SUBMITTED,Y,32880
+02/2025,189PTS Points-Tested Stream,INVITED,N,158
+02/2025,189PTS Points-Tested Stream,INVITED,Y,263
+02/2025,189PTS Points-Tested Stream,HOLD,N,205
+02/2025,189PTS Points-Tested Stream,HOLD,Y,964
+02/2025,491SNR State or Territory Nominated - Regional,LODGED,N,896
+02/2025,491SNR State or Territory Nominated - Regional,LODGED,Y,2361
+02/2025,491SNR State or Territory Nominated - Regional,CLOSED,N,16244
+02/2025,491SNR State or Territory Nominated - Regional,CLOSED,Y,13842
+02/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,N,60299
+02/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,33677
+02/2025,491SNR State or Territory Nominated - Regional,INVITED,N,745
+02/2025,491SNR State or Territory Nominated - Regional,INVITED,Y,663
+02/2025,491SNR State or Territory Nominated - Regional,HOLD,N,730
+02/2025,491SNR State or Territory Nominated - Regional,HOLD,Y,483
+02/2025,491FSR Family Sponsored - Regional,LODGED,N,<20
+02/2025,491FSR Family Sponsored - Regional,LODGED,Y,31
+02/2025,491FSR Family Sponsored - Regional,CLOSED,N,312
+02/2025,491FSR Family Sponsored - Regional,CLOSED,Y,420
+02/2025,491FSR Family Sponsored - Regional,SUBMITTED,N,761
+02/2025,491FSR Family Sponsored - Regional,SUBMITTED,Y,855
+02/2025,491FSR Family Sponsored - Regional,INVITED,N,<20
+02/2025,491FSR Family Sponsored - Regional,INVITED,Y,<20
+02/2025,491FSR Family Sponsored - Regional,HOLD,N,<20
+02/2025,491FSR Family Sponsored - Regional,HOLD,Y,<20
+02/2025,188INV Investor,CLOSED,N/A,29
+02/2025,188EV Entrepreneur,CLOSED,N/A,<20
+01/2025,190SAS Skilled Australian Sponsored,LODGED,N,1674
+01/2025,190SAS Skilled Australian Sponsored,LODGED,Y,2766
+01/2025,190SAS Skilled Australian Sponsored,CLOSED,N,11510
+01/2025,190SAS Skilled Australian Sponsored,CLOSED,Y,19587
+01/2025,190SAS Skilled Australian Sponsored,SUBMITTED,N,37056
+01/2025,190SAS Skilled Australian Sponsored,SUBMITTED,Y,30932
+01/2025,190SAS Skilled Australian Sponsored,INVITED,N,616
+01/2025,190SAS Skilled Australian Sponsored,INVITED,Y,938
+01/2025,190SAS Skilled Australian Sponsored,HOLD,N,399
+01/2025,190SAS Skilled Australian Sponsored,HOLD,Y,513
+01/2025,188BI Business Innovation,LODGED,N/A,<20
+01/2025,188BI Business Innovation,CLOSED,N/A,24
+01/2025,188SIG Significant Investor,CLOSED,N/A,<20
+01/2025,189PTS Points-Tested Stream,LODGED,N,1228
+01/2025,189PTS Points-Tested Stream,LODGED,Y,2578
+01/2025,189PTS Points-Tested Stream,CLOSED,N,4593
+01/2025,189PTS Points-Tested Stream,CLOSED,Y,18825
+01/2025,189PTS Points-Tested Stream,SUBMITTED,N,11119
+01/2025,189PTS Points-Tested Stream,SUBMITTED,Y,24379
+01/2025,189PTS Points-Tested Stream,INVITED,N,147
+01/2025,189PTS Points-Tested Stream,INVITED,Y,323
+01/2025,189PTS Points-Tested Stream,HOLD,N,146
+01/2025,189PTS Points-Tested Stream,HOLD,Y,690
+01/2025,491SNR State or Territory Nominated - Regional,LODGED,N,607
+01/2025,491SNR State or Territory Nominated - Regional,LODGED,Y,1689
+01/2025,491SNR State or Territory Nominated - Regional,CLOSED,N,10593
+01/2025,491SNR State or Territory Nominated - Regional,CLOSED,Y,9597
+01/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,N,41754
+01/2025,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,24083
+01/2025,491SNR State or Territory Nominated - Regional,INVITED,N,394
+01/2025,491SNR State or Territory Nominated - Regional,INVITED,Y,709
+01/2025,491SNR State or Territory Nominated - Regional,HOLD,N,436
+01/2025,491SNR State or Territory Nominated - Regional,HOLD,Y,362
+01/2025,491FSR Family Sponsored - Regional,LODGED,N,<20
+01/2025,491FSR Family Sponsored - Regional,LODGED,Y,23
+01/2025,491FSR Family Sponsored - Regional,CLOSED,N,209
+01/2025,491FSR Family Sponsored - Regional,CLOSED,Y,311
+01/2025,491FSR Family Sponsored - Regional,SUBMITTED,N,549
+01/2025,491FSR Family Sponsored - Regional,SUBMITTED,Y,632
+01/2025,491FSR Family Sponsored - Regional,INVITED,N,<20
+01/2025,491FSR Family Sponsored - Regional,INVITED,Y,<20
+01/2025,491FSR Family Sponsored - Regional,HOLD,N,<20
+01/2025,491FSR Family Sponsored - Regional,HOLD,Y,<20
+01/2025,188INV Investor,CLOSED,N/A,<20
+01/2025,188EV Entrepreneur,CLOSED,N/A,<20
+12/2024,190SAS Skilled Australian Sponsored,LODGED,N,937
+12/2024,190SAS Skilled Australian Sponsored,LODGED,Y,1604
+12/2024,190SAS Skilled Australian Sponsored,CLOSED,N,5778
+12/2024,190SAS Skilled Australian Sponsored,CLOSED,Y,11233
+12/2024,190SAS Skilled Australian Sponsored,SUBMITTED,N,19736
+12/2024,190SAS Skilled Australian Sponsored,SUBMITTED,Y,15938
+12/2024,190SAS Skilled Australian Sponsored,INVITED,N,472
+12/2024,190SAS Skilled Australian Sponsored,INVITED,Y,660
+12/2024,190SAS Skilled Australian Sponsored,HOLD,N,222
+12/2024,190SAS Skilled Australian Sponsored,HOLD,Y,278
+12/2024,188BI Business Innovation,CLOSED,N/A,20
+12/2024,189PTS Points-Tested Stream,LODGED,N,844
+12/2024,189PTS Points-Tested Stream,LODGED,Y,1847
+12/2024,189PTS Points-Tested Stream,CLOSED,N,1950
+12/2024,189PTS Points-Tested Stream,CLOSED,Y,9936
+12/2024,189PTS Points-Tested Stream,SUBMITTED,N,5351
+12/2024,189PTS Points-Tested Stream,SUBMITTED,Y,11156
+12/2024,189PTS Points-Tested Stream,INVITED,N,109
+12/2024,189PTS Points-Tested Stream,INVITED,Y,248
+12/2024,189PTS Points-Tested Stream,HOLD,N,63
+12/2024,189PTS Points-Tested Stream,HOLD,Y,345
+12/2024,491SNR State or Territory Nominated - Regional,LODGED,N,341
+12/2024,491SNR State or Territory Nominated - Regional,LODGED,Y,952
+12/2024,491SNR State or Territory Nominated - Regional,CLOSED,N,5464
+12/2024,491SNR State or Territory Nominated - Regional,CLOSED,Y,5354
+12/2024,491SNR State or Territory Nominated - Regional,SUBMITTED,N,22373
+12/2024,491SNR State or Territory Nominated - Regional,SUBMITTED,Y,12638
+12/2024,491SNR State or Territory Nominated - Regional,INVITED,N,148
+12/2024,491SNR State or Territory Nominated - Regional,INVITED,Y,423
+12/2024,491SNR State or Territory Nominated - Regional,HOLD,N,208
+12/2024,491SNR State or Territory Nominated - Regional,HOLD,Y,184
+12/2024,491FSR Family Sponsored - Regional,LODGED,N,<20
+12/2024,491FSR Family Sponsored - Regional,LODGED,Y,<20
+12/2024,491FSR Family Sponsored - Regional,CLOSED,N,104
+12/2024,491FSR Family Sponsored - Regional,CLOSED,Y,154
+12/2024,491FSR Family Sponsored - Regional,SUBMITTED,N,264
+12/2024,491FSR Family Sponsored - Regional,SUBMITTED,Y,335
+12/2024,491FSR Family Sponsored - Regional,INVITED,N,<20
+12/2024,491FSR Family Sponsored - Regional,INVITED,Y,<20
+12/2024,491FSR Family Sponsored - Regional,HOLD,Y,<20
+12/2024,188INV Investor,CLOSED,N/A,<20
+12/2024,188EV Entrepreneur,CLOSED,N/A,<20

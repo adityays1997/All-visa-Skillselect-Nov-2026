@@ -1,0 +1,25 @@
+{
+  "source": "SkillSelect EOI dashboard (Department of Home Affairs)",
+  "visa": "ALL",
+  "measure": "Count EOIs (masked: <20 shown as \"<20\")",
+  "extracted_at": "2026-12-05T01:21:24.170Z",
+  "data_current_to": "30/11/2026",
+  "latest_snapshot": "11/2026",
+  "tables": {
+    "eoi_by_status": 635,
+    "eoi_by_state": 3079,
+    "eoi_by_points": 8604,
+    "eoi_by_english_test_score": 1668,
+    "eoi_by_australian_study": 1112,
+    "eoi_by_professional_year": 1104,
+    "eoi_by_specialist_education": 1089,
+    "eoi_by_regional_study": 1114,
+    "eoi_by_community_language": 1112,
+    "eoi_by_partner_skills": 1583,
+    "eoi_by_state_points": 33734,
+    "eoi_by_occupation_group": 50363,
+    "eoi_by_occupation": 99897,
+    "latest_by_month_submitted": 887,
+    "latest_occ_state_points": 121154
+  }
+}
