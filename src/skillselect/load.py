@@ -59,6 +59,10 @@ def _clean(df: pd.DataFrame) -> pd.DataFrame:
         df["month_submitted"] = pd.to_datetime(df["month_submitted"], format="%d/%m/%Y").dt.to_period("M")
     if "eoi_status" in df:
         df["eoi_status"] = pd.Categorical(df["eoi_status"], categories=STATUS_ORDER, ordered=True)
+    # Yes/no flags: the dashboard stores "yes" as -1 (Qlik's true) for most of them
+    for col in ("professional_year", "specialist_education", "regional_study", "community_language", "australian_study"):
+        if col in df:
+            df[col] = df[col].replace({"-1": "Y"})
     for col in ("points", "english_test_score", "partner_skills"):
         if col in df:
             df[col] = pd.to_numeric(df[col], errors="coerce").astype("Int64")

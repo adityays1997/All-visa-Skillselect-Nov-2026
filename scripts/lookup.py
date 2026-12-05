@@ -13,7 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from skillselect import analysis  # noqa: E402
+from skillselect import analysis, chances  # noqa: E402
 from skillselect.load import load_table  # noqa: E402
 
 
@@ -40,6 +40,18 @@ def main() -> None:
     code = find_code(args.occupation)
     print(f"\nANZSCO {code}, latest snapshot. <NA> = hidden (under 20) or none.\n")
     print(analysis.occupation_by_visa(code).to_string())
+
+    rows = []
+    for v in chances.MAIN_VISAS:
+        o = chances.by_occupation(v, min_live=1)
+        o = o[o.index.get_level_values("anzsco") == code]
+        if not o.empty:
+            rows.append(o.droplevel("occupation").rename(index={code: v}))
+    if rows:
+        print(f"\nInvitation rate, {chances.period_label()} (see reports/invitation_chances.md):\n")
+        import pandas as pd
+
+        print(pd.concat(rows).rename_axis("visa").to_string())
 
     if args.visa:
         print(f"\nPoints x status for {args.visa}, state={args.state or 'all'} (hidden cells counted as 1):\n")

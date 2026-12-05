@@ -40,6 +40,53 @@ The dashboard only shows one filter combination at a time and has no bulk downlo
 
 Full tables, including by-state points for 190 and 491SNR, are in [`reports/summary.md`](reports/summary.md).
 
+## Who gets invited?
+
+SkillSelect doesn't publish invitation rates, so [`reports/invitation_chances.md`](reports/invitation_chances.md) estimates one from the snapshots:
+
+> **invitation rate** = (INVITED + LODGED) / (SUBMITTED + INVITED + LODGED), pooled over the last 6 snapshots (Jun to Nov 2026)
+
+It's the share of live EOIs that have reached an invitation. Use it to compare groups, not as anyone's personal odds. These are patterns in the data, not causes, and past rounds don't promise future ones.
+
+**By visa:** 189 had the highest rate (8.8%), then 190 (4.4%), 491 family-sponsored (3.1%) and 491 state-nominated (3.0%).
+
+![Invitation rate by points](reports/figures/chance_by_points.png)
+
+**Points help, but less than you might expect.**
+* **189:** the rate climbs from about 5% at 65 to 70 points to a peak of 16% at 80 points, then falls to 7 to 12% at 90 to 105. High-scoring EOIs are dominated by occupations that rarely get invited, which probably explains the dip.
+* **190:** the rate rises steadily, from 4.5% at 80 points to 7 to 8% at 85 to 105 and 11% at 110.
+* **491SNR:** stays low at every score, around 2 to 5%.
+
+**Occupation matters most.** Among occupations with at least 500 live EOIs:
+
+| Visa | Highest rates | Lowest rates (big occupations) |
+|---|---|---|
+| 189 | Solicitor 56%, Economist 54%, Environmental Research Scientist 52%, Carpenter 51% | Taxation Accountant 0.5%, Systems Analyst 0.6%, Software Engineer 1.6%, Civil Engineer 1.9% |
+| 190 | Solicitor 36%, Veterinarian 36%, Air-con & Refrigeration Mechanic 32%, GP 30%, Plumber 29% | Hospital Pharmacist 0.4%, Retail Pharmacist 0.6%, Developer Programmer 1.4%, Analyst Programmer 1.7% |
+| 491SNR | Solicitor 30%, Plumber 25%, Policy & Planning Manager 25%, Air-con Mechanic 24% | several with no invitations at all, e.g. Operating Theatre Technician, Librarian |
+
+The occupations with the biggest pools (ICT, accounting, engineering) have some of the lowest rates. Trades, health, law and environmental science do much better.
+
+![Points factors](reports/figures/chance_factors.png)
+
+**Points factors:**
+* **English:** superior English (20 points) has the biggest effect on 189, with a rate of 13.2% versus 4.4% with no English points.
+* **STEM:** a specialist STEM degree lifts 189 from 8.6% to 15.2% and 190 from 4.3% to 10.2%.
+* **Studying in Australia** matters most for the state visas.
+  * Regional study: 190 rises from 3.6% to 10.2%, and 491SNR from 2.4% to 7.9%.
+  * Australian study: 190 rises from 2.5% to 7.0%. States seem to favour applicants who are already onshore.
+* **Partner points** (5 or 10) are linked to higher rates, especially for 189.
+* **Professional Year** holders show *lower* rates (1.7% for 189). Professional Year mostly exists for accounting, ICT and engineering, which are low-invite occupations.
+* **NAATI community language** makes almost no difference.
+
+![By state](reports/figures/chance_by_state.png)
+
+**By state:**
+* **190:** highest in TAS (6.6%), QLD (5.8%) and NT (5.5%); lowest in ACT (3.3%) and NSW (3.8%).
+* **491SNR:** highest in NT (4.9%) and TAS (4.3%); lowest in VIC (2.3%) and WA (2.4%).
+
+Full tables, including state × points grids and the top and bottom 25 occupations per visa, are in [`reports/invitation_chances.md`](reports/invitation_chances.md). Run `python scripts/lookup.py <ANZSCO> --visa 190` to check one occupation.
+
 ## Read this before using the numbers
 
 * **EOIs, not people.** One person can have several EOIs, often one per visa.
@@ -56,14 +103,14 @@ data/
   raw/            15 CSVs exactly as exported ("<20" kept)
     _metadata.json  source, extraction time, row counts
   processed/      same tables, typed, with visa code, masked / lo / hi columns (.csv.gz)
-src/skillselect/  Python package: load.py, analysis.py, plots.py
+src/skillselect/  Python package: load.py, analysis.py, chances.py, plots.py
 scripts/
-  make_report.py  rebuilds the charts, reports/summary.md and data/processed
+  make_report.py  rebuilds the charts, both reports and data/processed
   lookup.py       look up one occupation across visas
 extract/
   extract_skillselect.js   browser-console script to re-extract the data
   bundle_to_csv.py         turns the downloaded file into data/raw/*.csv
-reports/          charts and summary tables
+reports/          charts, summary.md and invitation_chances.md
 tests/            data checks (pytest)
 ```
 
@@ -117,6 +164,12 @@ analysis.state_snapshot("491SNR")                 # one visa by state
 analysis.invited_points_by_state("190")           # lowest / median invited score by state
 analysis.occupation_snapshot(visa="189", top=20)  # biggest occupations in the pool
 analysis.lookup("233211", visa="190", state="VIC")
+
+from skillselect import chances
+chances.by_points()                               # invitation rate by points and visa
+chances.factor_table()                            # with / without each points factor
+chances.by_occupation("190").head(20)             # highest-rate occupations
+chances.by_state_points("491SNR")                 # state x points grid
 ```
 
 ## Re-extracting

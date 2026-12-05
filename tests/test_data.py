@@ -62,3 +62,16 @@ def test_analysis_runs():
     assert not analysis.overview().empty
     assert list(analysis.pool_trend().columns) == ["189", "190", "491SNR", "491FSR"]
     assert not analysis.invited_points_by_state("190").empty
+
+
+def test_chances():
+    from skillselect import chances
+
+    v = chances.by_visa()
+    assert v["rate_%"].between(0, 100).all()
+    pts = chances.by_points()
+    assert list(pts.columns) == ["189", "190", "491SNR"]
+    f = chances.factor_table()
+    assert ("Regional study", "Y") in f.index  # -1 flags relabelled to Y
+    o = chances.by_occupation("190")
+    assert (o["live"] >= 500).all() and o["rate_%"].between(0, 100).all()
